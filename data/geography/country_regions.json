@@ -1,0 +1,1002 @@
+{
+  "source": "https://unstats.un.org/unsd/methodology/m49/overview/",
+  "policy": "CareerLens search categories derived from UN M49. Some labels and assignments are project choices, including Central Europe, Middle East, Mexico in North America, and Taiwan as a separate work-location code.",
+  "countries": {
+    "AD": {
+      "country": "Andorra",
+      "region": "Southern Europe"
+    },
+    "AE": {
+      "country": "United Arab Emirates",
+      "region": "Middle East"
+    },
+    "AF": {
+      "country": "Afghanistan",
+      "region": "South Asia"
+    },
+    "AG": {
+      "country": "Antigua and Barbuda",
+      "region": "Caribbean"
+    },
+    "AI": {
+      "country": "Anguilla",
+      "region": "Caribbean"
+    },
+    "AL": {
+      "country": "Albania",
+      "region": "Southern Europe"
+    },
+    "AM": {
+      "country": "Armenia",
+      "region": "Western Asia"
+    },
+    "AO": {
+      "country": "Angola",
+      "region": "Middle Africa"
+    },
+    "AQ": {
+      "country": "Antarctica",
+      "region": "Antarctica"
+    },
+    "AR": {
+      "country": "Argentina",
+      "region": "South America"
+    },
+    "AS": {
+      "country": "American Samoa",
+      "region": "Polynesia"
+    },
+    "AT": {
+      "country": "Austria",
+      "region": "Central Europe"
+    },
+    "AU": {
+      "country": "Australia",
+      "region": "Australia and New Zealand"
+    },
+    "AW": {
+      "country": "Aruba",
+      "region": "Caribbean"
+    },
+    "AX": {
+      "country": "Åland Islands",
+      "region": "Northern Europe"
+    },
+    "AZ": {
+      "country": "Azerbaijan",
+      "region": "Western Asia"
+    },
+    "BA": {
+      "country": "Bosnia and Herzegovina",
+      "region": "Southern Europe"
+    },
+    "BB": {
+      "country": "Barbados",
+      "region": "Caribbean"
+    },
+    "BD": {
+      "country": "Bangladesh",
+      "region": "South Asia"
+    },
+    "BE": {
+      "country": "Belgium",
+      "region": "Western Europe"
+    },
+    "BF": {
+      "country": "Burkina Faso",
+      "region": "Western Africa"
+    },
+    "BG": {
+      "country": "Bulgaria",
+      "region": "Eastern Europe"
+    },
+    "BH": {
+      "country": "Bahrain",
+      "region": "Middle East"
+    },
+    "BI": {
+      "country": "Burundi",
+      "region": "Eastern Africa"
+    },
+    "BJ": {
+      "country": "Benin",
+      "region": "Western Africa"
+    },
+    "BL": {
+      "country": "Saint Barthélemy",
+      "region": "Caribbean"
+    },
+    "BM": {
+      "country": "Bermuda",
+      "region": "North America"
+    },
+    "BN": {
+      "country": "Brunei",
+      "region": "Southeast Asia"
+    },
+    "BO": {
+      "country": "Bolivia",
+      "region": "South America"
+    },
+    "BQ": {
+      "country": "Bonaire, Sint Eustatius and Saba",
+      "region": "Caribbean"
+    },
+    "BR": {
+      "country": "Brazil",
+      "region": "South America"
+    },
+    "BS": {
+      "country": "Bahamas",
+      "region": "Caribbean"
+    },
+    "BT": {
+      "country": "Bhutan",
+      "region": "South Asia"
+    },
+    "BV": {
+      "country": "Bouvet Island",
+      "region": "South America"
+    },
+    "BW": {
+      "country": "Botswana",
+      "region": "Southern Africa"
+    },
+    "BY": {
+      "country": "Belarus",
+      "region": "Eastern Europe"
+    },
+    "BZ": {
+      "country": "Belize",
+      "region": "Central America"
+    },
+    "CA": {
+      "country": "Canada",
+      "region": "North America"
+    },
+    "CC": {
+      "country": "Cocos (Keeling) Islands",
+      "region": "Australia and New Zealand"
+    },
+    "CD": {
+      "country": "Democratic Republic of the Congo",
+      "region": "Middle Africa"
+    },
+    "CF": {
+      "country": "Central African Republic",
+      "region": "Middle Africa"
+    },
+    "CG": {
+      "country": "Republic of the Congo",
+      "region": "Middle Africa"
+    },
+    "CH": {
+      "country": "Switzerland",
+      "region": "Central Europe"
+    },
+    "CI": {
+      "country": "Côte d’Ivoire",
+      "region": "Western Africa"
+    },
+    "CK": {
+      "country": "Cook Islands",
+      "region": "Polynesia"
+    },
+    "CL": {
+      "country": "Chile",
+      "region": "South America"
+    },
+    "CM": {
+      "country": "Cameroon",
+      "region": "Middle Africa"
+    },
+    "CN": {
+      "country": "China",
+      "region": "East Asia"
+    },
+    "CO": {
+      "country": "Colombia",
+      "region": "South America"
+    },
+    "CR": {
+      "country": "Costa Rica",
+      "region": "Central America"
+    },
+    "CU": {
+      "country": "Cuba",
+      "region": "Caribbean"
+    },
+    "CV": {
+      "country": "Cabo Verde",
+      "region": "Western Africa"
+    },
+    "CW": {
+      "country": "Curaçao",
+      "region": "Caribbean"
+    },
+    "CX": {
+      "country": "Christmas Island",
+      "region": "Australia and New Zealand"
+    },
+    "CY": {
+      "country": "Cyprus",
+      "region": "Western Asia"
+    },
+    "CZ": {
+      "country": "Czechia",
+      "region": "Central Europe"
+    },
+    "DE": {
+      "country": "Germany",
+      "region": "Central Europe"
+    },
+    "DJ": {
+      "country": "Djibouti",
+      "region": "Eastern Africa"
+    },
+    "DK": {
+      "country": "Denmark",
+      "region": "Northern Europe"
+    },
+    "DM": {
+      "country": "Dominica",
+      "region": "Caribbean"
+    },
+    "DO": {
+      "country": "Dominican Republic",
+      "region": "Caribbean"
+    },
+    "DZ": {
+      "country": "Algeria",
+      "region": "Northern Africa"
+    },
+    "EC": {
+      "country": "Ecuador",
+      "region": "South America"
+    },
+    "EE": {
+      "country": "Estonia",
+      "region": "Northern Europe"
+    },
+    "EG": {
+      "country": "Egypt",
+      "region": "Northern Africa"
+    },
+    "EH": {
+      "country": "Western Sahara",
+      "region": "Northern Africa"
+    },
+    "ER": {
+      "country": "Eritrea",
+      "region": "Eastern Africa"
+    },
+    "ES": {
+      "country": "Spain",
+      "region": "Southern Europe"
+    },
+    "ET": {
+      "country": "Ethiopia",
+      "region": "Eastern Africa"
+    },
+    "FI": {
+      "country": "Finland",
+      "region": "Northern Europe"
+    },
+    "FJ": {
+      "country": "Fiji",
+      "region": "Melanesia"
+    },
+    "FK": {
+      "country": "Falkland Islands (Malvinas)",
+      "region": "South America"
+    },
+    "FM": {
+      "country": "Micronesia",
+      "region": "Micronesia"
+    },
+    "FO": {
+      "country": "Faroe Islands",
+      "region": "Northern Europe"
+    },
+    "FR": {
+      "country": "France",
+      "region": "Western Europe"
+    },
+    "GA": {
+      "country": "Gabon",
+      "region": "Middle Africa"
+    },
+    "GB": {
+      "country": "United Kingdom",
+      "region": "Northern Europe"
+    },
+    "GD": {
+      "country": "Grenada",
+      "region": "Caribbean"
+    },
+    "GE": {
+      "country": "Georgia",
+      "region": "Western Asia"
+    },
+    "GF": {
+      "country": "French Guiana",
+      "region": "South America"
+    },
+    "GG": {
+      "country": "Guernsey",
+      "region": "Northern Europe"
+    },
+    "GH": {
+      "country": "Ghana",
+      "region": "Western Africa"
+    },
+    "GI": {
+      "country": "Gibraltar",
+      "region": "Southern Europe"
+    },
+    "GL": {
+      "country": "Greenland",
+      "region": "North America"
+    },
+    "GM": {
+      "country": "Gambia",
+      "region": "Western Africa"
+    },
+    "GN": {
+      "country": "Guinea",
+      "region": "Western Africa"
+    },
+    "GP": {
+      "country": "Guadeloupe",
+      "region": "Caribbean"
+    },
+    "GQ": {
+      "country": "Equatorial Guinea",
+      "region": "Middle Africa"
+    },
+    "GR": {
+      "country": "Greece",
+      "region": "Southern Europe"
+    },
+    "GS": {
+      "country": "South Georgia and the South Sandwich Islands",
+      "region": "South America"
+    },
+    "GT": {
+      "country": "Guatemala",
+      "region": "Central America"
+    },
+    "GU": {
+      "country": "Guam",
+      "region": "Micronesia"
+    },
+    "GW": {
+      "country": "Guinea-Bissau",
+      "region": "Western Africa"
+    },
+    "GY": {
+      "country": "Guyana",
+      "region": "South America"
+    },
+    "HK": {
+      "country": "Hong Kong",
+      "region": "East Asia"
+    },
+    "HM": {
+      "country": "Heard Island and McDonald Islands",
+      "region": "Australia and New Zealand"
+    },
+    "HN": {
+      "country": "Honduras",
+      "region": "Central America"
+    },
+    "HR": {
+      "country": "Croatia",
+      "region": "Southern Europe"
+    },
+    "HT": {
+      "country": "Haiti",
+      "region": "Caribbean"
+    },
+    "HU": {
+      "country": "Hungary",
+      "region": "Central Europe"
+    },
+    "ID": {
+      "country": "Indonesia",
+      "region": "Southeast Asia"
+    },
+    "IE": {
+      "country": "Ireland",
+      "region": "Northern Europe"
+    },
+    "IL": {
+      "country": "Israel",
+      "region": "Middle East"
+    },
+    "IM": {
+      "country": "Isle of Man",
+      "region": "Northern Europe"
+    },
+    "IN": {
+      "country": "India",
+      "region": "South Asia"
+    },
+    "IO": {
+      "country": "British Indian Ocean Territory",
+      "region": "Eastern Africa"
+    },
+    "IQ": {
+      "country": "Iraq",
+      "region": "Middle East"
+    },
+    "IR": {
+      "country": "Iran",
+      "region": "Middle East"
+    },
+    "IS": {
+      "country": "Iceland",
+      "region": "Northern Europe"
+    },
+    "IT": {
+      "country": "Italy",
+      "region": "Southern Europe"
+    },
+    "JE": {
+      "country": "Jersey",
+      "region": "Northern Europe"
+    },
+    "JM": {
+      "country": "Jamaica",
+      "region": "Caribbean"
+    },
+    "JO": {
+      "country": "Jordan",
+      "region": "Middle East"
+    },
+    "JP": {
+      "country": "Japan",
+      "region": "East Asia"
+    },
+    "KE": {
+      "country": "Kenya",
+      "region": "Eastern Africa"
+    },
+    "KG": {
+      "country": "Kyrgyzstan",
+      "region": "Central Asia"
+    },
+    "KH": {
+      "country": "Cambodia",
+      "region": "Southeast Asia"
+    },
+    "KI": {
+      "country": "Kiribati",
+      "region": "Micronesia"
+    },
+    "KM": {
+      "country": "Comoros",
+      "region": "Eastern Africa"
+    },
+    "KN": {
+      "country": "Saint Kitts and Nevis",
+      "region": "Caribbean"
+    },
+    "KP": {
+      "country": "North Korea",
+      "region": "East Asia"
+    },
+    "KR": {
+      "country": "South Korea",
+      "region": "East Asia"
+    },
+    "KW": {
+      "country": "Kuwait",
+      "region": "Middle East"
+    },
+    "KY": {
+      "country": "Cayman Islands",
+      "region": "Caribbean"
+    },
+    "KZ": {
+      "country": "Kazakhstan",
+      "region": "Central Asia"
+    },
+    "LA": {
+      "country": "Laos",
+      "region": "Southeast Asia"
+    },
+    "LB": {
+      "country": "Lebanon",
+      "region": "Middle East"
+    },
+    "LC": {
+      "country": "Saint Lucia",
+      "region": "Caribbean"
+    },
+    "LI": {
+      "country": "Liechtenstein",
+      "region": "Central Europe"
+    },
+    "LK": {
+      "country": "Sri Lanka",
+      "region": "South Asia"
+    },
+    "LR": {
+      "country": "Liberia",
+      "region": "Western Africa"
+    },
+    "LS": {
+      "country": "Lesotho",
+      "region": "Southern Africa"
+    },
+    "LT": {
+      "country": "Lithuania",
+      "region": "Northern Europe"
+    },
+    "LU": {
+      "country": "Luxembourg",
+      "region": "Western Europe"
+    },
+    "LV": {
+      "country": "Latvia",
+      "region": "Northern Europe"
+    },
+    "LY": {
+      "country": "Libya",
+      "region": "Northern Africa"
+    },
+    "MA": {
+      "country": "Morocco",
+      "region": "Northern Africa"
+    },
+    "MC": {
+      "country": "Monaco",
+      "region": "Western Europe"
+    },
+    "MD": {
+      "country": "Moldova",
+      "region": "Eastern Europe"
+    },
+    "ME": {
+      "country": "Montenegro",
+      "region": "Southern Europe"
+    },
+    "MF": {
+      "country": "Saint Martin (French Part)",
+      "region": "Caribbean"
+    },
+    "MG": {
+      "country": "Madagascar",
+      "region": "Eastern Africa"
+    },
+    "MH": {
+      "country": "Marshall Islands",
+      "region": "Micronesia"
+    },
+    "MK": {
+      "country": "North Macedonia",
+      "region": "Southern Europe"
+    },
+    "ML": {
+      "country": "Mali",
+      "region": "Western Africa"
+    },
+    "MM": {
+      "country": "Myanmar",
+      "region": "Southeast Asia"
+    },
+    "MN": {
+      "country": "Mongolia",
+      "region": "East Asia"
+    },
+    "MO": {
+      "country": "Macao",
+      "region": "East Asia"
+    },
+    "MP": {
+      "country": "Northern Mariana Islands",
+      "region": "Micronesia"
+    },
+    "MQ": {
+      "country": "Martinique",
+      "region": "Caribbean"
+    },
+    "MR": {
+      "country": "Mauritania",
+      "region": "Western Africa"
+    },
+    "MS": {
+      "country": "Montserrat",
+      "region": "Caribbean"
+    },
+    "MT": {
+      "country": "Malta",
+      "region": "Southern Europe"
+    },
+    "MU": {
+      "country": "Mauritius",
+      "region": "Eastern Africa"
+    },
+    "MV": {
+      "country": "Maldives",
+      "region": "South Asia"
+    },
+    "MW": {
+      "country": "Malawi",
+      "region": "Eastern Africa"
+    },
+    "MX": {
+      "country": "Mexico",
+      "region": "North America"
+    },
+    "MY": {
+      "country": "Malaysia",
+      "region": "Southeast Asia"
+    },
+    "MZ": {
+      "country": "Mozambique",
+      "region": "Eastern Africa"
+    },
+    "NA": {
+      "country": "Namibia",
+      "region": "Southern Africa"
+    },
+    "NC": {
+      "country": "New Caledonia",
+      "region": "Melanesia"
+    },
+    "NE": {
+      "country": "Niger",
+      "region": "Western Africa"
+    },
+    "NF": {
+      "country": "Norfolk Island",
+      "region": "Australia and New Zealand"
+    },
+    "NG": {
+      "country": "Nigeria",
+      "region": "Western Africa"
+    },
+    "NI": {
+      "country": "Nicaragua",
+      "region": "Central America"
+    },
+    "NL": {
+      "country": "Netherlands (Kingdom of the)",
+      "region": "Western Europe"
+    },
+    "NO": {
+      "country": "Norway",
+      "region": "Northern Europe"
+    },
+    "NP": {
+      "country": "Nepal",
+      "region": "South Asia"
+    },
+    "NR": {
+      "country": "Naoero",
+      "region": "Micronesia"
+    },
+    "NU": {
+      "country": "Niue",
+      "region": "Polynesia"
+    },
+    "NZ": {
+      "country": "New Zealand",
+      "region": "Australia and New Zealand"
+    },
+    "OM": {
+      "country": "Oman",
+      "region": "Middle East"
+    },
+    "PA": {
+      "country": "Panama",
+      "region": "Central America"
+    },
+    "PE": {
+      "country": "Peru",
+      "region": "South America"
+    },
+    "PF": {
+      "country": "French Polynesia",
+      "region": "Polynesia"
+    },
+    "PG": {
+      "country": "Papua New Guinea",
+      "region": "Melanesia"
+    },
+    "PH": {
+      "country": "Philippines",
+      "region": "Southeast Asia"
+    },
+    "PK": {
+      "country": "Pakistan",
+      "region": "South Asia"
+    },
+    "PL": {
+      "country": "Poland",
+      "region": "Central Europe"
+    },
+    "PM": {
+      "country": "Saint Pierre and Miquelon",
+      "region": "North America"
+    },
+    "PN": {
+      "country": "Pitcairn",
+      "region": "Polynesia"
+    },
+    "PR": {
+      "country": "Puerto Rico",
+      "region": "Caribbean"
+    },
+    "PS": {
+      "country": "Palestine",
+      "region": "Middle East"
+    },
+    "PT": {
+      "country": "Portugal",
+      "region": "Southern Europe"
+    },
+    "PW": {
+      "country": "Palau",
+      "region": "Micronesia"
+    },
+    "PY": {
+      "country": "Paraguay",
+      "region": "South America"
+    },
+    "QA": {
+      "country": "Qatar",
+      "region": "Middle East"
+    },
+    "RE": {
+      "country": "Réunion",
+      "region": "Eastern Africa"
+    },
+    "RO": {
+      "country": "Romania",
+      "region": "Eastern Europe"
+    },
+    "RS": {
+      "country": "Serbia",
+      "region": "Southern Europe"
+    },
+    "RU": {
+      "country": "Russia",
+      "region": "Eastern Europe"
+    },
+    "RW": {
+      "country": "Rwanda",
+      "region": "Eastern Africa"
+    },
+    "SA": {
+      "country": "Saudi Arabia",
+      "region": "Middle East"
+    },
+    "SB": {
+      "country": "Solomon Islands",
+      "region": "Melanesia"
+    },
+    "SC": {
+      "country": "Seychelles",
+      "region": "Eastern Africa"
+    },
+    "SD": {
+      "country": "Sudan",
+      "region": "Northern Africa"
+    },
+    "SE": {
+      "country": "Sweden",
+      "region": "Northern Europe"
+    },
+    "SG": {
+      "country": "Singapore",
+      "region": "Southeast Asia"
+    },
+    "SH": {
+      "country": "Saint Helena",
+      "region": "Western Africa"
+    },
+    "SI": {
+      "country": "Slovenia",
+      "region": "Central Europe"
+    },
+    "SJ": {
+      "country": "Svalbard and Jan Mayen Islands",
+      "region": "Northern Europe"
+    },
+    "SK": {
+      "country": "Slovakia",
+      "region": "Central Europe"
+    },
+    "SL": {
+      "country": "Sierra Leone",
+      "region": "Western Africa"
+    },
+    "SM": {
+      "country": "San Marino",
+      "region": "Southern Europe"
+    },
+    "SN": {
+      "country": "Senegal",
+      "region": "Western Africa"
+    },
+    "SO": {
+      "country": "Somalia",
+      "region": "Eastern Africa"
+    },
+    "SR": {
+      "country": "Suriname",
+      "region": "South America"
+    },
+    "SS": {
+      "country": "South Sudan",
+      "region": "Eastern Africa"
+    },
+    "ST": {
+      "country": "Sao Tome and Principe",
+      "region": "Middle Africa"
+    },
+    "SV": {
+      "country": "El Salvador",
+      "region": "Central America"
+    },
+    "SX": {
+      "country": "Sint Maarten (Dutch part)",
+      "region": "Caribbean"
+    },
+    "SY": {
+      "country": "Syria",
+      "region": "Middle East"
+    },
+    "SZ": {
+      "country": "Eswatini",
+      "region": "Southern Africa"
+    },
+    "TC": {
+      "country": "Turks and Caicos Islands",
+      "region": "Caribbean"
+    },
+    "TD": {
+      "country": "Chad",
+      "region": "Middle Africa"
+    },
+    "TF": {
+      "country": "French Southern Territories",
+      "region": "Eastern Africa"
+    },
+    "TG": {
+      "country": "Togo",
+      "region": "Western Africa"
+    },
+    "TH": {
+      "country": "Thailand",
+      "region": "Southeast Asia"
+    },
+    "TJ": {
+      "country": "Tajikistan",
+      "region": "Central Asia"
+    },
+    "TK": {
+      "country": "Tokelau",
+      "region": "Polynesia"
+    },
+    "TL": {
+      "country": "Timor-Leste",
+      "region": "Southeast Asia"
+    },
+    "TM": {
+      "country": "Turkmenistan",
+      "region": "Central Asia"
+    },
+    "TN": {
+      "country": "Tunisia",
+      "region": "Northern Africa"
+    },
+    "TO": {
+      "country": "Tonga",
+      "region": "Polynesia"
+    },
+    "TR": {
+      "country": "Türkiye",
+      "region": "Middle East"
+    },
+    "TT": {
+      "country": "Trinidad and Tobago",
+      "region": "Caribbean"
+    },
+    "TV": {
+      "country": "Tuvalu",
+      "region": "Polynesia"
+    },
+    "TW": {
+      "country": "Taiwan",
+      "region": "East Asia"
+    },
+    "TZ": {
+      "country": "Tanzania",
+      "region": "Eastern Africa"
+    },
+    "UA": {
+      "country": "Ukraine",
+      "region": "Eastern Europe"
+    },
+    "UG": {
+      "country": "Uganda",
+      "region": "Eastern Africa"
+    },
+    "UM": {
+      "country": "United States Minor Outlying Islands",
+      "region": "Micronesia"
+    },
+    "US": {
+      "country": "United States",
+      "region": "North America"
+    },
+    "UY": {
+      "country": "Uruguay",
+      "region": "South America"
+    },
+    "UZ": {
+      "country": "Uzbekistan",
+      "region": "Central Asia"
+    },
+    "VA": {
+      "country": "Holy See",
+      "region": "Southern Europe"
+    },
+    "VC": {
+      "country": "Saint Vincent and the Grenadines",
+      "region": "Caribbean"
+    },
+    "VE": {
+      "country": "Venezuela",
+      "region": "South America"
+    },
+    "VG": {
+      "country": "British Virgin Islands",
+      "region": "Caribbean"
+    },
+    "VI": {
+      "country": "United States Virgin Islands",
+      "region": "Caribbean"
+    },
+    "VN": {
+      "country": "Vietnam",
+      "region": "Southeast Asia"
+    },
+    "VU": {
+      "country": "Vanuatu",
+      "region": "Melanesia"
+    },
+    "WF": {
+      "country": "Wallis and Futuna Islands",
+      "region": "Polynesia"
+    },
+    "WS": {
+      "country": "Samoa",
+      "region": "Polynesia"
+    },
+    "YE": {
+      "country": "Yemen",
+      "region": "Middle East"
+    },
+    "YT": {
+      "country": "Mayotte",
+      "region": "Eastern Africa"
+    },
+    "ZA": {
+      "country": "South Africa",
+      "region": "Southern Africa"
+    },
+    "ZM": {
+      "country": "Zambia",
+      "region": "Eastern Africa"
+    },
+    "ZW": {
+      "country": "Zimbabwe",
+      "region": "Eastern Africa"
+    }
+  }
+}

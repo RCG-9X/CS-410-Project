@@ -1,0 +1,38 @@
+{
+  "reference_date": "2026-12-05",
+  "reference_timezone": "America/Chicago",
+  "window_start_inclusive": "2026-09-05",
+  "opportunities": 1126,
+  "target": 1000,
+  "companies": 699,
+  "counts_by_primary_platform": {
+    "linkedin": 1126,
+    "instagram": 0,
+    "x": 0
+  },
+  "counts_by_content_type": {
+    "metadata_and_detail_terms": 628,
+    "metadata_only": 498
+  },
+  "counts_by_opportunity_type": {
+    "internship": 1080,
+    "graduate_development_program": 42,
+    "research_internship": 4
+  },
+  "counts_by_date_evidence": {
+    "relative_index_listing_label": 1126
+  },
+  "counts_by_application_status": {
+    "unknown": 1126
+  },
+  "detail_enriched_subset": 628,
+  "excluded": {},
+  "source_listing_count": 26,
+  "limitations": [
+    "Snapshot for retrieval research; current application availability has not been verified.",
+    "LinkedIn relative labels refer to indexed listings and may reflect reposts. Exact dates remain null.",
+    "Detail terms are automatically matched against readable text using the CareerLens seed vocabulary.",
+    "Detail terms are not full descriptions, manually labeled relevance or ground truth job requirements.",
+    "The dataset is not representative of the three platforms."
+  ]
+}

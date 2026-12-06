@@ -1,0 +1,243 @@
+{
+  "$defs": {
+    "ExtractedEducation": {
+      "additionalProperties": false,
+      "properties": {
+        "institution": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Institution"
+        },
+        "degree": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Degree"
+        },
+        "field_of_study": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Field Of Study"
+        },
+        "graduation": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Graduation"
+        },
+        "evidence": {
+          "title": "Evidence",
+          "type": "string"
+        }
+      },
+      "required": [
+        "institution",
+        "degree",
+        "field_of_study",
+        "graduation",
+        "evidence"
+      ],
+      "title": "ExtractedEducation",
+      "type": "object"
+    },
+    "ExtractedExperience": {
+      "additionalProperties": false,
+      "properties": {
+        "organization": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Organization"
+        },
+        "title": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Title"
+        },
+        "description": {
+          "title": "Description",
+          "type": "string"
+        },
+        "evidence": {
+          "title": "Evidence",
+          "type": "string"
+        }
+      },
+      "required": [
+        "organization",
+        "title",
+        "description",
+        "evidence"
+      ],
+      "title": "ExtractedExperience",
+      "type": "object"
+    },
+    "ExtractedProject": {
+      "additionalProperties": false,
+      "properties": {
+        "title": {
+          "title": "Title",
+          "type": "string"
+        },
+        "description": {
+          "title": "Description",
+          "type": "string"
+        },
+        "skills": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Skills",
+          "type": "array"
+        },
+        "evidence": {
+          "title": "Evidence",
+          "type": "string"
+        }
+      },
+      "required": [
+        "title",
+        "description",
+        "skills",
+        "evidence"
+      ],
+      "title": "ExtractedProject",
+      "type": "object"
+    },
+    "ExtractedTerm": {
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "evidence": {
+          "title": "Evidence",
+          "type": "string"
+        }
+      },
+      "required": [
+        "name",
+        "evidence"
+      ],
+      "title": "ExtractedTerm",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "description": "All fields are required, including nulls/empty lists, for strict Azure JSON output.",
+  "properties": {
+    "education": {
+      "items": {
+        "$ref": "#/$defs/ExtractedEducation"
+      },
+      "title": "Education",
+      "type": "array"
+    },
+    "skills": {
+      "items": {
+        "$ref": "#/$defs/ExtractedTerm"
+      },
+      "title": "Skills",
+      "type": "array"
+    },
+    "projects": {
+      "items": {
+        "$ref": "#/$defs/ExtractedProject"
+      },
+      "title": "Projects",
+      "type": "array"
+    },
+    "experience": {
+      "items": {
+        "$ref": "#/$defs/ExtractedExperience"
+      },
+      "title": "Experience",
+      "type": "array"
+    },
+    "interests": {
+      "items": {
+        "$ref": "#/$defs/ExtractedTerm"
+      },
+      "title": "Interests",
+      "type": "array"
+    },
+    "target_roles": {
+      "items": {
+        "$ref": "#/$defs/ExtractedTerm"
+      },
+      "title": "Target Roles",
+      "type": "array"
+    },
+    "locations": {
+      "items": {
+        "$ref": "#/$defs/ExtractedTerm"
+      },
+      "title": "Locations",
+      "type": "array"
+    },
+    "availability": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/ExtractedTerm"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "constraints": {
+      "items": {
+        "$ref": "#/$defs/ExtractedTerm"
+      },
+      "title": "Constraints",
+      "type": "array"
+    }
+  },
+  "required": [
+    "education",
+    "skills",
+    "projects",
+    "experience",
+    "interests",
+    "target_roles",
+    "locations",
+    "availability",
+    "constraints"
+  ],
+  "title": "Extraction",
+  "type": "object"
+}

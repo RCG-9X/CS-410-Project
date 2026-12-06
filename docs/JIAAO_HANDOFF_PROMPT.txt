@@ -1,0 +1,51 @@
+我是 Jiaao Zhang。请在当前项目中实现 UIUC CS410 课程项目 CareerLens 的岗位检索、推荐、结果页和评价脚本。先核对仓库和课程 proposal，然后直接开始实现。
+
+一、先读 TextData 原帖
+
+在课程 TextData 找到 “CareerLens: A Resume-Aware Career Information Retrieval System”，成员 Junwei Pan（junweip2）、Jiaao Zhang（jiaao2）。读取原 proposal 和 #progress，核对 Push、Pull、相关性评价和可选反馈。只读取原帖。若无法访问，说明缺少链接或登录状态，同时根据本文件与本地仓库继续开发。
+
+二、已有数据和分工
+
+项目使用本地 Python 后端和网页。Demo 流程是选择下拉方向或上传简历、确认画像、查看首轮推荐，然后可以搜索。不做账号登录、用户信息持久化或云端数据库。画像仅在当前页面内存中使用。
+
+Junwei 负责下拉菜单、简历提取、确认画像以及岗位预计算。你负责接收画像和岗位语料，完成搜索、推荐、结果页和评价。仓库中的岗位分析结果已经生成，你不需要 Azure Key，也不需要重新运行岗位分析。用下拉菜单或示例画像可以跑完整的本地搜索和推荐。只有使用真实简历进行 AI 提取时才需要 Junwei 配好的 Azure 环境。
+
+三、数据文件与接口
+
+- data/social_opportunities_2026-12-05/opportunities.jsonl 是原始语料，含 doc_id、title、company、content、source_url 及其他元数据。
+- data/social_opportunities_2026-12-05/opportunity_topics.jsonl 是已生成的评分文件，含 doc_id、topic_scores、opportunity_type、country_codes、locations、summary 和分析依据。
+- data/topics/topic_catalog.json 定义 100 个细分 topic 的稳定 ID、标签和别名。16 个大类用于组织目录。可参考同目录 topic_seeds.json 中的词表定义。
+- data/geography/country_regions.json 定义国家代码及项目采用的地区。按这些固定地区值做查询映射和筛选。
+- 检查现有 careerlens/server.py、careerlens/models.py、careerlens/topics.py 和 careerlens/static/。以实际仓库为准，验证后再改动，避免和 Junwei 同时修改画像确认逻辑。
+
+两份 JSONL 各有 1,126 条，按 doc_id 一一关联。启动时读入内存并建立索引。保留原语料的标题、公司、文本和原帖 URL，使用分析文件的结构化地点、类型、简介和 topic 分数。下面是对接格式示例，demo-001 只用于说明结构。
+
+用户画像的兴趣分量：
+{"topic_scores": {"embedded_systems": 3, "networking": 2}}
+
+岗位的评分与属性：
+{"doc_id": "demo-001", "topic_scores": {"embedded_systems": 3, "networking": 2}, "opportunity_type": "internship", "country_codes": ["SG"], "locations": [{"country": "Singapore", "region": "Southeast Asia"}], "summary": "Develop Wi-Fi drivers and diagnose TCP/IP connectivity issues."}
+
+topic_scores 用稀疏字典表示 100 维向量，缺失维度按 0。用户分数表示明确的求职兴趣；岗位分数 3、2、1 分别表示核心职责、经常涉及、辅助职责或弱线索。岗位可同时覆盖多个方向。地点和机会类型是单独字段。225 条记录的岗位向量为空，这些岗位仍保留 BM25 和属性搜索能力。对于空的用户向量或岗位向量，跳过 topic 相似度计算。
+
+四、需要实现的功能
+
+1. BM25。索引现有岗位 content，检查标题已包含在 content 中的情况。统一查询和文档的分词，保留 C++ 等技术词。保留纯 BM25 的搜索入口用于实验，排序并列时使用稳定顺序。
+
+2. Pull 搜索。支持岗位名称、公司、专业方向、机会类型、国家和地区，以及这些属性的组合。先识别明确筛选条件，比如「东南亚的网络实习」识别出 Southeast Asia、internship 和网络方向。用中英文地名、类型名和 topic 别名做第一版查询解析；不依赖 Azure。对于「美国的毕业生项目」这种只有属性的查询，可以直接返回满足字段条件的候选。
+
+   并行做两路候选召回，一路是 BM25，另一路把查询映射为细分 topic，按查询向量与岗位向量的匹配程度召回。合并去重。两路都要遵守用户明确给出的地区和机会类型，未知地区不算匹配指定国家。查询意图主导排名，画像匹配只作为辅助。融合时在同一量纲上组合分数，或使用排名融合，并记录所采用的策略。第一版不做自动加同义词后再搜的 query expansion。
+
+3. Push 推荐。确认画像后自动显示推荐。按照用户与岗位的 topic cosine 排序，并应用用户明确选择的属性条件。只有非零 topic 重合才算个性化匹配。画像或匹配为空时，显示明确提示，或者单独标为通用机会。根据画像生成检索词可以留作对照，不是本轮联调的前置条件。
+
+4. 服务和结果页。提供可独立调用的 search(query, profile, top_k) 和 recommend(profile, top_k)，并接到现有本地后端。推荐和搜索共用结果卡片，展示标题、公司、地点、机会类型、summary 和「查看原帖」链接（使用 source_url）。首次进入显示推荐，随后可搜索、清空搜索返回推荐和查看无结果提示。和 Junwei 约定画像确认后传递 topic_scores 的交接点。
+
+5. 评价。使用固定语料与相同的显式筛选条件，比较纯 BM25、BM25 加 topic 召回，以及加画像后的 Pull。Push 对比一套预先固定的通用排序和画像推荐。计算 Precision@K 和 nDCG@K，相关性标签由团队人工标注，独立于模型生成的 topic 分数。优先挑正文或简介证据较丰富的小集合做标注，并记录空向量等语料局限。隐式反馈仍是可选扩展。
+
+五、验收与交付
+
+- 本地不配置 Azure 时，使用示例画像能展示推荐，然后切换到搜索并打开原帖。
+- 用小型 fixture 验证「东南亚的网络实习」能找出一个带 networking 评分、正文没有 network 字样的岗位，且排除地区或类型不符的岗位。固定 fixture 用于验证逻辑，再用真实语料检查效果。
+- 「美国的毕业生项目」能纯按属性返回。缺少 topic_scores 的真实岗位仍可按文本找到。
+- 同一 query 可分别运行 BM25 基线和个性化版本。用户常看数据工程时，显式搜索市场实习仍由本次搜索意图主导。
+- 记录实际修改、可复现的启动步骤和已运行的验证。先跑通本地主线，再做其它改进。

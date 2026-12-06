@@ -1,0 +1,4120 @@
+{
+  "model_kind": "manually_seeded_topic_word_prior",
+  "fitted_to_corpus": false,
+  "topic_count": 100,
+  "vocabulary_size": 870,
+  "domains": [
+    {
+      "id": "ai_ml",
+      "label": "AI and Machine Learning",
+      "label_zh": "人工智能与机器学习",
+      "topics": [
+        {
+          "id": "machine_learning",
+          "label": "Machine Learning",
+          "label_zh": "机器学习",
+          "keyword_count": 13,
+          "top_words": [
+            {
+              "word": "learning",
+              "probability": 0.25201399300349825
+            },
+            {
+              "word": "classification",
+              "probability": 0.06614442778610695
+            },
+            {
+              "word": "regression",
+              "probability": 0.06614442778610695
+            },
+            {
+              "word": "machine",
+              "probability": 0.062013993003498254
+            },
+            {
+              "word": "supervised",
+              "probability": 0.062013993003498254
+            },
+            {
+              "word": "unsupervised",
+              "probability": 0.062013993003498254
+            },
+            {
+              "word": "cross",
+              "probability": 0.03310094952523738
+            },
+            {
+              "word": "engineering",
+              "probability": 0.03310094952523738
+            }
+          ]
+        },
+        {
+          "id": "deep_learning",
+          "label": "Deep Learning",
+          "label_zh": "深度学习",
+          "keyword_count": 16,
+          "top_words": [
+            {
+              "word": "neural",
+              "probability": 0.1208008765401472
+            },
+            {
+              "word": "network",
+              "probability": 0.0695418837343918
+            },
+            {
+              "word": "attention",
+              "probability": 0.05473373025717357
+            },
+            {
+              "word": "backpropagation",
+              "probability": 0.05473373025717357
+            },
+            {
+              "word": "cnn",
+              "probability": 0.05473373025717357
+            },
+            {
+              "word": "gnn",
+              "probability": 0.05473373025717357
+            },
+            {
+              "word": "lstm",
+              "probability": 0.05473373025717357
+            },
+            {
+              "word": "pytorch",
+              "probability": 0.05473373025717357
+            }
+          ]
+        },
+        {
+          "id": "artificial_intelligence",
+          "label": "Artificial Intelligence",
+          "label_zh": "人工智能",
+          "keyword_count": 10,
+          "top_words": [
+            {
+              "word": "ai",
+              "probability": 0.1566508778577744
+            },
+            {
+              "word": "intelligent",
+              "probability": 0.12533219653909305
+            },
+            {
+              "word": "reasoning",
+              "probability": 0.08357395478085133
+            },
+            {
+              "word": "systems",
+              "probability": 0.08357395478085133
+            },
+            {
+              "word": "artificial",
+              "probability": 0.07835417456107112
+            },
+            {
+              "word": "intelligence",
+              "probability": 0.07835417456107112
+            },
+            {
+              "word": "knowledge",
+              "probability": 0.07835417456107112
+            },
+            {
+              "word": "representation",
+              "probability": 0.07835417456107112
+            }
+          ]
+        },
+        {
+          "id": "generative_ai",
+          "label": "Generative AI",
+          "label_zh": "生成式人工智能",
+          "keyword_count": 12,
+          "top_words": [
+            {
+              "word": "model",
+              "probability": 0.16874906004941453
+            },
+            {
+              "word": "generative",
+              "probability": 0.13323504135782574
+            },
+            {
+              "word": "multimodal",
+              "probability": 0.10659952733913416
+            },
+            {
+              "word": "gan",
+              "probability": 0.07108550864754538
+            },
+            {
+              "word": "genai",
+              "probability": 0.07108550864754538
+            },
+            {
+              "word": "generation",
+              "probability": 0.07108550864754538
+            },
+            {
+              "word": "vae",
+              "probability": 0.07108550864754538
+            },
+            {
+              "word": "ai",
+              "probability": 0.06664625631109679
+            }
+          ]
+        },
+        {
+          "id": "large_language_models",
+          "label": "Large Language Models",
+          "label_zh": "大语言模型",
+          "keyword_count": 15,
+          "top_words": [
+            {
+              "word": "language",
+              "probability": 0.13905238220584362
+            },
+            {
+              "word": "llm",
+              "probability": 0.13784373080635254
+            },
+            {
+              "word": "models",
+              "probability": 0.07378520663332455
+            },
+            {
+              "word": "model",
+              "probability": 0.0653246468368869
+            },
+            {
+              "word": "lora",
+              "probability": 0.05807273843994033
+            },
+            {
+              "word": "pretraining",
+              "probability": 0.05807273843994033
+            },
+            {
+              "word": "tokenization",
+              "probability": 0.05807273843994033
+            },
+            {
+              "word": "transformer",
+              "probability": 0.05807273843994033
+            }
+          ]
+        },
+        {
+          "id": "agentic_ai",
+          "label": "Agentic AI",
+          "label_zh": "智能体",
+          "keyword_count": 18,
+          "top_words": [
+            {
+              "word": "agent",
+              "probability": 0.1876370890987627
+            },
+            {
+              "word": "ai",
+              "probability": 0.11502562413060986
+            },
+            {
+              "word": "agentic",
+              "probability": 0.09384728018156527
+            },
+            {
+              "word": "agents",
+              "probability": 0.08880481733655465
+            },
+            {
+              "word": "calling",
+              "probability": 0.06964345852551432
+            },
+            {
+              "word": "intelligent",
+              "probability": 0.04846511457646972
+            },
+            {
+              "word": "tools",
+              "probability": 0.04846511457646972
+            },
+            {
+              "word": "multi",
+              "probability": 0.045439636869463354
+            }
+          ]
+        },
+        {
+          "id": "recommender_systems",
+          "label": "Recommender Systems",
+          "label_zh": "推荐系统",
+          "keyword_count": 13,
+          "top_words": [
+            {
+              "word": "system",
+              "probability": 0.12960292580982236
+            },
+            {
+              "word": "recommendation",
+              "probability": 0.12240595611285265
+            },
+            {
+              "word": "recommender",
+              "probability": 0.09937565308254963
+            },
+            {
+              "word": "personalization",
+              "probability": 0.06914838035527691
+            },
+            {
+              "word": "systems",
+              "probability": 0.06914838035527691
+            },
+            {
+              "word": "collaborative",
+              "probability": 0.0648301985370951
+            },
+            {
+              "word": "filtering",
+              "probability": 0.0648301985370951
+            },
+            {
+              "word": "factorization",
+              "probability": 0.03460292580982236
+            }
+          ]
+        },
+        {
+          "id": "planning_and_search",
+          "label": "Planning and Search",
+          "label_zh": "规划与搜索",
+          "keyword_count": 10,
+          "top_words": [
+            {
+              "word": "planning",
+              "probability": 0.2140684602753568
+            },
+            {
+              "word": "search",
+              "probability": 0.19840911961601618
+            },
+            {
+              "word": "star",
+              "probability": 0.08357395478085133
+            },
+            {
+              "word": "automated",
+              "probability": 0.07835417456107112
+            },
+            {
+              "word": "heuristic",
+              "probability": 0.07835417456107112
+            },
+            {
+              "word": "constraint",
+              "probability": 0.04181571302260957
+            },
+            {
+              "word": "path",
+              "probability": 0.04181571302260957
+            },
+            {
+              "word": "problem",
+              "probability": 0.04181571302260957
+            }
+          ]
+        },
+        {
+          "id": "natural_language_processing",
+          "label": "Natural Language Processing",
+          "label_zh": "自然语言处理",
+          "keyword_count": 13,
+          "top_words": [
+            {
+              "word": "language",
+              "probability": 0.12534732633683157
+            },
+            {
+              "word": "nlp",
+              "probability": 0.1239705147426287
+            },
+            {
+              "word": "parser",
+              "probability": 0.06614442778610695
+            },
+            {
+              "word": "parsing",
+              "probability": 0.06614442778610695
+            },
+            {
+              "word": "tokenization",
+              "probability": 0.06614442778610695
+            },
+            {
+              "word": "modeling",
+              "probability": 0.062013993003498254
+            },
+            {
+              "word": "natural",
+              "probability": 0.04136181909045477
+            },
+            {
+              "word": "processing",
+              "probability": 0.04136181909045477
+            }
+          ]
+        },
+        {
+          "id": "computer_vision",
+          "label": "Computer Vision",
+          "label_zh": "计算机视觉",
+          "keyword_count": 12,
+          "top_words": [
+            {
+              "word": "image",
+              "probability": 0.13767429369427434
+            },
+            {
+              "word": "recognition",
+              "probability": 0.13767429369427434
+            },
+            {
+              "word": "imaging",
+              "probability": 0.07108550864754538
+            },
+            {
+              "word": "opencv",
+              "probability": 0.07108550864754538
+            },
+            {
+              "word": "visual",
+              "probability": 0.07108550864754538
+            },
+            {
+              "word": "computer",
+              "probability": 0.06664625631109679
+            },
+            {
+              "word": "detection",
+              "probability": 0.06664625631109679
+            },
+            {
+              "word": "object",
+              "probability": 0.06664625631109679
+            }
+          ]
+        },
+        {
+          "id": "robotics",
+          "label": "Robotics",
+          "label_zh": "机器人",
+          "keyword_count": 14,
+          "top_words": [
+            {
+              "word": "robot",
+              "probability": 0.20473226801233527
+            },
+            {
+              "word": "robotics",
+              "probability": 0.1159111298009532
+            },
+            {
+              "word": "autonomous",
+              "probability": 0.08887860947574992
+            },
+            {
+              "word": "manipulation",
+              "probability": 0.06184608915054667
+            },
+            {
+              "word": "manipulator",
+              "probability": 0.06184608915054667
+            },
+            {
+              "word": "robotic",
+              "probability": 0.06184608915054667
+            },
+            {
+              "word": "ros",
+              "probability": 0.06184608915054667
+            },
+            {
+              "word": "slam",
+              "probability": 0.06184608915054667
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "data_search",
+      "label": "Data, Search and Analytics",
+      "label_zh": "数据、搜索与分析",
+      "topics": [
+        {
+          "id": "databases",
+          "label": "Databases",
+          "label_zh": "数据库",
+          "keyword_count": 16,
+          "top_words": [
+            {
+              "word": "database",
+              "probability": 0.1952629507164226
+            },
+            {
+              "word": "relational",
+              "probability": 0.10091363564792946
+            },
+            {
+              "word": "sql",
+              "probability": 0.09766021099039522
+            },
+            {
+              "word": "query",
+              "probability": 0.07813966304518973
+            },
+            {
+              "word": "management",
+              "probability": 0.07488623838765548
+            },
+            {
+              "word": "dbms",
+              "probability": 0.052112265784915755
+            },
+            {
+              "word": "indexing",
+              "probability": 0.052112265784915755
+            },
+            {
+              "word": "mysql",
+              "probability": 0.052112265784915755
+            }
+          ]
+        },
+        {
+          "id": "data_systems",
+          "label": "Data Systems",
+          "label_zh": "数据系统",
+          "keyword_count": 10,
+          "top_words": [
+            {
+              "word": "data",
+              "probability": 0.360222306429203
+            },
+            {
+              "word": "hadoop",
+              "probability": 0.08357395478085133
+            },
+            {
+              "word": "spark",
+              "probability": 0.08357395478085133
+            },
+            {
+              "word": "distributed",
+              "probability": 0.07835417456107112
+            },
+            {
+              "word": "storage",
+              "probability": 0.07835417456107112
+            },
+            {
+              "word": "systems",
+              "probability": 0.07835417456107112
+            },
+            {
+              "word": "big",
+              "probability": 0.04181571302260957
+            },
+            {
+              "word": "lake",
+              "probability": 0.04181571302260957
+            }
+          ]
+        },
+        {
+          "id": "data_mining",
+          "label": "Data Mining",
+          "label_zh": "数据挖掘",
+          "keyword_count": 9,
+          "top_words": [
+            {
+              "word": "mining",
+              "probability": 0.1717442182523196
+            },
+            {
+              "word": "clustering",
+              "probability": 0.09162373632460878
+            },
+            {
+              "word": "data",
+              "probability": 0.08590084475834373
+            },
+            {
+              "word": "discovery",
+              "probability": 0.08590084475834373
+            },
+            {
+              "word": "knowledge",
+              "probability": 0.08590084475834373
+            },
+            {
+              "word": "pattern",
+              "probability": 0.08590084475834373
+            },
+            {
+              "word": "anomaly",
+              "probability": 0.045840603794488295
+            },
+            {
+              "word": "association",
+              "probability": 0.045840603794488295
+            }
+          ]
+        },
+        {
+          "id": "data_science",
+          "label": "Data Science",
+          "label_zh": "数据科学",
+          "keyword_count": 13,
+          "top_words": [
+            {
+              "word": "data",
+              "probability": 0.2764211076280042
+            },
+            {
+              "word": "analysis",
+              "probability": 0.10801201671891328
+            },
+            {
+              "word": "experimentation",
+              "probability": 0.06914838035527691
+            },
+            {
+              "word": "notebook",
+              "probability": 0.06914838035527691
+            },
+            {
+              "word": "pandas",
+              "probability": 0.06914838035527691
+            },
+            {
+              "word": "science",
+              "probability": 0.0648301985370951
+            },
+            {
+              "word": "exploratory",
+              "probability": 0.043239289446186
+            },
+            {
+              "word": "modeling",
+              "probability": 0.03460292580982236
+            }
+          ]
+        },
+        {
+          "id": "information_retrieval",
+          "label": "Information Retrieval",
+          "label_zh": "信息检索",
+          "keyword_count": 16,
+          "top_words": [
+            {
+              "word": "bm25",
+              "probability": 0.09634125504815161
+            },
+            {
+              "word": "search",
+              "probability": 0.07387503883193539
+            },
+            {
+              "word": "ndcg",
+              "probability": 0.05140882261571916
+            },
+            {
+              "word": "precision",
+              "probability": 0.05140882261571916
+            },
+            {
+              "word": "recall",
+              "probability": 0.05140882261571916
+            },
+            {
+              "word": "document",
+              "probability": 0.04819936315625971
+            },
+            {
+              "word": "engine",
+              "probability": 0.04819936315625971
+            },
+            {
+              "word": "idf",
+              "probability": 0.04819936315625971
+            }
+          ]
+        },
+        {
+          "id": "data_engineering",
+          "label": "Data Engineering",
+          "label_zh": "数据工程",
+          "keyword_count": 16,
+          "top_words": [
+            {
+              "word": "data",
+              "probability": 0.2054628766697732
+            },
+            {
+              "word": "elt",
+              "probability": 0.09634125504815161
+            },
+            {
+              "word": "etl",
+              "probability": 0.09634125504815161
+            },
+            {
+              "word": "airflow",
+              "probability": 0.05140882261571916
+            },
+            {
+              "word": "dbt",
+              "probability": 0.05140882261571916
+            },
+            {
+              "word": "kafka",
+              "probability": 0.05140882261571916
+            },
+            {
+              "word": "spark",
+              "probability": 0.05140882261571916
+            },
+            {
+              "word": "sql",
+              "probability": 0.05140882261571916
+            }
+          ]
+        },
+        {
+          "id": "business_intelligence",
+          "label": "Business Intelligence",
+          "label_zh": "商业智能",
+          "keyword_count": 12,
+          "top_words": [
+            {
+              "word": "business",
+              "probability": 0.1250574712643678
+            },
+            {
+              "word": "dashboard",
+              "probability": 0.1250574712643678
+            },
+            {
+              "word": "reporting",
+              "probability": 0.1250574712643678
+            },
+            {
+              "word": "looker",
+              "probability": 0.06672413793103449
+            },
+            {
+              "word": "metrics",
+              "probability": 0.06672413793103449
+            },
+            {
+              "word": "sql",
+              "probability": 0.06672413793103449
+            },
+            {
+              "word": "tableau",
+              "probability": 0.06672413793103449
+            },
+            {
+              "word": "analytics",
+              "probability": 0.06255747126436782
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "software_product",
+      "label": "Software and Product",
+      "label_zh": "软件与产品",
+      "topics": [
+        {
+          "id": "python_programming",
+          "label": "Python Programming",
+          "label_zh": "Python 编程",
+          "keyword_count": 9,
+          "top_words": [
+            {
+              "word": "python",
+              "probability": 0.28130747126436784
+            },
+            {
+              "word": "numpy",
+              "probability": 0.10005747126436781
+            },
+            {
+              "word": "pandas",
+              "probability": 0.10005747126436781
+            },
+            {
+              "word": "pip",
+              "probability": 0.10005747126436781
+            },
+            {
+              "word": "pytest",
+              "probability": 0.10005747126436781
+            },
+            {
+              "word": "scipy",
+              "probability": 0.10005747126436781
+            },
+            {
+              "word": "programming",
+              "probability": 0.09380747126436782
+            },
+            {
+              "word": "automation",
+              "probability": 0.037557471264367814
+            }
+          ]
+        },
+        {
+          "id": "cpp_programming",
+          "label": "C/C++ Programming",
+          "label_zh": "C/C++ 编程",
+          "keyword_count": 11,
+          "top_words": [
+            {
+              "word": "c++",
+              "probability": 0.14399686520376176
+            },
+            {
+              "word": "cpp",
+              "probability": 0.14399686520376176
+            },
+            {
+              "word": "programming",
+              "probability": 0.11201033321722977
+            },
+            {
+              "word": "c",
+              "probability": 0.09761639382329036
+            },
+            {
+              "word": "cmake",
+              "probability": 0.07682514803204459
+            },
+            {
+              "word": "pointers",
+              "probability": 0.07682514803204459
+            },
+            {
+              "word": "stl",
+              "probability": 0.07682514803204459
+            },
+            {
+              "word": "templates",
+              "probability": 0.07682514803204459
+            }
+          ]
+        },
+        {
+          "id": "java_programming",
+          "label": "Java Programming",
+          "label_zh": "Java 编程",
+          "keyword_count": 9,
+          "top_words": [
+            {
+              "word": "java",
+              "probability": 0.25758759174629553
+            },
+            {
+              "word": "jvm",
+              "probability": 0.1717442182523196
+            },
+            {
+              "word": "programming",
+              "probability": 0.09734662789087384
+            },
+            {
+              "word": "gradle",
+              "probability": 0.09162373632460878
+            },
+            {
+              "word": "junit",
+              "probability": 0.09162373632460878
+            },
+            {
+              "word": "maven",
+              "probability": 0.09162373632460878
+            },
+            {
+              "word": "boot",
+              "probability": 0.045840603794488295
+            },
+            {
+              "word": "spring",
+              "probability": 0.045840603794488295
+            }
+          ]
+        },
+        {
+          "id": "programming_foundations",
+          "label": "Programming Foundations",
+          "label_zh": "编程基础",
+          "keyword_count": 11,
+          "top_words": [
+            {
+              "word": "programming",
+              "probability": 0.24155578776268433
+            },
+            {
+              "word": "coding",
+              "probability": 0.14399686520376176
+            },
+            {
+              "word": "functions",
+              "probability": 0.07682514803204459
+            },
+            {
+              "word": "loops",
+              "probability": 0.07682514803204459
+            },
+            {
+              "word": "recursion",
+              "probability": 0.07682514803204459
+            },
+            {
+              "word": "variables",
+              "probability": 0.07682514803204459
+            },
+            {
+              "word": "language",
+              "probability": 0.0720271682340648
+            },
+            {
+              "word": "hands",
+              "probability": 0.0384413096482062
+            }
+          ]
+        },
+        {
+          "id": "software_engineering",
+          "label": "Software Engineering",
+          "label_zh": "软件工程",
+          "keyword_count": 16,
+          "top_words": [
+            {
+              "word": "software",
+              "probability": 0.21628881454794988
+            },
+            {
+              "word": "requirements",
+              "probability": 0.08513209813003945
+            },
+            {
+              "word": "testing",
+              "probability": 0.08513209813003945
+            },
+            {
+              "word": "engineering",
+              "probability": 0.08158732201063647
+            },
+            {
+              "word": "git",
+              "probability": 0.05677388917481557
+            },
+            {
+              "word": "architecture",
+              "probability": 0.05322911305541259
+            },
+            {
+              "word": "development",
+              "probability": 0.05322911305541259
+            },
+            {
+              "word": "agent",
+              "probability": 0.028415680219591694
+            }
+          ]
+        },
+        {
+          "id": "web_applications",
+          "label": "Web Applications",
+          "label_zh": "Web 应用开发",
+          "keyword_count": 16,
+          "top_words": [
+            {
+              "word": "backend",
+              "probability": 0.10112130105160186
+            },
+            {
+              "word": "frontend",
+              "probability": 0.10112130105160186
+            },
+            {
+              "word": "web",
+              "probability": 0.10112130105160186
+            },
+            {
+              "word": "css",
+              "probability": 0.053958180484225966
+            },
+            {
+              "word": "django",
+              "probability": 0.053958180484225966
+            },
+            {
+              "word": "html",
+              "probability": 0.053958180484225966
+            },
+            {
+              "word": "javascript",
+              "probability": 0.053958180484225966
+            },
+            {
+              "word": "node.js",
+              "probability": 0.053958180484225966
+            }
+          ]
+        },
+        {
+          "id": "graphics_multimedia",
+          "label": "Graphics / Multimedia",
+          "label_zh": "图形与多媒体",
+          "keyword_count": 16,
+          "top_words": [
+            {
+              "word": "graphics",
+              "probability": 0.10599272306292896
+            },
+            {
+              "word": "multimedia",
+              "probability": 0.10257545687587862
+            },
+            {
+              "word": "rendering",
+              "probability": 0.10257545687587862
+            },
+            {
+              "word": "audio",
+              "probability": 0.08207185975357645
+            },
+            {
+              "word": "computer",
+              "probability": 0.07865459356652608
+            },
+            {
+              "word": "music",
+              "probability": 0.07295914992144216
+            },
+            {
+              "word": "animation",
+              "probability": 0.05473373025717357
+            },
+            {
+              "word": "shader",
+              "probability": 0.05473373025717357
+            }
+          ]
+        },
+        {
+          "id": "human_computer_interaction",
+          "label": "Human-Computer Interaction",
+          "label_zh": "人机交互",
+          "keyword_count": 11,
+          "top_words": [
+            {
+              "word": "interaction",
+              "probability": 0.14559619180308833
+            },
+            {
+              "word": "hci",
+              "probability": 0.14399686520376176
+            },
+            {
+              "word": "design",
+              "probability": 0.11041100661790317
+            },
+            {
+              "word": "prototyping",
+              "probability": 0.07682514803204459
+            },
+            {
+              "word": "reality",
+              "probability": 0.07682514803204459
+            },
+            {
+              "word": "usability",
+              "probability": 0.07682514803204459
+            },
+            {
+              "word": "computer",
+              "probability": 0.07362649483339138
+            },
+            {
+              "word": "human",
+              "probability": 0.07362649483339138
+            }
+          ]
+        },
+        {
+          "id": "mobile_development",
+          "label": "Mobile Development",
+          "label_zh": "移动应用开发",
+          "keyword_count": 12,
+          "top_words": [
+            {
+              "word": "mobile",
+              "probability": 0.15839080459770113
+            },
+            {
+              "word": "android",
+              "probability": 0.1250574712643678
+            },
+            {
+              "word": "ios",
+              "probability": 0.1250574712643678
+            },
+            {
+              "word": "development",
+              "probability": 0.09589080459770115
+            },
+            {
+              "word": "flutter",
+              "probability": 0.06672413793103449
+            },
+            {
+              "word": "kotlin",
+              "probability": 0.06672413793103449
+            },
+            {
+              "word": "swift",
+              "probability": 0.06672413793103449
+            },
+            {
+              "word": "application",
+              "probability": 0.06255747126436782
+            }
+          ]
+        },
+        {
+          "id": "quality_assurance",
+          "label": "Software Quality Assurance",
+          "label_zh": "软件测试与质量保障",
+          "keyword_count": 11,
+          "top_words": [
+            {
+              "word": "testing",
+              "probability": 0.14879484500174153
+            },
+            {
+              "word": "test",
+              "probability": 0.11041100661790317
+            },
+            {
+              "word": "playwright",
+              "probability": 0.07682514803204459
+            },
+            {
+              "word": "selenium",
+              "probability": 0.07682514803204459
+            },
+            {
+              "word": "assurance",
+              "probability": 0.0720271682340648
+            },
+            {
+              "word": "automation",
+              "probability": 0.0720271682340648
+            },
+            {
+              "word": "quality",
+              "probability": 0.0720271682340648
+            },
+            {
+              "word": "software",
+              "probability": 0.0720271682340648
+            }
+          ]
+        },
+        {
+          "id": "product_management",
+          "label": "Product Management",
+          "label_zh": "产品管理",
+          "keyword_count": 12,
+          "top_words": [
+            {
+              "word": "product",
+              "probability": 0.2841260987153482
+            },
+            {
+              "word": "management",
+              "probability": 0.10716531440162272
+            },
+            {
+              "word": "roadmap",
+              "probability": 0.06991041244083841
+            },
+            {
+              "word": "strategy",
+              "probability": 0.06991041244083841
+            },
+            {
+              "word": "a/b",
+              "probability": 0.03731237322515213
+            },
+            {
+              "word": "analytics",
+              "probability": 0.03731237322515213
+            },
+            {
+              "word": "discovery",
+              "probability": 0.03731237322515213
+            },
+            {
+              "word": "prioritization",
+              "probability": 0.03731237322515213
+            }
+          ]
+        },
+        {
+          "id": "ux_research",
+          "label": "UX Research",
+          "label_zh": "用户体验研究",
+          "keyword_count": 10,
+          "top_words": [
+            {
+              "word": "research",
+              "probability": 0.19840911961601618
+            },
+            {
+              "word": "user",
+              "probability": 0.16187065807755463
+            },
+            {
+              "word": "design",
+              "probability": 0.08357395478085133
+            },
+            {
+              "word": "testing",
+              "probability": 0.07835417456107112
+            },
+            {
+              "word": "usability",
+              "probability": 0.07835417456107112
+            },
+            {
+              "word": "ux",
+              "probability": 0.07835417456107112
+            },
+            {
+              "word": "interaction",
+              "probability": 0.04181571302260957
+            },
+            {
+              "word": "interview",
+              "probability": 0.04181571302260957
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "systems_security",
+      "label": "Systems, Infrastructure and Security",
+      "label_zh": "系统、基础设施与安全",
+      "topics": [
+        {
+          "id": "computer_architecture",
+          "label": "Computer Architecture",
+          "label_zh": "计算机体系结构",
+          "keyword_count": 14,
+          "top_words": [
+            {
+              "word": "computer",
+              "probability": 0.14680543874404262
+            },
+            {
+              "word": "cache",
+              "probability": 0.06184608915054667
+            },
+            {
+              "word": "pipelining",
+              "probability": 0.06184608915054667
+            },
+            {
+              "word": "processor",
+              "probability": 0.06184608915054667
+            },
+            {
+              "word": "architecture",
+              "probability": 0.0579843005326605
+            },
+            {
+              "word": "instruction",
+              "probability": 0.0579843005326605
+            },
+            {
+              "word": "organization",
+              "probability": 0.0579843005326605
+            },
+            {
+              "word": "set",
+              "probability": 0.0579843005326605
+            }
+          ]
+        },
+        {
+          "id": "computer_systems",
+          "label": "Computer Systems",
+          "label_zh": "计算机系统",
+          "keyword_count": 10,
+          "top_words": [
+            {
+              "word": "systems",
+              "probability": 0.19840911961601618
+            },
+            {
+              "word": "programming",
+              "probability": 0.17231021851711506
+            },
+            {
+              "word": "computer",
+              "probability": 0.12011241631931287
+            },
+            {
+              "word": "system",
+              "probability": 0.12011241631931287
+            },
+            {
+              "word": "concurrency",
+              "probability": 0.08357395478085133
+            },
+            {
+              "word": "calls",
+              "probability": 0.04181571302260957
+            },
+            {
+              "word": "management",
+              "probability": 0.04181571302260957
+            },
+            {
+              "word": "memory",
+              "probability": 0.04181571302260957
+            }
+          ]
+        },
+        {
+          "id": "operating_systems",
+          "label": "Operating Systems",
+          "label_zh": "操作系统",
+          "keyword_count": 12,
+          "top_words": [
+            {
+              "word": "kernel",
+              "probability": 0.13323504135782574
+            },
+            {
+              "word": "operating",
+              "probability": 0.13323504135782574
+            },
+            {
+              "word": "system",
+              "probability": 0.10216027500268557
+            },
+            {
+              "word": "linux",
+              "probability": 0.07108550864754538
+            },
+            {
+              "word": "synchronization",
+              "probability": 0.07108550864754538
+            },
+            {
+              "word": "thread",
+              "probability": 0.07108550864754538
+            },
+            {
+              "word": "threads",
+              "probability": 0.07108550864754538
+            },
+            {
+              "word": "systems",
+              "probability": 0.06664625631109679
+            }
+          ]
+        },
+        {
+          "id": "distributed_systems",
+          "label": "Distributed Systems",
+          "label_zh": "分布式系统",
+          "keyword_count": 14,
+          "top_words": [
+            {
+              "word": "distributed",
+              "probability": 0.14680543874404262
+            },
+            {
+              "word": "computing",
+              "probability": 0.11977291841883936
+            },
+            {
+              "word": "parallel",
+              "probability": 0.0927403980936361
+            },
+            {
+              "word": "systems",
+              "probability": 0.08887860947574992
+            },
+            {
+              "word": "consistency",
+              "probability": 0.06184608915054667
+            },
+            {
+              "word": "raft",
+              "probability": 0.06184608915054667
+            },
+            {
+              "word": "replication",
+              "probability": 0.06184608915054667
+            },
+            {
+              "word": "consensus",
+              "probability": 0.0579843005326605
+            }
+          ]
+        },
+        {
+          "id": "cloud_computing",
+          "label": "Cloud Computing",
+          "label_zh": "云计算",
+          "keyword_count": 12,
+          "top_words": [
+            {
+              "word": "cloud",
+              "probability": 0.2042630787410033
+            },
+            {
+              "word": "serverless",
+              "probability": 0.13323504135782574
+            },
+            {
+              "word": "infrastructure",
+              "probability": 0.10216027500268557
+            },
+            {
+              "word": "aws",
+              "probability": 0.07108550864754538
+            },
+            {
+              "word": "azure",
+              "probability": 0.07108550864754538
+            },
+            {
+              "word": "container",
+              "probability": 0.07108550864754538
+            },
+            {
+              "word": "gcp",
+              "probability": 0.07108550864754538
+            },
+            {
+              "word": "kubernetes",
+              "probability": 0.07108550864754538
+            }
+          ]
+        },
+        {
+          "id": "networking",
+          "label": "Networking",
+          "label_zh": "计算机网络",
+          "keyword_count": 14,
+          "top_words": [
+            {
+              "word": "network",
+              "probability": 0.16509984414572373
+            },
+            {
+              "word": "computer",
+              "probability": 0.15302357295928307
+            },
+            {
+              "word": "protocol",
+              "probability": 0.09264221702707968
+            },
+            {
+              "word": "dns",
+              "probability": 0.06446425092538477
+            },
+            {
+              "word": "ip",
+              "probability": 0.06446425092538477
+            },
+            {
+              "word": "networks",
+              "probability": 0.06446425092538477
+            },
+            {
+              "word": "routing",
+              "probability": 0.06446425092538477
+            },
+            {
+              "word": "tcp",
+              "probability": 0.06446425092538477
+            }
+          ]
+        },
+        {
+          "id": "cybersecurity",
+          "label": "Cybersecurity",
+          "label_zh": "网络与信息安全",
+          "keyword_count": 15,
+          "top_words": [
+            {
+              "word": "security",
+              "probability": 0.22486663156971132
+            },
+            {
+              "word": "cybersecurity",
+              "probability": 0.1088360972185663
+            },
+            {
+              "word": "information",
+              "probability": 0.05444678424146705
+            },
+            {
+              "word": "network",
+              "probability": 0.05444678424146705
+            },
+            {
+              "word": "privacy",
+              "probability": 0.050820830042993766
+            },
+            {
+              "word": "adversarial",
+              "probability": 0.029065104852154074
+            },
+            {
+              "word": "assessment",
+              "probability": 0.029065104852154074
+            },
+            {
+              "word": "attack",
+              "probability": 0.029065104852154074
+            }
+          ]
+        },
+        {
+          "id": "cryptography",
+          "label": "Cryptography",
+          "label_zh": "密码学",
+          "keyword_count": 10,
+          "top_words": [
+            {
+              "word": "cryptographic",
+              "probability": 0.1566508778577744
+            },
+            {
+              "word": "cryptography",
+              "probability": 0.1566508778577744
+            },
+            {
+              "word": "encryption",
+              "probability": 0.1566508778577744
+            },
+            {
+              "word": "computation",
+              "probability": 0.04181571302260957
+            },
+            {
+              "word": "digital",
+              "probability": 0.04181571302260957
+            },
+            {
+              "word": "function",
+              "probability": 0.04181571302260957
+            },
+            {
+              "word": "hash",
+              "probability": 0.04181571302260957
+            },
+            {
+              "word": "key",
+              "probability": 0.04181571302260957
+            }
+          ]
+        },
+        {
+          "id": "blockchain",
+          "label": "Blockchain",
+          "label_zh": "区块链",
+          "keyword_count": 9,
+          "top_words": [
+            {
+              "word": "blockchain",
+              "probability": 0.1717442182523196
+            },
+            {
+              "word": "distributed",
+              "probability": 0.1030695194571389
+            },
+            {
+              "word": "consensus",
+              "probability": 0.09162373632460878
+            },
+            {
+              "word": "ethereum",
+              "probability": 0.09162373632460878
+            },
+            {
+              "word": "solidity",
+              "probability": 0.09162373632460878
+            },
+            {
+              "word": "contract",
+              "probability": 0.08590084475834373
+            },
+            {
+              "word": "ledger",
+              "probability": 0.08590084475834373
+            },
+            {
+              "word": "smart",
+              "probability": 0.08590084475834373
+            }
+          ]
+        },
+        {
+          "id": "quantum_computing",
+          "label": "Quantum Computing",
+          "label_zh": "量子计算",
+          "keyword_count": 9,
+          "top_words": [
+            {
+              "word": "quantum",
+              "probability": 0.29383257166597426
+            },
+            {
+              "word": "qubit",
+              "probability": 0.1717442182523196
+            },
+            {
+              "word": "entanglement",
+              "probability": 0.09162373632460878
+            },
+            {
+              "word": "computing",
+              "probability": 0.08590084475834373
+            },
+            {
+              "word": "information",
+              "probability": 0.08590084475834373
+            },
+            {
+              "word": "algorithm",
+              "probability": 0.045840603794488295
+            },
+            {
+              "word": "circuit",
+              "probability": 0.045840603794488295
+            },
+            {
+              "word": "physics",
+              "probability": 0.034394820661958175
+            }
+          ]
+        },
+        {
+          "id": "mlops",
+          "label": "MLOps",
+          "label_zh": "机器学习工程与运维",
+          "keyword_count": 13,
+          "top_words": [
+            {
+              "word": "model",
+              "probability": 0.18680960801650454
+            },
+            {
+              "word": "mlops",
+              "probability": 0.12185234305923962
+            },
+            {
+              "word": "mlflow",
+              "probability": 0.06501473622163277
+            },
+            {
+              "word": "deployment",
+              "probability": 0.06095490716180371
+            },
+            {
+              "word": "ml",
+              "probability": 0.06095490716180371
+            },
+            {
+              "word": "monitoring",
+              "probability": 0.06095490716180371
+            },
+            {
+              "word": "pipeline",
+              "probability": 0.06095490716180371
+            },
+            {
+              "word": "data",
+              "probability": 0.03253610374300029
+            }
+          ]
+        },
+        {
+          "id": "devops",
+          "label": "DevOps and Site Reliability",
+          "label_zh": "DevOps 与站点可靠性",
+          "keyword_count": 13,
+          "top_words": [
+            {
+              "word": "ci/cd",
+              "probability": 0.12185234305923962
+            },
+            {
+              "word": "devops",
+              "probability": 0.12185234305923962
+            },
+            {
+              "word": "docker",
+              "probability": 0.06501473622163277
+            },
+            {
+              "word": "kubernetes",
+              "probability": 0.06501473622163277
+            },
+            {
+              "word": "monitoring",
+              "probability": 0.06501473622163277
+            },
+            {
+              "word": "observability",
+              "probability": 0.06501473622163277
+            },
+            {
+              "word": "terraform",
+              "probability": 0.06501473622163277
+            },
+            {
+              "word": "code",
+              "probability": 0.06095490716180371
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math_algorithms",
+      "label": "Mathematics and Algorithms",
+      "label_zh": "数学与算法",
+      "topics": [
+        {
+          "id": "algorithms",
+          "label": "Algorithms",
+          "label_zh": "算法",
+          "keyword_count": 11,
+          "top_words": [
+            {
+              "word": "algorithm",
+              "probability": 0.2543504005572971
+            },
+            {
+              "word": "algorithms",
+              "probability": 0.2207645419714385
+            },
+            {
+              "word": "algorithmic",
+              "probability": 0.07682514803204459
+            },
+            {
+              "word": "programming",
+              "probability": 0.07682514803204459
+            },
+            {
+              "word": "design",
+              "probability": 0.0720271682340648
+            },
+            {
+              "word": "analysis",
+              "probability": 0.0384413096482062
+            },
+            {
+              "word": "competitive",
+              "probability": 0.0384413096482062
+            },
+            {
+              "word": "dynamic",
+              "probability": 0.0384413096482062
+            }
+          ]
+        },
+        {
+          "id": "data_structures",
+          "label": "Data Structures",
+          "label_zh": "数据结构",
+          "keyword_count": 11,
+          "top_words": [
+            {
+              "word": "data",
+              "probability": 0.1704379060469765
+            },
+            {
+              "word": "heap",
+              "probability": 0.08266616691654173
+            },
+            {
+              "word": "queue",
+              "probability": 0.08266616691654173
+            },
+            {
+              "word": "stack",
+              "probability": 0.08266616691654173
+            },
+            {
+              "word": "structures",
+              "probability": 0.07750312343828086
+            },
+            {
+              "word": "abstract",
+              "probability": 0.05168790604697651
+            },
+            {
+              "word": "types",
+              "probability": 0.05168790604697651
+            },
+            {
+              "word": "binary",
+              "probability": 0.04136181909045477
+            }
+          ]
+        },
+        {
+          "id": "theory_discrete_math",
+          "label": "Theory / Discrete Math",
+          "label_zh": "理论计算机科学与离散数学",
+          "keyword_count": 11,
+          "top_words": [
+            {
+              "word": "automata",
+              "probability": 0.14399686520376176
+            },
+            {
+              "word": "discrete",
+              "probability": 0.11041100661790317
+            },
+            {
+              "word": "combinatorics",
+              "probability": 0.07682514803204459
+            },
+            {
+              "word": "computability",
+              "probability": 0.07682514803204459
+            },
+            {
+              "word": "logic",
+              "probability": 0.07682514803204459
+            },
+            {
+              "word": "complexity",
+              "probability": 0.0720271682340648
+            },
+            {
+              "word": "computational",
+              "probability": 0.0720271682340648
+            },
+            {
+              "word": "mathematics",
+              "probability": 0.0720271682340648
+            }
+          ]
+        },
+        {
+          "id": "optimization",
+          "label": "Optimization",
+          "label_zh": "优化",
+          "keyword_count": 13,
+          "top_words": [
+            {
+              "word": "optimization",
+              "probability": 0.21897051474262866
+            },
+            {
+              "word": "convex",
+              "probability": 0.12810094952523737
+            },
+            {
+              "word": "newton",
+              "probability": 0.09918790604697651
+            },
+            {
+              "word": "programming",
+              "probability": 0.09505747126436781
+            },
+            {
+              "word": "optimality",
+              "probability": 0.06614442778610695
+            },
+            {
+              "word": "optimisation",
+              "probability": 0.06614442778610695
+            },
+            {
+              "word": "linear",
+              "probability": 0.062013993003498254
+            },
+            {
+              "word": "constrained",
+              "probability": 0.03310094952523738
+            }
+          ]
+        },
+        {
+          "id": "simulation",
+          "label": "Simulation",
+          "label_zh": "仿真",
+          "keyword_count": 9,
+          "top_words": [
+            {
+              "word": "simulation",
+              "probability": 0.2747562664450907
+            },
+            {
+              "word": "simulating",
+              "probability": 0.09162373632460878
+            },
+            {
+              "word": "carlo",
+              "probability": 0.08590084475834373
+            },
+            {
+              "word": "monte",
+              "probability": 0.08590084475834373
+            },
+            {
+              "word": "modeling",
+              "probability": 0.06491690901537184
+            },
+            {
+              "word": "discrete",
+              "probability": 0.057286386927018415
+            },
+            {
+              "word": "event",
+              "probability": 0.057286386927018415
+            },
+            {
+              "word": "digital",
+              "probability": 0.045840603794488295
+            }
+          ]
+        },
+        {
+          "id": "calculus",
+          "label": "Calculus",
+          "label_zh": "微积分",
+          "keyword_count": 8,
+          "top_words": [
+            {
+              "word": "calculus",
+              "probability": 0.24072413793103448
+            },
+            {
+              "word": "differentiation",
+              "probability": 0.1900574712643678
+            },
+            {
+              "word": "integration",
+              "probability": 0.1900574712643678
+            },
+            {
+              "word": "derivative",
+              "probability": 0.05072413793103448
+            },
+            {
+              "word": "differential",
+              "probability": 0.05072413793103448
+            },
+            {
+              "word": "equations",
+              "probability": 0.05072413793103448
+            },
+            {
+              "word": "multivariable",
+              "probability": 0.05072413793103448
+            },
+            {
+              "word": "partial",
+              "probability": 0.05072413793103448
+            }
+          ]
+        },
+        {
+          "id": "linear_algebra",
+          "label": "Linear Algebra",
+          "label_zh": "线性代数",
+          "keyword_count": 9,
+          "top_words": [
+            {
+              "word": "eigenvalue",
+              "probability": 0.1717442182523196
+            },
+            {
+              "word": "matrix",
+              "probability": 0.1717442182523196
+            },
+            {
+              "word": "linear",
+              "probability": 0.13168397728846418
+            },
+            {
+              "word": "matrices",
+              "probability": 0.09162373632460878
+            },
+            {
+              "word": "algebra",
+              "probability": 0.08590084475834373
+            },
+            {
+              "word": "space",
+              "probability": 0.045840603794488295
+            },
+            {
+              "word": "system",
+              "probability": 0.045840603794488295
+            },
+            {
+              "word": "vector",
+              "probability": 0.045840603794488295
+            }
+          ]
+        },
+        {
+          "id": "probability",
+          "label": "Probability",
+          "label_zh": "概率论",
+          "keyword_count": 9,
+          "top_words": [
+            {
+              "word": "probability",
+              "probability": 0.2633104833125606
+            },
+            {
+              "word": "stochastic",
+              "probability": 0.1717442182523196
+            },
+            {
+              "word": "random",
+              "probability": 0.13168397728846418
+            },
+            {
+              "word": "variable",
+              "probability": 0.08590084475834373
+            },
+            {
+              "word": "chain",
+              "probability": 0.045840603794488295
+            },
+            {
+              "word": "conditional",
+              "probability": 0.045840603794488295
+            },
+            {
+              "word": "distribution",
+              "probability": 0.045840603794488295
+            },
+            {
+              "word": "markov",
+              "probability": 0.045840603794488295
+            }
+          ]
+        },
+        {
+          "id": "statistics",
+          "label": "Statistics",
+          "label_zh": "统计学",
+          "keyword_count": 11,
+          "top_words": [
+            {
+              "word": "statistical",
+              "probability": 0.1871786833855799
+            },
+            {
+              "word": "statistics",
+              "probability": 0.14399686520376176
+            },
+            {
+              "word": "inference",
+              "probability": 0.11041100661790317
+            },
+            {
+              "word": "regression",
+              "probability": 0.07682514803204459
+            },
+            {
+              "word": "hypothesis",
+              "probability": 0.0720271682340648
+            },
+            {
+              "word": "testing",
+              "probability": 0.0720271682340648
+            },
+            {
+              "word": "bayesian",
+              "probability": 0.0384413096482062
+            },
+            {
+              "word": "confidence",
+              "probability": 0.0384413096482062
+            }
+          ]
+        },
+        {
+          "id": "numerical_methods",
+          "label": "Numerical Methods",
+          "label_zh": "数值方法",
+          "keyword_count": 9,
+          "top_words": [
+            {
+              "word": "numerical",
+              "probability": 0.3491538568065365
+            },
+            {
+              "word": "analysis",
+              "probability": 0.08590084475834373
+            },
+            {
+              "word": "computation",
+              "probability": 0.08590084475834373
+            },
+            {
+              "word": "methods",
+              "probability": 0.08590084475834373
+            },
+            {
+              "word": "floating",
+              "probability": 0.045840603794488295
+            },
+            {
+              "word": "integration",
+              "probability": 0.045840603794488295
+            },
+            {
+              "word": "iterative",
+              "probability": 0.045840603794488295
+            },
+            {
+              "word": "optimization",
+              "probability": 0.045840603794488295
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "electronics",
+      "label": "Electronics and Communications",
+      "label_zh": "电子与通信",
+      "topics": [
+        {
+          "id": "digital_electronics",
+          "label": "Digital Electronics",
+          "label_zh": "数字电子",
+          "keyword_count": 10,
+          "top_words": [
+            {
+              "word": "digital",
+              "probability": 0.19840911961601618
+            },
+            {
+              "word": "logic",
+              "probability": 0.1566508778577744
+            },
+            {
+              "word": "fpga",
+              "probability": 0.08357395478085133
+            },
+            {
+              "word": "rtl",
+              "probability": 0.08357395478085133
+            },
+            {
+              "word": "verilog",
+              "probability": 0.08357395478085133
+            },
+            {
+              "word": "vhdl",
+              "probability": 0.08357395478085133
+            },
+            {
+              "word": "design",
+              "probability": 0.07835417456107112
+            },
+            {
+              "word": "electronics",
+              "probability": 0.07835417456107112
+            }
+          ]
+        },
+        {
+          "id": "analog_electronics",
+          "label": "Analog Electronics",
+          "label_zh": "模拟电子",
+          "keyword_count": 11,
+          "top_words": [
+            {
+              "word": "amplifier",
+              "probability": 0.18238070358760014
+            },
+            {
+              "word": "analog",
+              "probability": 0.18238070358760014
+            },
+            {
+              "word": "electronics",
+              "probability": 0.11041100661790317
+            },
+            {
+              "word": "circuit",
+              "probability": 0.08642110762800417
+            },
+            {
+              "word": "design",
+              "probability": 0.07682514803204459
+            },
+            {
+              "word": "transistor",
+              "probability": 0.07682514803204459
+            },
+            {
+              "word": "analogue",
+              "probability": 0.0384413096482062
+            },
+            {
+              "word": "filter",
+              "probability": 0.0384413096482062
+            }
+          ]
+        },
+        {
+          "id": "circuit_design",
+          "label": "Circuit Design",
+          "label_zh": "电路设计",
+          "keyword_count": 11,
+          "top_words": [
+            {
+              "word": "circuit",
+              "probability": 0.18238070358760014
+            },
+            {
+              "word": "circuits",
+              "probability": 0.14879484500174153
+            },
+            {
+              "word": "impedance",
+              "probability": 0.07682514803204459
+            },
+            {
+              "word": "pcb",
+              "probability": 0.07682514803204459
+            },
+            {
+              "word": "schematic",
+              "probability": 0.07682514803204459
+            },
+            {
+              "word": "spice",
+              "probability": 0.07682514803204459
+            },
+            {
+              "word": "analysis",
+              "probability": 0.0720271682340648
+            },
+            {
+              "word": "design",
+              "probability": 0.0720271682340648
+            }
+          ]
+        },
+        {
+          "id": "ic_design",
+          "label": "IC Design",
+          "label_zh": "集成电路设计",
+          "keyword_count": 12,
+          "top_words": [
+            {
+              "word": "design",
+              "probability": 0.2250574712643678
+            },
+            {
+              "word": "vlsi",
+              "probability": 0.1250574712643678
+            },
+            {
+              "word": "asic",
+              "probability": 0.06672413793103449
+            },
+            {
+              "word": "cmos",
+              "probability": 0.06672413793103449
+            },
+            {
+              "word": "eda",
+              "probability": 0.06672413793103449
+            },
+            {
+              "word": "chip",
+              "probability": 0.06255747126436782
+            },
+            {
+              "word": "circuit",
+              "probability": 0.06255747126436782
+            },
+            {
+              "word": "ic",
+              "probability": 0.06255747126436782
+            }
+          ]
+        },
+        {
+          "id": "semiconductors",
+          "label": "Semiconductors",
+          "label_zh": "半导体",
+          "keyword_count": 10,
+          "top_words": [
+            {
+              "word": "semiconductor",
+              "probability": 0.1566508778577744
+            },
+            {
+              "word": "semiconductors",
+              "probability": 0.1566508778577744
+            },
+            {
+              "word": "fabrication",
+              "probability": 0.08357395478085133
+            },
+            {
+              "word": "mosfet",
+              "probability": 0.08357395478085133
+            },
+            {
+              "word": "wafer",
+              "probability": 0.08357395478085133
+            },
+            {
+              "word": "device",
+              "probability": 0.07835417456107112
+            },
+            {
+              "word": "physics",
+              "probability": 0.07835417456107112
+            },
+            {
+              "word": "engineering",
+              "probability": 0.04181571302260957
+            }
+          ]
+        },
+        {
+          "id": "nanoelectronics",
+          "label": "Nanoelectronics",
+          "label_zh": "纳米电子",
+          "keyword_count": 10,
+          "top_words": [
+            {
+              "word": "nanoelectronics",
+              "probability": 0.1566508778577744
+            },
+            {
+              "word": "nanomaterials",
+              "probability": 0.1566508778577744
+            },
+            {
+              "word": "nanotechnology",
+              "probability": 0.1566508778577744
+            },
+            {
+              "word": "mems",
+              "probability": 0.08357395478085133
+            },
+            {
+              "word": "nanofabrication",
+              "probability": 0.08357395478085133
+            },
+            {
+              "word": "materials",
+              "probability": 0.07313439434129089
+            },
+            {
+              "word": "devices",
+              "probability": 0.04181571302260957
+            },
+            {
+              "word": "fabricated",
+              "probability": 0.04181571302260957
+            }
+          ]
+        },
+        {
+          "id": "photonics_optoelectronics",
+          "label": "Photonics / Optoelectronics",
+          "label_zh": "光子学与光电子",
+          "keyword_count": 10,
+          "top_words": [
+            {
+              "word": "optical",
+              "probability": 0.2401673613742579
+            },
+            {
+              "word": "photonics",
+              "probability": 0.19840911961601618
+            },
+            {
+              "word": "optoelectronics",
+              "probability": 0.1566508778577744
+            },
+            {
+              "word": "biophotonics",
+              "probability": 0.08357395478085133
+            },
+            {
+              "word": "laser",
+              "probability": 0.08357395478085133
+            },
+            {
+              "word": "fiber",
+              "probability": 0.04181571302260957
+            },
+            {
+              "word": "silicon",
+              "probability": 0.04181571302260957
+            },
+            {
+              "word": "waveguide",
+              "probability": 0.04181571302260957
+            }
+          ]
+        },
+        {
+          "id": "signal_processing",
+          "label": "Signal Processing",
+          "label_zh": "信号处理",
+          "keyword_count": 11,
+          "top_words": [
+            {
+              "word": "signal",
+              "probability": 0.2351584813653779
+            },
+            {
+              "word": "dsp",
+              "probability": 0.14399686520376176
+            },
+            {
+              "word": "digital",
+              "probability": 0.12480494601184257
+            },
+            {
+              "word": "processing",
+              "probability": 0.12000696621386277
+            },
+            {
+              "word": "analysis",
+              "probability": 0.0384413096482062
+            },
+            {
+              "word": "audio",
+              "probability": 0.0384413096482062
+            },
+            {
+              "word": "filter",
+              "probability": 0.0384413096482062
+            },
+            {
+              "word": "fourier",
+              "probability": 0.0384413096482062
+            }
+          ]
+        },
+        {
+          "id": "communication_systems",
+          "label": "Communication Systems",
+          "label_zh": "通信系统",
+          "keyword_count": 18,
+          "top_words": [
+            {
+              "word": "communication",
+              "probability": 0.1900574712643678
+            },
+            {
+              "word": "wireless",
+              "probability": 0.09505747126436782
+            },
+            {
+              "word": "telecommunications",
+              "probability": 0.09199295513533556
+            },
+            {
+              "word": "5g",
+              "probability": 0.04908972932888394
+            },
+            {
+              "word": "mimo",
+              "probability": 0.04908972932888394
+            },
+            {
+              "word": "modulation",
+              "probability": 0.04908972932888394
+            },
+            {
+              "word": "ofdm",
+              "probability": 0.04908972932888394
+            },
+            {
+              "word": "telecommunication",
+              "probability": 0.04908972932888394
+            }
+          ]
+        },
+        {
+          "id": "embedded_systems",
+          "label": "Embedded Systems",
+          "label_zh": "嵌入式系统",
+          "keyword_count": 13,
+          "top_words": [
+            {
+              "word": "embedded",
+              "probability": 0.16114442778610694
+            },
+            {
+              "word": "firmware",
+              "probability": 0.1239705147426287
+            },
+            {
+              "word": "microcontroller",
+              "probability": 0.1239705147426287
+            },
+            {
+              "word": "arm",
+              "probability": 0.06614442778610695
+            },
+            {
+              "word": "i2c",
+              "probability": 0.06614442778610695
+            },
+            {
+              "word": "iot",
+              "probability": 0.06614442778610695
+            },
+            {
+              "word": "rtos",
+              "probability": 0.06614442778610695
+            },
+            {
+              "word": "spi",
+              "probability": 0.06614442778610695
+            }
+          ]
+        },
+        {
+          "id": "control_systems",
+          "label": "Control Systems",
+          "label_zh": "控制系统",
+          "keyword_count": 10,
+          "top_words": [
+            {
+              "word": "control",
+              "probability": 0.22624794745484397
+            },
+            {
+              "word": "pid",
+              "probability": 0.08357395478085133
+            },
+            {
+              "word": "controller",
+              "probability": 0.07835417456107112
+            },
+            {
+              "word": "design",
+              "probability": 0.07835417456107112
+            },
+            {
+              "word": "feedback",
+              "probability": 0.07835417456107112
+            },
+            {
+              "word": "systems",
+              "probability": 0.07835417456107112
+            },
+            {
+              "word": "analysis",
+              "probability": 0.04181571302260957
+            },
+            {
+              "word": "space",
+              "probability": 0.04181571302260957
+            }
+          ]
+        },
+        {
+          "id": "power_energy_systems",
+          "label": "Power / Energy Systems",
+          "label_zh": "电力与能源系统",
+          "keyword_count": 11,
+          "top_words": [
+            {
+              "word": "power",
+              "probability": 0.2207645419714385
+            },
+            {
+              "word": "energy",
+              "probability": 0.11041100661790317
+            },
+            {
+              "word": "systems",
+              "probability": 0.08642110762800417
+            },
+            {
+              "word": "battery",
+              "probability": 0.07682514803204459
+            },
+            {
+              "word": "electronics",
+              "probability": 0.0720271682340648
+            },
+            {
+              "word": "renewable",
+              "probability": 0.0720271682340648
+            },
+            {
+              "word": "converter",
+              "probability": 0.0384413096482062
+            },
+            {
+              "word": "drive",
+              "probability": 0.0384413096482062
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biomedical",
+      "label": "Biomedical and Health Technology",
+      "label_zh": "生物医学与医疗技术",
+      "topics": [
+        {
+          "id": "biomedical_engineering",
+          "label": "Biomedical Engineering",
+          "label_zh": "生物医学工程",
+          "keyword_count": 10,
+          "top_words": [
+            {
+              "word": "biomedical",
+              "probability": 0.2349475811544777
+            },
+            {
+              "word": "engineering",
+              "probability": 0.15143109763799417
+            },
+            {
+              "word": "medical",
+              "probability": 0.12533219653909305
+            },
+            {
+              "word": "technology",
+              "probability": 0.12011241631931287
+            },
+            {
+              "word": "healthcare",
+              "probability": 0.10967285587975244
+            },
+            {
+              "word": "biomechanics",
+              "probability": 0.08357395478085133
+            },
+            {
+              "word": "physiology",
+              "probability": 0.08357395478085133
+            },
+            {
+              "word": "clinical",
+              "probability": 0.04181571302260957
+            }
+          ]
+        },
+        {
+          "id": "medical_imaging",
+          "label": "Medical Imaging",
+          "label_zh": "医学成像",
+          "keyword_count": 12,
+          "top_words": [
+            {
+              "word": "imaging",
+              "probability": 0.12922413793103446
+            },
+            {
+              "word": "ct",
+              "probability": 0.1250574712643678
+            },
+            {
+              "word": "mri",
+              "probability": 0.1250574712643678
+            },
+            {
+              "word": "ultrasound",
+              "probability": 0.1250574712643678
+            },
+            {
+              "word": "pet",
+              "probability": 0.06672413793103449
+            },
+            {
+              "word": "radiology",
+              "probability": 0.06672413793103449
+            },
+            {
+              "word": "spect",
+              "probability": 0.06672413793103449
+            },
+            {
+              "word": "medical",
+              "probability": 0.06255747126436782
+            }
+          ]
+        },
+        {
+          "id": "biomedical_signal_processing",
+          "label": "Biomedical Signal Processing",
+          "label_zh": "生物医学信号处理",
+          "keyword_count": 10,
+          "top_words": [
+            {
+              "word": "biosignal",
+              "probability": 0.1566508778577744
+            },
+            {
+              "word": "signal",
+              "probability": 0.1357717569786535
+            },
+            {
+              "word": "ecg",
+              "probability": 0.08357395478085133
+            },
+            {
+              "word": "eeg",
+              "probability": 0.08357395478085133
+            },
+            {
+              "word": "electrophysiological",
+              "probability": 0.08357395478085133
+            },
+            {
+              "word": "biomedical",
+              "probability": 0.07835417456107112
+            },
+            {
+              "word": "physiological",
+              "probability": 0.07835417456107112
+            },
+            {
+              "word": "signals",
+              "probability": 0.07835417456107112
+            }
+          ]
+        },
+        {
+          "id": "bioinformatics",
+          "label": "Bioinformatics",
+          "label_zh": "生物信息学",
+          "keyword_count": 11,
+          "top_words": [
+            {
+              "word": "bioinformatics",
+              "probability": 0.14399686520376176
+            },
+            {
+              "word": "genomics",
+              "probability": 0.14399686520376176
+            },
+            {
+              "word": "dna",
+              "probability": 0.07682514803204459
+            },
+            {
+              "word": "protein",
+              "probability": 0.07682514803204459
+            },
+            {
+              "word": "rna",
+              "probability": 0.07682514803204459
+            },
+            {
+              "word": "sequencing",
+              "probability": 0.07682514803204459
+            },
+            {
+              "word": "transcriptomics",
+              "probability": 0.07682514803204459
+            },
+            {
+              "word": "analysis",
+              "probability": 0.0720271682340648
+            }
+          ]
+        },
+        {
+          "id": "medical_devices",
+          "label": "Medical Devices",
+          "label_zh": "医疗器械",
+          "keyword_count": 9,
+          "top_words": [
+            {
+              "word": "medical",
+              "probability": 0.2633104833125606
+            },
+            {
+              "word": "biosensor",
+              "probability": 0.1717442182523196
+            },
+            {
+              "word": "device",
+              "probability": 0.13168397728846418
+            },
+            {
+              "word": "implantable",
+              "probability": 0.09162373632460878
+            },
+            {
+              "word": "devices",
+              "probability": 0.08590084475834373
+            },
+            {
+              "word": "instrumentation",
+              "probability": 0.045840603794488295
+            },
+            {
+              "word": "validation",
+              "probability": 0.045840603794488295
+            },
+            {
+              "word": "wearable",
+              "probability": 0.045840603794488295
+            }
+          ]
+        },
+        {
+          "id": "tissue_engineering",
+          "label": "Tissue Engineering",
+          "label_zh": "组织工程",
+          "keyword_count": 10,
+          "top_words": [
+            {
+              "word": "biomaterials",
+              "probability": 0.1566508778577744
+            },
+            {
+              "word": "cell",
+              "probability": 0.12011241631931287
+            },
+            {
+              "word": "stem",
+              "probability": 0.12011241631931287
+            },
+            {
+              "word": "scaffold",
+              "probability": 0.08357395478085133
+            },
+            {
+              "word": "engineering",
+              "probability": 0.07835417456107112
+            },
+            {
+              "word": "tissue",
+              "probability": 0.07835417456107112
+            },
+            {
+              "word": "cells",
+              "probability": 0.04181571302260957
+            },
+            {
+              "word": "culture",
+              "probability": 0.04181571302260957
+            }
+          ]
+        },
+        {
+          "id": "gene_therapy",
+          "label": "Gene Therapy",
+          "label_zh": "基因治疗",
+          "keyword_count": 9,
+          "top_words": [
+            {
+              "word": "gene",
+              "probability": 0.1717442182523196
+            },
+            {
+              "word": "therapy",
+              "probability": 0.13168397728846418
+            },
+            {
+              "word": "crispr",
+              "probability": 0.09162373632460878
+            },
+            {
+              "word": "editing",
+              "probability": 0.08590084475834373
+            },
+            {
+              "word": "engineering",
+              "probability": 0.08590084475834373
+            },
+            {
+              "word": "genetic",
+              "probability": 0.08590084475834373
+            },
+            {
+              "word": "car",
+              "probability": 0.045840603794488295
+            },
+            {
+              "word": "cell",
+              "probability": 0.045840603794488295
+            }
+          ]
+        },
+        {
+          "id": "e_health",
+          "label": "E-Health",
+          "label_zh": "数字健康",
+          "keyword_count": 10,
+          "top_words": [
+            {
+              "word": "health",
+              "probability": 0.2819256031324997
+            },
+            {
+              "word": "telemedicine",
+              "probability": 0.1566508778577744
+            },
+            {
+              "word": "digital",
+              "probability": 0.07835417456107112
+            },
+            {
+              "word": "e",
+              "probability": 0.07835417456107112
+            },
+            {
+              "word": "informatics",
+              "probability": 0.04181571302260957
+            },
+            {
+              "word": "m",
+              "probability": 0.04181571302260957
+            },
+            {
+              "word": "medicine",
+              "probability": 0.04181571302260957
+            },
+            {
+              "word": "mobile",
+              "probability": 0.04181571302260957
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mechanical",
+      "label": "Mechanical Engineering and Materials",
+      "label_zh": "机械与材料",
+      "topics": [
+        {
+          "id": "mechanical_design",
+          "label": "Mechanical Design",
+          "label_zh": "机械设计",
+          "keyword_count": 10,
+          "top_words": [
+            {
+              "word": "design",
+              "probability": 0.19840911961601618
+            },
+            {
+              "word": "mechanical",
+              "probability": 0.12011241631931287
+            },
+            {
+              "word": "cad",
+              "probability": 0.08357395478085133
+            },
+            {
+              "word": "solidworks",
+              "probability": 0.08357395478085133
+            },
+            {
+              "word": "machine",
+              "probability": 0.07835417456107112
+            },
+            {
+              "word": "mechanics",
+              "probability": 0.07835417456107112
+            },
+            {
+              "word": "solid",
+              "probability": 0.07835417456107112
+            },
+            {
+              "word": "product",
+              "probability": 0.04181571302260957
+            }
+          ]
+        },
+        {
+          "id": "thermodynamics_fluids",
+          "label": "Thermodynamics / Fluids",
+          "label_zh": "热力学与流体",
+          "keyword_count": 10,
+          "top_words": [
+            {
+              "word": "fluid",
+              "probability": 0.17131597466572837
+            },
+            {
+              "word": "thermodynamics",
+              "probability": 0.14546563452967393
+            },
+            {
+              "word": "dynamics",
+              "probability": 0.09861189303307528
+            },
+            {
+              "word": "cfd",
+              "probability": 0.07760849167253109
+            },
+            {
+              "word": "hvac",
+              "probability": 0.07760849167253109
+            },
+            {
+              "word": "heat",
+              "probability": 0.07276155289702088
+            },
+            {
+              "word": "mechanics",
+              "probability": 0.07276155289702088
+            },
+            {
+              "word": "transfer",
+              "probability": 0.07276155289702088
+            }
+          ]
+        },
+        {
+          "id": "manufacturing",
+          "label": "Manufacturing",
+          "label_zh": "制造工程",
+          "keyword_count": 10,
+          "top_words": [
+            {
+              "word": "manufacturing",
+              "probability": 0.2401673613742579
+            },
+            {
+              "word": "machining",
+              "probability": 0.1566508778577744
+            },
+            {
+              "word": "production",
+              "probability": 0.07835417456107112
+            },
+            {
+              "word": "systems",
+              "probability": 0.07835417456107112
+            },
+            {
+              "word": "3d",
+              "probability": 0.04181571302260957
+            },
+            {
+              "word": "additive",
+              "probability": 0.04181571302260957
+            },
+            {
+              "word": "control",
+              "probability": 0.04181571302260957
+            },
+            {
+              "word": "improvement",
+              "probability": 0.04181571302260957
+            }
+          ]
+        },
+        {
+          "id": "materials",
+          "label": "Materials",
+          "label_zh": "材料科学",
+          "keyword_count": 11,
+          "top_words": [
+            {
+              "word": "materials",
+              "probability": 0.2207645419714385
+            },
+            {
+              "word": "science",
+              "probability": 0.14399686520376176
+            },
+            {
+              "word": "material",
+              "probability": 0.11041100661790317
+            },
+            {
+              "word": "composite",
+              "probability": 0.07682514803204459
+            },
+            {
+              "word": "metallurgy",
+              "probability": 0.07682514803204459
+            },
+            {
+              "word": "nanomaterials",
+              "probability": 0.07682514803204459
+            },
+            {
+              "word": "polymer",
+              "probability": 0.07682514803204459
+            },
+            {
+              "word": "engineering",
+              "probability": 0.0720271682340648
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "operations",
+      "label": "Operations and Management",
+      "label_zh": "运营与管理",
+      "topics": [
+        {
+          "id": "operations_research",
+          "label": "Operations Research",
+          "label_zh": "运筹学",
+          "keyword_count": 11,
+          "top_words": [
+            {
+              "word": "programming",
+              "probability": 0.14879484500174153
+            },
+            {
+              "word": "decision",
+              "probability": 0.11041100661790317
+            },
+            {
+              "word": "research",
+              "probability": 0.11041100661790317
+            },
+            {
+              "word": "scheduling",
+              "probability": 0.07682514803204459
+            },
+            {
+              "word": "analytics",
+              "probability": 0.0720271682340648
+            },
+            {
+              "word": "mathematical",
+              "probability": 0.0720271682340648
+            },
+            {
+              "word": "operations",
+              "probability": 0.0720271682340648
+            },
+            {
+              "word": "integer",
+              "probability": 0.0384413096482062
+            }
+          ]
+        },
+        {
+          "id": "supply_chain_logistics",
+          "label": "Supply Chain / Logistics",
+          "label_zh": "供应链与物流",
+          "keyword_count": 12,
+          "top_words": [
+            {
+              "word": "inventory",
+              "probability": 0.13767429369427434
+            },
+            {
+              "word": "logistics",
+              "probability": 0.13323504135782574
+            },
+            {
+              "word": "supply",
+              "probability": 0.10216027500268557
+            },
+            {
+              "word": "fulfillment",
+              "probability": 0.07108550864754538
+            },
+            {
+              "word": "planning",
+              "probability": 0.07108550864754538
+            },
+            {
+              "word": "procurement",
+              "probability": 0.07108550864754538
+            },
+            {
+              "word": "transportation",
+              "probability": 0.07108550864754538
+            },
+            {
+              "word": "warehouse",
+              "probability": 0.07108550864754538
+            }
+          ]
+        },
+        {
+          "id": "engineering_management",
+          "label": "Engineering Management",
+          "label_zh": "工程管理",
+          "keyword_count": 10,
+          "top_words": [
+            {
+              "word": "management",
+              "probability": 0.2349475811544777
+            },
+            {
+              "word": "project",
+              "probability": 0.12011241631931287
+            },
+            {
+              "word": "entrepreneurship",
+              "probability": 0.08357395478085133
+            },
+            {
+              "word": "innovation",
+              "probability": 0.08357395478085133
+            },
+            {
+              "word": "engineering",
+              "probability": 0.07835417456107112
+            },
+            {
+              "word": "technology",
+              "probability": 0.07835417456107112
+            },
+            {
+              "word": "allocation",
+              "probability": 0.04181571302260957
+            },
+            {
+              "word": "leadership",
+              "probability": 0.04181571302260957
+            }
+          ]
+        },
+        {
+          "id": "management_consulting",
+          "label": "Management Consulting",
+          "label_zh": "管理咨询",
+          "keyword_count": 11,
+          "top_words": [
+            {
+              "word": "consulting",
+              "probability": 0.15165321594521888
+            },
+            {
+              "word": "business",
+              "probability": 0.11628087551968697
+            },
+            {
+              "word": "strategy",
+              "probability": 0.11628087551968697
+            },
+            {
+              "word": "management",
+              "probability": 0.07585534360479336
+            },
+            {
+              "word": "transformation",
+              "probability": 0.07585534360479336
+            },
+            {
+              "word": "analysis",
+              "probability": 0.04048300317926143
+            },
+            {
+              "word": "case",
+              "probability": 0.04048300317926143
+            },
+            {
+              "word": "client",
+              "probability": 0.04048300317926143
+            }
+          ]
+        },
+        {
+          "id": "business_operations",
+          "label": "Business Operations",
+          "label_zh": "业务运营",
+          "keyword_count": 11,
+          "top_words": [
+            {
+              "word": "operations",
+              "probability": 0.15165321594521888
+            },
+            {
+              "word": "business",
+              "probability": 0.11628087551968697
+            },
+            {
+              "word": "process",
+              "probability": 0.11628087551968697
+            },
+            {
+              "word": "improvement",
+              "probability": 0.07585534360479336
+            },
+            {
+              "word": "management",
+              "probability": 0.07585534360479336
+            },
+            {
+              "word": "coordination",
+              "probability": 0.04048300317926143
+            },
+            {
+              "word": "excellence",
+              "probability": 0.04048300317926143
+            },
+            {
+              "word": "metrics",
+              "probability": 0.04048300317926143
+            }
+          ]
+        },
+        {
+          "id": "sales_business_development",
+          "label": "Sales and Business Development",
+          "label_zh": "销售与业务拓展",
+          "keyword_count": 11,
+          "top_words": [
+            {
+              "word": "sales",
+              "probability": 0.18238070358760014
+            },
+            {
+              "word": "development",
+              "probability": 0.11041100661790317
+            },
+            {
+              "word": "crm",
+              "probability": 0.07682514803204459
+            },
+            {
+              "word": "negotiation",
+              "probability": 0.07682514803204459
+            },
+            {
+              "word": "acquisition",
+              "probability": 0.0720271682340648
+            },
+            {
+              "word": "business",
+              "probability": 0.0720271682340648
+            },
+            {
+              "word": "client",
+              "probability": 0.0720271682340648
+            },
+            {
+              "word": "account",
+              "probability": 0.0384413096482062
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "label": "Finance and Investment",
+      "label_zh": "金融与投资",
+      "topics": [
+        {
+          "id": "financial_engineering",
+          "label": "Financial Engineering",
+          "label_zh": "金融工程",
+          "keyword_count": 12,
+          "top_words": [
+            {
+              "word": "financial",
+              "probability": 0.13323504135782574
+            },
+            {
+              "word": "finance",
+              "probability": 0.10659952733913416
+            },
+            {
+              "word": "portfolio",
+              "probability": 0.10659952733913416
+            },
+            {
+              "word": "derivative",
+              "probability": 0.07108550864754538
+            },
+            {
+              "word": "derivatives",
+              "probability": 0.06664625631109679
+            },
+            {
+              "word": "engineering",
+              "probability": 0.06664625631109679
+            },
+            {
+              "word": "modeling",
+              "probability": 0.06664625631109679
+            },
+            {
+              "word": "pricing",
+              "probability": 0.06664625631109679
+            }
+          ]
+        },
+        {
+          "id": "quantitative_research_trading",
+          "label": "Quantitative Research and Trading",
+          "label_zh": "量化研究与交易",
+          "keyword_count": 12,
+          "top_words": [
+            {
+              "word": "trading",
+              "probability": 0.16565380153959716
+            },
+            {
+              "word": "quantitative",
+              "probability": 0.13079141621849624
+            },
+            {
+              "word": "research",
+              "probability": 0.13079141621849624
+            },
+            {
+              "word": "backtesting",
+              "probability": 0.06978224190656965
+            },
+            {
+              "word": "alpha",
+              "probability": 0.06542444374143204
+            },
+            {
+              "word": "systematic",
+              "probability": 0.06542444374143204
+            },
+            {
+              "word": "arbitrage",
+              "probability": 0.03491985658546873
+            },
+            {
+              "word": "market",
+              "probability": 0.03491985658546873
+            }
+          ]
+        },
+        {
+          "id": "corporate_finance",
+          "label": "Corporate Finance",
+          "label_zh": "企业财务",
+          "keyword_count": 12,
+          "top_words": [
+            {
+              "word": "financial",
+              "probability": 0.15839080459770113
+            },
+            {
+              "word": "fp&a",
+              "probability": 0.1250574712643678
+            },
+            {
+              "word": "budgeting",
+              "probability": 0.10005747126436781
+            },
+            {
+              "word": "forecasting",
+              "probability": 0.06672413793103449
+            },
+            {
+              "word": "valuation",
+              "probability": 0.06672413793103449
+            },
+            {
+              "word": "analysis",
+              "probability": 0.06255747126436782
+            },
+            {
+              "word": "corporate",
+              "probability": 0.06255747126436782
+            },
+            {
+              "word": "finance",
+              "probability": 0.06255747126436782
+            }
+          ]
+        },
+        {
+          "id": "investment_banking",
+          "label": "Investment Banking",
+          "label_zh": "投资银行",
+          "keyword_count": 11,
+          "top_words": [
+            {
+              "word": "ipo",
+              "probability": 0.07682514803204459
+            },
+            {
+              "word": "valuation",
+              "probability": 0.07682514803204459
+            },
+            {
+              "word": "acquisitions",
+              "probability": 0.0720271682340648
+            },
+            {
+              "word": "banking",
+              "probability": 0.0720271682340648
+            },
+            {
+              "word": "capital",
+              "probability": 0.0720271682340648
+            },
+            {
+              "word": "investment",
+              "probability": 0.0720271682340648
+            },
+            {
+              "word": "markets",
+              "probability": 0.0720271682340648
+            },
+            {
+              "word": "mergers",
+              "probability": 0.0720271682340648
+            }
+          ]
+        },
+        {
+          "id": "asset_management",
+          "label": "Asset Management",
+          "label_zh": "资产管理",
+          "keyword_count": 10,
+          "top_words": [
+            {
+              "word": "management",
+              "probability": 0.27670582291271945
+            },
+            {
+              "word": "asset",
+              "probability": 0.12011241631931287
+            },
+            {
+              "word": "investment",
+              "probability": 0.12011241631931287
+            },
+            {
+              "word": "portfolio",
+              "probability": 0.07835417456107112
+            },
+            {
+              "word": "allocation",
+              "probability": 0.04181571302260957
+            },
+            {
+              "word": "analysis",
+              "probability": 0.04181571302260957
+            },
+            {
+              "word": "equity",
+              "probability": 0.04181571302260957
+            },
+            {
+              "word": "fixed",
+              "probability": 0.04181571302260957
+            }
+          ]
+        },
+        {
+          "id": "financial_risk",
+          "label": "Financial Risk Management",
+          "label_zh": "金融风险管理",
+          "keyword_count": 12,
+          "top_words": [
+            {
+              "word": "risk",
+              "probability": 0.4009749024570283
+            },
+            {
+              "word": "credit",
+              "probability": 0.06542444374143204
+            },
+            {
+              "word": "financial",
+              "probability": 0.06542444374143204
+            },
+            {
+              "word": "management",
+              "probability": 0.06542444374143204
+            },
+            {
+              "word": "market",
+              "probability": 0.06542444374143204
+            },
+            {
+              "word": "counterparty",
+              "probability": 0.03491985658546873
+            },
+            {
+              "word": "liquidity",
+              "probability": 0.03491985658546873
+            },
+            {
+              "word": "modeling",
+              "probability": 0.03491985658546873
+            }
+          ]
+        },
+        {
+          "id": "banking_markets",
+          "label": "Banking and Markets",
+          "label_zh": "银行与金融市场",
+          "keyword_count": 12,
+          "top_words": [
+            {
+              "word": "banking",
+              "probability": 0.2841260987153482
+            },
+            {
+              "word": "lending",
+              "probability": 0.07456727518593645
+            },
+            {
+              "word": "treasury",
+              "probability": 0.07456727518593645
+            },
+            {
+              "word": "commercial",
+              "probability": 0.06991041244083841
+            },
+            {
+              "word": "global",
+              "probability": 0.06991041244083841
+            },
+            {
+              "word": "markets",
+              "probability": 0.06991041244083841
+            },
+            {
+              "word": "client",
+              "probability": 0.03731237322515213
+            },
+            {
+              "word": "corporate",
+              "probability": 0.03731237322515213
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "accounting",
+      "label": "Accounting and Assurance",
+      "label_zh": "会计与鉴证",
+      "topics": [
+        {
+          "id": "accounting",
+          "label": "Accounting",
+          "label_zh": "会计",
+          "keyword_count": 11,
+          "top_words": [
+            {
+              "word": "accounting",
+              "probability": 0.14399686520376176
+            },
+            {
+              "word": "bookkeeping",
+              "probability": 0.14399686520376176
+            },
+            {
+              "word": "financial",
+              "probability": 0.11041100661790317
+            },
+            {
+              "word": "gaap",
+              "probability": 0.07682514803204459
+            },
+            {
+              "word": "ifrs",
+              "probability": 0.07682514803204459
+            },
+            {
+              "word": "reconciliation",
+              "probability": 0.07682514803204459
+            },
+            {
+              "word": "reporting",
+              "probability": 0.0720271682340648
+            },
+            {
+              "word": "accounts",
+              "probability": 0.0384413096482062
+            }
+          ]
+        },
+        {
+          "id": "audit_assurance",
+          "label": "Audit and Assurance",
+          "label_zh": "审计与鉴证",
+          "keyword_count": 11,
+          "top_words": [
+            {
+              "word": "audit",
+              "probability": 0.309255584471915
+            },
+            {
+              "word": "assurance",
+              "probability": 0.13449143352851875
+            },
+            {
+              "word": "auditing",
+              "probability": 0.13449143352851875
+            },
+            {
+              "word": "internal",
+              "probability": 0.07175558447191499
+            },
+            {
+              "word": "evidence",
+              "probability": 0.0672744523964433
+            },
+            {
+              "word": "controls",
+              "probability": 0.0359065278681414
+            },
+            {
+              "word": "external",
+              "probability": 0.0359065278681414
+            },
+            {
+              "word": "planning",
+              "probability": 0.0359065278681414
+            }
+          ]
+        },
+        {
+          "id": "tax_advisory",
+          "label": "Tax Advisory",
+          "label_zh": "税务咨询",
+          "keyword_count": 11,
+          "top_words": [
+            {
+              "word": "tax",
+              "probability": 0.412321622207764
+            },
+            {
+              "word": "taxation",
+              "probability": 0.13449143352851875
+            },
+            {
+              "word": "advisory",
+              "probability": 0.0672744523964433
+            },
+            {
+              "word": "compliance",
+              "probability": 0.0672744523964433
+            },
+            {
+              "word": "corporate",
+              "probability": 0.0359065278681414
+            },
+            {
+              "word": "indirect",
+              "probability": 0.0359065278681414
+            },
+            {
+              "word": "international",
+              "probability": 0.0359065278681414
+            },
+            {
+              "word": "pricing",
+              "probability": 0.0359065278681414
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "marketing",
+      "label": "Marketing and Communications",
+      "label_zh": "市场与传播",
+      "topics": [
+        {
+          "id": "digital_marketing",
+          "label": "Digital Marketing",
+          "label_zh": "数字营销",
+          "keyword_count": 12,
+          "top_words": [
+            {
+              "word": "marketing",
+              "probability": 0.2763646608068515
+            },
+            {
+              "word": "sem",
+              "probability": 0.07456727518593645
+            },
+            {
+              "word": "seo",
+              "probability": 0.07456727518593645
+            },
+            {
+              "word": "campaign",
+              "probability": 0.06991041244083841
+            },
+            {
+              "word": "digital",
+              "probability": 0.06991041244083841
+            },
+            {
+              "word": "management",
+              "probability": 0.06991041244083841
+            },
+            {
+              "word": "performance",
+              "probability": 0.06991041244083841
+            },
+            {
+              "word": "analytics",
+              "probability": 0.03731237322515213
+            }
+          ]
+        },
+        {
+          "id": "public_relations",
+          "label": "Public Relations and Communications",
+          "label_zh": "公共关系与传播",
+          "keyword_count": 11,
+          "top_words": [
+            {
+              "word": "communications",
+              "probability": 0.15670640743458056
+            },
+            {
+              "word": "relations",
+              "probability": 0.15165321594521888
+            },
+            {
+              "word": "media",
+              "probability": 0.09101491807287845
+            },
+            {
+              "word": "corporate",
+              "probability": 0.07585534360479336
+            },
+            {
+              "word": "public",
+              "probability": 0.07585534360479336
+            },
+            {
+              "word": "crisis",
+              "probability": 0.04048300317926143
+            },
+            {
+              "word": "engagement",
+              "probability": 0.04048300317926143
+            },
+            {
+              "word": "management",
+              "probability": 0.04048300317926143
+            }
+          ]
+        },
+        {
+          "id": "market_research",
+          "label": "Market Research",
+          "label_zh": "市场研究",
+          "keyword_count": 11,
+          "top_words": [
+            {
+              "word": "consumer",
+              "probability": 0.11628087551968697
+            },
+            {
+              "word": "market",
+              "probability": 0.11628087551968697
+            },
+            {
+              "word": "research",
+              "probability": 0.10617449254096356
+            },
+            {
+              "word": "analysis",
+              "probability": 0.07585534360479336
+            },
+            {
+              "word": "competitive",
+              "probability": 0.07585534360479336
+            },
+            {
+              "word": "insights",
+              "probability": 0.07585534360479336
+            },
+            {
+              "word": "behavior",
+              "probability": 0.04048300317926143
+            },
+            {
+              "word": "customer",
+              "probability": 0.04048300317926143
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "people",
+      "label": "People and Development",
+      "label_zh": "人力与人才发展",
+      "topics": [
+        {
+          "id": "human_resources",
+          "label": "Human Resources and Recruiting",
+          "label_zh": "人力资源与招聘",
+          "keyword_count": 11,
+          "top_words": [
+            {
+              "word": "recruiting",
+              "probability": 0.14399686520376176
+            },
+            {
+              "word": "compensation",
+              "probability": 0.07682514803204459
+            },
+            {
+              "word": "recruitment",
+              "probability": 0.07682514803204459
+            },
+            {
+              "word": "acquisition",
+              "probability": 0.0720271682340648
+            },
+            {
+              "word": "human",
+              "probability": 0.0720271682340648
+            },
+            {
+              "word": "resources",
+              "probability": 0.0720271682340648
+            },
+            {
+              "word": "talent",
+              "probability": 0.0720271682340648
+            },
+            {
+              "word": "analytics",
+              "probability": 0.0384413096482062
+            }
+          ]
+        },
+        {
+          "id": "learning_development",
+          "label": "Learning and Development",
+          "label_zh": "学习与人才发展",
+          "keyword_count": 10,
+          "top_words": [
+            {
+              "word": "development",
+              "probability": 0.19840911961601618
+            },
+            {
+              "word": "learning",
+              "probability": 0.14795124415814068
+            },
+            {
+              "word": "design",
+              "probability": 0.12011241631931287
+            },
+            {
+              "word": "training",
+              "probability": 0.12011241631931287
+            },
+            {
+              "word": "talent",
+              "probability": 0.07835417456107112
+            },
+            {
+              "word": "evaluation",
+              "probability": 0.04181571302260957
+            },
+            {
+              "word": "instructional",
+              "probability": 0.04181571302260957
+            },
+            {
+              "word": "leadership",
+              "probability": 0.04181571302260957
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "legal",
+      "label": "Law and Compliance",
+      "label_zh": "法律与合规",
+      "topics": [
+        {
+          "id": "legal_compliance",
+          "label": "Legal and Compliance",
+          "label_zh": "法律与合规",
+          "keyword_count": 11,
+          "top_words": [
+            {
+              "word": "compliance",
+              "probability": 0.21596656217345872
+            },
+            {
+              "word": "legal",
+              "probability": 0.18238070358760014
+            },
+            {
+              "word": "regulatory",
+              "probability": 0.11041100661790317
+            },
+            {
+              "word": "kyc",
+              "probability": 0.07682514803204459
+            },
+            {
+              "word": "affairs",
+              "probability": 0.0384413096482062
+            },
+            {
+              "word": "contract",
+              "probability": 0.0384413096482062
+            },
+            {
+              "word": "data",
+              "probability": 0.0384413096482062
+            },
+            {
+              "word": "protection",
+              "probability": 0.0384413096482062
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sustainability",
+      "label": "Sustainability",
+      "label_zh": "可持续发展",
+      "topics": [
+        {
+          "id": "sustainability_esg",
+          "label": "Sustainability and ESG",
+          "label_zh": "可持续发展与 ESG",
+          "keyword_count": 12,
+          "top_words": [
+            {
+              "word": "sustainability",
+              "probability": 0.1770182555780933
+            },
+            {
+              "word": "decarbonization",
+              "probability": 0.139763353617309
+            },
+            {
+              "word": "esg",
+              "probability": 0.139763353617309
+            },
+            {
+              "word": "accounting",
+              "probability": 0.03731237322515213
+            },
+            {
+              "word": "carbon",
+              "probability": 0.03731237322515213
+            },
+            {
+              "word": "climate",
+              "probability": 0.03731237322515213
+            },
+            {
+              "word": "energy",
+              "probability": 0.03731237322515213
+            },
+            {
+              "word": "environmental",
+              "probability": 0.03731237322515213
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "research",
+      "label": "Scientific Research",
+      "label_zh": "科学研究",
+      "topics": [
+        {
+          "id": "scientific_research",
+          "label": "Scientific Research",
+          "label_zh": "科学研究",
+          "keyword_count": 11,
+          "top_words": [
+            {
+              "word": "research",
+              "probability": 0.2543504005572971
+            },
+            {
+              "word": "hypothesis",
+              "probability": 0.07682514803204459
+            },
+            {
+              "word": "laboratory",
+              "probability": 0.07682514803204459
+            },
+            {
+              "word": "experimental",
+              "probability": 0.0720271682340648
+            },
+            {
+              "word": "methodology",
+              "probability": 0.0720271682340648
+            },
+            {
+              "word": "scientific",
+              "probability": 0.0720271682340648
+            },
+            {
+              "word": "collection",
+              "probability": 0.0384413096482062
+            },
+            {
+              "word": "data",
+              "probability": 0.0384413096482062
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

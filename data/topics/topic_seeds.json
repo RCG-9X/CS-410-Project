@@ -1,0 +1,2977 @@
+{
+  "schema_version": "1.0",
+  "model_kind": "manually_seeded_topic_word_prior",
+  "reference_snapshot": "reference_taxonomy.json",
+  "weight_policy": {
+    "core": 15,
+    "related": 8,
+    "supporting": 3,
+    "reference_keyword_default_tier": "related",
+    "note": "15/8/3 echoes the reference recommender's relevance-score tiers. Assigning these weights to keywords is a NEW manual CareerLens heuristic, not learned probabilities or the reference algorithm."
+  },
+  "smoothing_lambda": 0.05,
+  "domains": [
+    {
+      "id": "ai_ml",
+      "label": "AI and Machine Learning",
+      "label_zh": "人工智能与机器学习"
+    },
+    {
+      "id": "data_search",
+      "label": "Data, Search and Analytics",
+      "label_zh": "数据、搜索与分析"
+    },
+    {
+      "id": "software_product",
+      "label": "Software and Product",
+      "label_zh": "软件与产品"
+    },
+    {
+      "id": "systems_security",
+      "label": "Systems, Infrastructure and Security",
+      "label_zh": "系统、基础设施与安全"
+    },
+    {
+      "id": "math_algorithms",
+      "label": "Mathematics and Algorithms",
+      "label_zh": "数学与算法"
+    },
+    {
+      "id": "electronics",
+      "label": "Electronics and Communications",
+      "label_zh": "电子与通信"
+    },
+    {
+      "id": "biomedical",
+      "label": "Biomedical and Health Technology",
+      "label_zh": "生物医学与医疗技术"
+    },
+    {
+      "id": "mechanical",
+      "label": "Mechanical Engineering and Materials",
+      "label_zh": "机械与材料"
+    },
+    {
+      "id": "operations",
+      "label": "Operations and Management",
+      "label_zh": "运营与管理"
+    },
+    {
+      "id": "finance",
+      "label": "Finance and Investment",
+      "label_zh": "金融与投资"
+    },
+    {
+      "id": "accounting",
+      "label": "Accounting and Assurance",
+      "label_zh": "会计与鉴证"
+    },
+    {
+      "id": "marketing",
+      "label": "Marketing and Communications",
+      "label_zh": "市场与传播"
+    },
+    {
+      "id": "people",
+      "label": "People and Development",
+      "label_zh": "人力与人才发展"
+    },
+    {
+      "id": "legal",
+      "label": "Law and Compliance",
+      "label_zh": "法律与合规"
+    },
+    {
+      "id": "sustainability",
+      "label": "Sustainability",
+      "label_zh": "可持续发展"
+    },
+    {
+      "id": "research",
+      "label": "Scientific Research",
+      "label_zh": "科学研究"
+    }
+  ],
+  "topics": [
+    {
+      "id": "python_programming",
+      "label": "Python Programming",
+      "label_zh": "Python 编程",
+      "domain_id": "software_product",
+      "reference_subarea": "Python Programming",
+      "description": "Python Programming skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [
+        "python3"
+      ],
+      "keywords": {
+        "core": [
+          "python",
+          "python programming"
+        ],
+        "related": [
+          "numpy",
+          "pandas",
+          "scipy",
+          "pytest",
+          "pip"
+        ],
+        "supporting": [
+          "scripting",
+          "automation"
+        ]
+      }
+    },
+    {
+      "id": "cpp_programming",
+      "label": "C/C++ Programming",
+      "label_zh": "C/C++ 编程",
+      "domain_id": "software_product",
+      "reference_subarea": "C/C++ Programming",
+      "description": "C/C++ Programming skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [
+        "c/c++",
+        "c plus plus"
+      ],
+      "keywords": {
+        "core": [
+          "c++",
+          "c programming",
+          "cpp"
+        ],
+        "related": [
+          "pointers",
+          "memory management",
+          "stl",
+          "cmake",
+          "templates"
+        ],
+        "supporting": [
+          "systems programming",
+          "debugging"
+        ]
+      }
+    },
+    {
+      "id": "java_programming",
+      "label": "Java Programming",
+      "label_zh": "Java 编程",
+      "domain_id": "software_product",
+      "reference_subarea": "Java Programming",
+      "description": "Java Programming skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [],
+      "keywords": {
+        "core": [
+          "java",
+          "java programming",
+          "jvm"
+        ],
+        "related": [
+          "spring boot",
+          "maven",
+          "gradle",
+          "junit"
+        ],
+        "supporting": [
+          "object oriented programming",
+          "backend"
+        ]
+      }
+    },
+    {
+      "id": "programming_foundations",
+      "label": "Programming Foundations",
+      "label_zh": "编程基础",
+      "domain_id": "software_product",
+      "reference_subarea": "Programming Foundations",
+      "description": "Programming Foundations skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [],
+      "keywords": {
+        "core": [
+          "programming",
+          "coding",
+          "programming language"
+        ],
+        "related": [
+          "variables",
+          "functions",
+          "loops",
+          "recursion",
+          "object oriented programming"
+        ],
+        "supporting": [
+          "debugging",
+          "software tools"
+        ]
+      }
+    },
+    {
+      "id": "software_engineering",
+      "label": "Software Engineering",
+      "label_zh": "软件工程",
+      "domain_id": "software_product",
+      "reference_subarea": "Software Engineering",
+      "description": "Software Engineering skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [
+        "swe"
+      ],
+      "keywords": {
+        "core": [
+          "software engineering",
+          "software development",
+          "software architecture"
+        ],
+        "related": [
+          "software design",
+          "requirements engineering",
+          "version control",
+          "unit testing",
+          "code review",
+          "git"
+        ],
+        "supporting": [
+          "agile",
+          "ci/cd",
+          "documentation"
+        ]
+      }
+    },
+    {
+      "id": "web_applications",
+      "label": "Web Applications",
+      "label_zh": "Web 应用开发",
+      "domain_id": "software_product",
+      "reference_subarea": "Web Applications",
+      "description": "Web Applications skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [
+        "web applications",
+        "web app development"
+      ],
+      "keywords": {
+        "core": [
+          "web development",
+          "web application",
+          "frontend",
+          "backend"
+        ],
+        "related": [
+          "javascript",
+          "typescript",
+          "react",
+          "html",
+          "css",
+          "rest api",
+          "node.js",
+          "django"
+        ],
+        "supporting": [
+          "http",
+          "accessibility",
+          "authentication"
+        ]
+      }
+    },
+    {
+      "id": "databases",
+      "label": "Databases",
+      "label_zh": "数据库",
+      "domain_id": "data_search",
+      "reference_subarea": "Databases",
+      "description": "Databases skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [],
+      "keywords": {
+        "core": [
+          "database",
+          "sql",
+          "relational database",
+          "database management"
+        ],
+        "related": [
+          "query optimization",
+          "transaction",
+          "indexing",
+          "postgresql",
+          "mysql",
+          "nosql",
+          "dbms"
+        ],
+        "supporting": [
+          "data integrity",
+          "schema design"
+        ]
+      }
+    },
+    {
+      "id": "data_systems",
+      "label": "Data Systems",
+      "label_zh": "数据系统",
+      "domain_id": "data_search",
+      "reference_subarea": "Data Systems",
+      "description": "Data Systems skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [],
+      "keywords": {
+        "core": [
+          "data systems",
+          "distributed data",
+          "data storage"
+        ],
+        "related": [
+          "big data",
+          "data processing",
+          "hadoop",
+          "spark",
+          "data lake"
+        ],
+        "supporting": [
+          "fault tolerance",
+          "throughput"
+        ]
+      }
+    },
+    {
+      "id": "data_mining",
+      "label": "Data Mining",
+      "label_zh": "数据挖掘",
+      "domain_id": "data_search",
+      "reference_subarea": "Data Mining",
+      "description": "Data Mining skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [],
+      "keywords": {
+        "core": [
+          "data mining",
+          "pattern mining",
+          "knowledge discovery"
+        ],
+        "related": [
+          "association rules",
+          "clustering",
+          "anomaly detection",
+          "frequent patterns"
+        ],
+        "supporting": [
+          "feature engineering",
+          "large datasets"
+        ]
+      }
+    },
+    {
+      "id": "data_science",
+      "label": "Data Science",
+      "label_zh": "数据科学",
+      "domain_id": "data_search",
+      "reference_subarea": "Data Science",
+      "description": "Data Science skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [],
+      "keywords": {
+        "core": [
+          "data science",
+          "data analysis",
+          "exploratory data analysis"
+        ],
+        "related": [
+          "pandas",
+          "statistical modeling",
+          "experimentation",
+          "data visualization",
+          "notebook"
+        ],
+        "supporting": [
+          "python",
+          "sql",
+          "analytics"
+        ]
+      }
+    },
+    {
+      "id": "machine_learning",
+      "label": "Machine Learning",
+      "label_zh": "机器学习",
+      "domain_id": "ai_ml",
+      "reference_subarea": "Machine Learning",
+      "description": "Machine Learning skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [
+        "ml"
+      ],
+      "keywords": {
+        "core": [
+          "machine learning",
+          "supervised learning",
+          "unsupervised learning"
+        ],
+        "related": [
+          "classification",
+          "regression",
+          "scikit-learn",
+          "feature engineering",
+          "model training",
+          "cross validation"
+        ],
+        "supporting": [
+          "python",
+          "statistics"
+        ]
+      }
+    },
+    {
+      "id": "deep_learning",
+      "label": "Deep Learning",
+      "label_zh": "深度学习",
+      "domain_id": "ai_ml",
+      "reference_subarea": "Deep Learning",
+      "description": "Deep Learning skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [],
+      "keywords": {
+        "core": [
+          "deep learning",
+          "neural network",
+          "neural networks"
+        ],
+        "related": [
+          "pytorch",
+          "tensorflow",
+          "backpropagation",
+          "transformer",
+          "cnn",
+          "gnn",
+          "attention"
+        ],
+        "supporting": [
+          "gpu",
+          "model training"
+        ]
+      }
+    },
+    {
+      "id": "artificial_intelligence",
+      "label": "Artificial Intelligence",
+      "label_zh": "人工智能",
+      "domain_id": "ai_ml",
+      "reference_subarea": "Artificial Intelligence",
+      "description": "Artificial Intelligence skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [],
+      "keywords": {
+        "core": [
+          "artificial intelligence",
+          "ai",
+          "knowledge representation"
+        ],
+        "related": [
+          "reasoning",
+          "search algorithm",
+          "intelligent systems",
+          "expert systems"
+        ],
+        "supporting": [
+          "logic",
+          "decision making"
+        ]
+      }
+    },
+    {
+      "id": "generative_ai",
+      "label": "Generative AI",
+      "label_zh": "生成式人工智能",
+      "domain_id": "ai_ml",
+      "reference_subarea": "Generative AI",
+      "description": "Generative AI skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [],
+      "keywords": {
+        "core": [
+          "generative ai",
+          "generative model",
+          "diffusion model"
+        ],
+        "related": [
+          "genai",
+          "gan",
+          "vae",
+          "foundation model",
+          "multimodal generation",
+          "image generation"
+        ],
+        "supporting": [
+          "pytorch",
+          "evaluation"
+        ]
+      }
+    },
+    {
+      "id": "large_language_models",
+      "label": "Large Language Models",
+      "label_zh": "大语言模型",
+      "domain_id": "ai_ml",
+      "reference_subarea": "Large Language Models",
+      "description": "Large Language Models skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [
+        "llms",
+        "大模型"
+      ],
+      "keywords": {
+        "core": [
+          "large language model",
+          "llm",
+          "language models"
+        ],
+        "related": [
+          "transformer",
+          "pretraining",
+          "fine tuning",
+          "instruction tuning",
+          "tokenization",
+          "llm serving",
+          "vllm",
+          "lora"
+        ],
+        "supporting": [
+          "gpu",
+          "evaluation"
+        ]
+      }
+    },
+    {
+      "id": "agentic_ai",
+      "label": "Agentic AI",
+      "label_zh": "智能体",
+      "domain_id": "ai_ml",
+      "reference_subarea": "Agentic AI",
+      "description": "Agentic AI skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [
+        "ai agents",
+        "智能体系统"
+      ],
+      "keywords": {
+        "core": [
+          "agentic ai",
+          "ai agent",
+          "multi-agent",
+          "tool calling"
+        ],
+        "related": [
+          "agent orchestration",
+          "autonomous agents",
+          "function calling",
+          "agent planning",
+          "agent memory"
+        ],
+        "supporting": [
+          "llm",
+          "workflow",
+          "evaluation"
+        ]
+      }
+    },
+    {
+      "id": "recommender_systems",
+      "label": "Recommender Systems",
+      "label_zh": "推荐系统",
+      "domain_id": "ai_ml",
+      "reference_subarea": "Recommender Systems",
+      "description": "Recommender Systems skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [
+        "推荐算法"
+      ],
+      "keywords": {
+        "core": [
+          "recommender system",
+          "recommendation system",
+          "collaborative filtering"
+        ],
+        "related": [
+          "content-based recommendation",
+          "matrix factorization",
+          "personalization",
+          "learning to rank",
+          "implicit feedback"
+        ],
+        "supporting": [
+          "ranking",
+          "user profile",
+          "evaluation"
+        ]
+      }
+    },
+    {
+      "id": "planning_and_search",
+      "label": "Planning and Search",
+      "label_zh": "规划与搜索",
+      "domain_id": "ai_ml",
+      "reference_subarea": "Planning and Search",
+      "description": "Planning and Search skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [],
+      "keywords": {
+        "core": [
+          "planning and search",
+          "automated planning",
+          "heuristic search"
+        ],
+        "related": [
+          "path planning",
+          "constraint satisfaction",
+          "a star",
+          "state space",
+          "search problem"
+        ],
+        "supporting": [
+          "optimization",
+          "agent planning"
+        ]
+      }
+    },
+    {
+      "id": "natural_language_processing",
+      "label": "Natural Language Processing",
+      "label_zh": "自然语言处理",
+      "domain_id": "ai_ml",
+      "reference_subarea": "Natural Language Processing",
+      "description": "Natural Language Processing skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [],
+      "keywords": {
+        "core": [
+          "natural language processing",
+          "nlp",
+          "language modeling"
+        ],
+        "related": [
+          "named entity recognition",
+          "text classification",
+          "machine translation",
+          "parsing",
+          "sentiment analysis",
+          "tokenization"
+        ],
+        "supporting": [
+          "linguistics",
+          "python"
+        ]
+      }
+    },
+    {
+      "id": "computer_vision",
+      "label": "Computer Vision",
+      "label_zh": "计算机视觉",
+      "domain_id": "ai_ml",
+      "reference_subarea": "Computer Vision",
+      "description": "Computer Vision skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [
+        "cv"
+      ],
+      "keywords": {
+        "core": [
+          "computer vision",
+          "object detection",
+          "image recognition"
+        ],
+        "related": [
+          "image segmentation",
+          "image processing",
+          "scene recognition",
+          "opencv",
+          "visual representation"
+        ],
+        "supporting": [
+          "deep learning",
+          "camera"
+        ]
+      }
+    },
+    {
+      "id": "graphics_multimedia",
+      "label": "Graphics / Multimedia",
+      "label_zh": "图形与多媒体",
+      "domain_id": "software_product",
+      "reference_subarea": "Graphics / Multimedia",
+      "description": "Graphics / Multimedia skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [
+        "graphics",
+        "计算机图形学"
+      ],
+      "keywords": {
+        "core": [
+          "computer graphics",
+          "multimedia",
+          "rendering"
+        ],
+        "related": [
+          "3d modeling",
+          "animation",
+          "visualization",
+          "audio processing",
+          "computer music",
+          "shader"
+        ],
+        "supporting": [
+          "linear algebra",
+          "gpu"
+        ]
+      }
+    },
+    {
+      "id": "human_computer_interaction",
+      "label": "Human-Computer Interaction",
+      "label_zh": "人机交互",
+      "domain_id": "software_product",
+      "reference_subarea": "Human-Computer Interaction",
+      "description": "Human-Computer Interaction skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [
+        "人机交互设计"
+      ],
+      "keywords": {
+        "core": [
+          "human-computer interaction",
+          "hci",
+          "interaction design"
+        ],
+        "related": [
+          "interface design",
+          "usability",
+          "virtual reality",
+          "augmented reality",
+          "prototyping"
+        ],
+        "supporting": [
+          "user study",
+          "accessibility"
+        ]
+      }
+    },
+    {
+      "id": "algorithms",
+      "label": "Algorithms",
+      "label_zh": "算法",
+      "domain_id": "math_algorithms",
+      "reference_subarea": "Algorithms",
+      "description": "Algorithms skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [],
+      "keywords": {
+        "core": [
+          "algorithm",
+          "algorithms",
+          "algorithm design"
+        ],
+        "related": [
+          "dynamic programming",
+          "graph algorithms",
+          "greedy algorithms",
+          "algorithm analysis",
+          "competitive programming"
+        ],
+        "supporting": [
+          "problem solving",
+          "complexity"
+        ]
+      }
+    },
+    {
+      "id": "data_structures",
+      "label": "Data Structures",
+      "label_zh": "数据结构",
+      "domain_id": "math_algorithms",
+      "reference_subarea": "Data Structures",
+      "description": "Data Structures skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [],
+      "keywords": {
+        "core": [
+          "data structures",
+          "abstract data types"
+        ],
+        "related": [
+          "hash table",
+          "binary tree",
+          "heap",
+          "linked list",
+          "stack",
+          "queue"
+        ],
+        "supporting": [
+          "algorithm",
+          "complexity"
+        ]
+      }
+    },
+    {
+      "id": "theory_discrete_math",
+      "label": "Theory / Discrete Math",
+      "label_zh": "理论计算机科学与离散数学",
+      "domain_id": "math_algorithms",
+      "reference_subarea": "Theory / Discrete Math",
+      "description": "Theory / Discrete Math skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [
+        "theoretical computer science",
+        "theory of computation"
+      ],
+      "keywords": {
+        "core": [
+          "discrete mathematics",
+          "automata",
+          "computational complexity"
+        ],
+        "related": [
+          "formal language",
+          "computability",
+          "graph theory",
+          "combinatorics",
+          "logic"
+        ],
+        "supporting": [
+          "proof",
+          "algorithms"
+        ]
+      }
+    },
+    {
+      "id": "optimization",
+      "label": "Optimization",
+      "label_zh": "优化",
+      "domain_id": "math_algorithms",
+      "reference_subarea": "Optimization",
+      "description": "Optimization skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [
+        "optimisation"
+      ],
+      "keywords": {
+        "core": [
+          "optimization",
+          "convex optimization",
+          "linear programming"
+        ],
+        "related": [
+          "gradient descent",
+          "constrained optimization",
+          "integer programming",
+          "quasi-newton",
+          "optimality"
+        ],
+        "supporting": [
+          "numerical methods",
+          "operations research"
+        ]
+      }
+    },
+    {
+      "id": "computer_architecture",
+      "label": "Computer Architecture",
+      "label_zh": "计算机体系结构",
+      "domain_id": "systems_security",
+      "reference_subarea": "Computer Architecture",
+      "description": "Computer Architecture skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [],
+      "keywords": {
+        "core": [
+          "computer architecture",
+          "computer organization",
+          "instruction set"
+        ],
+        "related": [
+          "assembly language",
+          "cache",
+          "pipelining",
+          "risc-v",
+          "processor",
+          "digital logic"
+        ],
+        "supporting": [
+          "performance",
+          "memory hierarchy"
+        ]
+      }
+    },
+    {
+      "id": "computer_systems",
+      "label": "Computer Systems",
+      "label_zh": "计算机系统",
+      "domain_id": "systems_security",
+      "reference_subarea": "Computer Systems",
+      "description": "Computer Systems skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [],
+      "keywords": {
+        "core": [
+          "computer systems",
+          "system programming",
+          "systems programming"
+        ],
+        "related": [
+          "memory management",
+          "concurrency",
+          "computer principles",
+          "system calls"
+        ],
+        "supporting": [
+          "c programming",
+          "linux"
+        ]
+      }
+    },
+    {
+      "id": "operating_systems",
+      "label": "Operating Systems",
+      "label_zh": "操作系统",
+      "domain_id": "systems_security",
+      "reference_subarea": "Operating Systems",
+      "description": "Operating Systems skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [
+        "os"
+      ],
+      "keywords": {
+        "core": [
+          "operating system",
+          "operating systems",
+          "kernel"
+        ],
+        "related": [
+          "process scheduling",
+          "threads",
+          "virtual memory",
+          "file system",
+          "synchronization",
+          "linux"
+        ],
+        "supporting": [
+          "c programming",
+          "concurrency"
+        ]
+      }
+    },
+    {
+      "id": "distributed_systems",
+      "label": "Distributed Systems",
+      "label_zh": "分布式系统",
+      "domain_id": "systems_security",
+      "reference_subarea": "Distributed Systems",
+      "description": "Distributed Systems skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [],
+      "keywords": {
+        "core": [
+          "distributed systems",
+          "distributed computing",
+          "consensus protocol"
+        ],
+        "related": [
+          "replication",
+          "fault tolerance",
+          "parallel computing",
+          "cluster computing",
+          "raft",
+          "consistency"
+        ],
+        "supporting": [
+          "networking",
+          "concurrency"
+        ]
+      }
+    },
+    {
+      "id": "cloud_computing",
+      "label": "Cloud Computing",
+      "label_zh": "云计算",
+      "domain_id": "systems_security",
+      "reference_subarea": "Cloud Computing",
+      "description": "Cloud Computing skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [],
+      "keywords": {
+        "core": [
+          "cloud computing",
+          "cloud infrastructure",
+          "serverless"
+        ],
+        "related": [
+          "aws",
+          "azure",
+          "gcp",
+          "kubernetes",
+          "container",
+          "infrastructure as code"
+        ],
+        "supporting": [
+          "networking",
+          "scalability"
+        ]
+      }
+    },
+    {
+      "id": "networking",
+      "label": "Networking",
+      "label_zh": "计算机网络",
+      "domain_id": "systems_security",
+      "reference_subarea": "Networking",
+      "description": "Networking skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [],
+      "keywords": {
+        "core": [
+          "computer network",
+          "computer networking",
+          "network protocol"
+        ],
+        "related": [
+          "tcp",
+          "ip",
+          "routing",
+          "dns",
+          "wireless network",
+          "internet protocol"
+        ],
+        "supporting": [
+          "latency",
+          "packet",
+          "network security"
+        ]
+      }
+    },
+    {
+      "id": "cybersecurity",
+      "label": "Cybersecurity",
+      "label_zh": "网络与信息安全",
+      "domain_id": "systems_security",
+      "reference_subarea": "Cybersecurity",
+      "description": "Cybersecurity skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [
+        "cyber security",
+        "infosec"
+      ],
+      "keywords": {
+        "core": [
+          "cybersecurity",
+          "information security",
+          "network security"
+        ],
+        "related": [
+          "penetration testing",
+          "vulnerability assessment",
+          "threat detection",
+          "incident response",
+          "security operations"
+        ],
+        "supporting": [
+          "privacy",
+          "linux"
+        ]
+      }
+    },
+    {
+      "id": "cryptography",
+      "label": "Cryptography",
+      "label_zh": "密码学",
+      "domain_id": "systems_security",
+      "reference_subarea": "Cryptography",
+      "description": "Cryptography skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [],
+      "keywords": {
+        "core": [
+          "cryptography",
+          "encryption",
+          "cryptographic"
+        ],
+        "related": [
+          "public key",
+          "digital signature",
+          "zero knowledge",
+          "hash function",
+          "secure computation"
+        ],
+        "supporting": [
+          "number theory",
+          "security"
+        ]
+      }
+    },
+    {
+      "id": "blockchain",
+      "label": "Blockchain",
+      "label_zh": "区块链",
+      "domain_id": "systems_security",
+      "reference_subarea": "Blockchain",
+      "description": "Blockchain skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [],
+      "keywords": {
+        "core": [
+          "blockchain",
+          "distributed ledger",
+          "smart contract"
+        ],
+        "related": [
+          "ethereum",
+          "solidity",
+          "consensus",
+          "decentralized application"
+        ],
+        "supporting": [
+          "cryptography",
+          "distributed systems"
+        ]
+      }
+    },
+    {
+      "id": "quantum_computing",
+      "label": "Quantum Computing",
+      "label_zh": "量子计算",
+      "domain_id": "systems_security",
+      "reference_subarea": "Quantum Computing",
+      "description": "Quantum Computing skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [],
+      "keywords": {
+        "core": [
+          "quantum computing",
+          "quantum information",
+          "qubit"
+        ],
+        "related": [
+          "quantum circuit",
+          "quantum algorithm",
+          "entanglement",
+          "quantum error correction"
+        ],
+        "supporting": [
+          "linear algebra",
+          "physics"
+        ]
+      }
+    },
+    {
+      "id": "robotics",
+      "label": "Robotics",
+      "label_zh": "机器人",
+      "domain_id": "ai_ml",
+      "reference_subarea": "Robotics",
+      "description": "Robotics skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [],
+      "keywords": {
+        "core": [
+          "robotics",
+          "robot",
+          "autonomous robot"
+        ],
+        "related": [
+          "robot navigation",
+          "manipulation",
+          "motion planning",
+          "slam",
+          "ros",
+          "embodied intelligence"
+        ],
+        "supporting": [
+          "control systems",
+          "sensors"
+        ]
+      }
+    },
+    {
+      "id": "digital_electronics",
+      "label": "Digital Electronics",
+      "label_zh": "数字电子",
+      "domain_id": "electronics",
+      "reference_subarea": "Digital Electronics",
+      "description": "Digital Electronics skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [],
+      "keywords": {
+        "core": [
+          "digital electronics",
+          "digital logic",
+          "logic design"
+        ],
+        "related": [
+          "fpga",
+          "verilog",
+          "vhdl",
+          "digital circuit",
+          "rtl"
+        ],
+        "supporting": [
+          "timing analysis",
+          "hardware verification"
+        ]
+      }
+    },
+    {
+      "id": "analog_electronics",
+      "label": "Analog Electronics",
+      "label_zh": "模拟电子",
+      "domain_id": "electronics",
+      "reference_subarea": "Analog Electronics",
+      "description": "Analog Electronics skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [],
+      "keywords": {
+        "core": [
+          "analog electronics",
+          "analog circuit",
+          "amplifier"
+        ],
+        "related": [
+          "operational amplifier",
+          "mixed signal",
+          "transistor",
+          "analog design",
+          "filter design"
+        ],
+        "supporting": [
+          "circuit analysis",
+          "noise"
+        ]
+      }
+    },
+    {
+      "id": "circuit_design",
+      "label": "Circuit Design",
+      "label_zh": "电路设计",
+      "domain_id": "electronics",
+      "reference_subarea": "Circuit Design",
+      "description": "Circuit Design skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [],
+      "keywords": {
+        "core": [
+          "circuit design",
+          "electronic circuits",
+          "circuit analysis"
+        ],
+        "related": [
+          "schematic",
+          "pcb",
+          "spice",
+          "circuit simulation",
+          "impedance"
+        ],
+        "supporting": [
+          "electronics",
+          "measurement"
+        ]
+      }
+    },
+    {
+      "id": "ic_design",
+      "label": "IC Design",
+      "label_zh": "集成电路设计",
+      "domain_id": "electronics",
+      "reference_subarea": "IC Design",
+      "description": "IC Design skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [],
+      "keywords": {
+        "core": [
+          "ic design",
+          "integrated circuit",
+          "vlsi",
+          "chip design"
+        ],
+        "related": [
+          "cmos",
+          "asic",
+          "physical design",
+          "rtl design",
+          "design verification",
+          "eda"
+        ],
+        "supporting": [
+          "semiconductor",
+          "timing"
+        ]
+      }
+    },
+    {
+      "id": "semiconductors",
+      "label": "Semiconductors",
+      "label_zh": "半导体",
+      "domain_id": "electronics",
+      "reference_subarea": "Semiconductors",
+      "description": "Semiconductors skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [],
+      "keywords": {
+        "core": [
+          "semiconductor",
+          "semiconductors",
+          "device physics"
+        ],
+        "related": [
+          "solid state",
+          "mosfet",
+          "wafer",
+          "fabrication",
+          "process engineering"
+        ],
+        "supporting": [
+          "materials",
+          "electronics"
+        ]
+      }
+    },
+    {
+      "id": "nanoelectronics",
+      "label": "Nanoelectronics",
+      "label_zh": "纳米电子",
+      "domain_id": "electronics",
+      "reference_subarea": "Nanoelectronics",
+      "description": "Nanoelectronics skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [],
+      "keywords": {
+        "core": [
+          "nanoelectronics",
+          "nanotechnology",
+          "nanomaterials"
+        ],
+        "related": [
+          "mems",
+          "nanofabrication",
+          "micro-fabricated",
+          "nanoscale devices"
+        ],
+        "supporting": [
+          "semiconductor",
+          "materials"
+        ]
+      }
+    },
+    {
+      "id": "photonics_optoelectronics",
+      "label": "Photonics / Optoelectronics",
+      "label_zh": "光子学与光电子",
+      "domain_id": "electronics",
+      "reference_subarea": "Photonics / Optoelectronics",
+      "description": "Photonics / Optoelectronics skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [],
+      "keywords": {
+        "core": [
+          "photonics",
+          "optoelectronics",
+          "optical"
+        ],
+        "related": [
+          "laser",
+          "optical waveguide",
+          "silicon photonics",
+          "biophotonics",
+          "optical fiber"
+        ],
+        "supporting": [
+          "semiconductor",
+          "electromagnetics"
+        ]
+      }
+    },
+    {
+      "id": "signal_processing",
+      "label": "Signal Processing",
+      "label_zh": "信号处理",
+      "domain_id": "electronics",
+      "reference_subarea": "Signal Processing",
+      "description": "Signal Processing skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [],
+      "keywords": {
+        "core": [
+          "signal processing",
+          "digital signal processing",
+          "dsp"
+        ],
+        "related": [
+          "fourier transform",
+          "digital filter",
+          "speech signal",
+          "audio signal",
+          "spectral analysis"
+        ],
+        "supporting": [
+          "matlab",
+          "linear algebra"
+        ]
+      }
+    },
+    {
+      "id": "communication_systems",
+      "label": "Communication Systems",
+      "label_zh": "通信系统",
+      "domain_id": "electronics",
+      "reference_subarea": "Communication Systems",
+      "description": "Communication Systems skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [],
+      "keywords": {
+        "core": [
+          "communication systems",
+          "telecommunications",
+          "wireless communication"
+        ],
+        "related": [
+          "modulation",
+          "channel coding",
+          "mimo",
+          "ofdm",
+          "5g",
+          "information theory",
+          "cellular network"
+        ],
+        "supporting": [
+          "signal processing",
+          "networking"
+        ]
+      }
+    },
+    {
+      "id": "embedded_systems",
+      "label": "Embedded Systems",
+      "label_zh": "嵌入式系统",
+      "domain_id": "electronics",
+      "reference_subarea": "Embedded Systems",
+      "description": "Embedded Systems skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [],
+      "keywords": {
+        "core": [
+          "embedded systems",
+          "microcontroller",
+          "firmware"
+        ],
+        "related": [
+          "rtos",
+          "embedded c",
+          "iot",
+          "sensor networks",
+          "arm",
+          "spi",
+          "i2c"
+        ],
+        "supporting": [
+          "debugging",
+          "electronics"
+        ]
+      }
+    },
+    {
+      "id": "control_systems",
+      "label": "Control Systems",
+      "label_zh": "控制系统",
+      "domain_id": "electronics",
+      "reference_subarea": "Control Systems",
+      "description": "Control Systems skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [],
+      "keywords": {
+        "core": [
+          "control systems",
+          "feedback control",
+          "controller design"
+        ],
+        "related": [
+          "pid",
+          "state space",
+          "model predictive control",
+          "stability analysis"
+        ],
+        "supporting": [
+          "matlab",
+          "robotics"
+        ]
+      }
+    },
+    {
+      "id": "power_energy_systems",
+      "label": "Power / Energy Systems",
+      "label_zh": "电力与能源系统",
+      "domain_id": "electronics",
+      "reference_subarea": "Power / Energy Systems",
+      "description": "Power / Energy Systems skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [],
+      "keywords": {
+        "core": [
+          "power systems",
+          "power electronics",
+          "renewable energy"
+        ],
+        "related": [
+          "energy storage",
+          "battery",
+          "power converter",
+          "smart grid",
+          "electric drive"
+        ],
+        "supporting": [
+          "control systems",
+          "sustainability"
+        ]
+      }
+    },
+    {
+      "id": "operations_research",
+      "label": "Operations Research",
+      "label_zh": "运筹学",
+      "domain_id": "operations",
+      "reference_subarea": "Operations Research",
+      "description": "Operations Research skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [],
+      "keywords": {
+        "core": [
+          "operations research",
+          "decision analytics",
+          "mathematical programming"
+        ],
+        "related": [
+          "linear programming",
+          "integer programming",
+          "scheduling",
+          "network optimization",
+          "decision modeling"
+        ],
+        "supporting": [
+          "simulation",
+          "statistics"
+        ]
+      }
+    },
+    {
+      "id": "financial_engineering",
+      "label": "Financial Engineering",
+      "label_zh": "金融工程",
+      "domain_id": "finance",
+      "reference_subarea": "Financial Engineering",
+      "description": "Financial Engineering skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [],
+      "keywords": {
+        "core": [
+          "financial engineering",
+          "derivatives pricing",
+          "financial modeling"
+        ],
+        "related": [
+          "stochastic calculus",
+          "portfolio optimization",
+          "derivative",
+          "risk management",
+          "quantitative finance"
+        ],
+        "supporting": [
+          "python",
+          "probability"
+        ]
+      }
+    },
+    {
+      "id": "supply_chain_logistics",
+      "label": "Supply Chain / Logistics",
+      "label_zh": "供应链与物流",
+      "domain_id": "operations",
+      "reference_subarea": "Supply Chain / Logistics",
+      "description": "Supply Chain / Logistics skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [],
+      "keywords": {
+        "core": [
+          "supply chain",
+          "logistics",
+          "inventory management"
+        ],
+        "related": [
+          "procurement",
+          "demand planning",
+          "transportation",
+          "warehouse",
+          "supply planning",
+          "fulfillment"
+        ],
+        "supporting": [
+          "operations",
+          "analytics"
+        ]
+      }
+    },
+    {
+      "id": "simulation",
+      "label": "Simulation",
+      "label_zh": "仿真",
+      "domain_id": "math_algorithms",
+      "reference_subarea": "Simulation",
+      "description": "Simulation skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [],
+      "keywords": {
+        "core": [
+          "simulation",
+          "monte carlo",
+          "discrete event simulation"
+        ],
+        "related": [
+          "agent based modeling",
+          "stochastic simulation",
+          "simulating",
+          "digital twin"
+        ],
+        "supporting": [
+          "statistics",
+          "modeling"
+        ]
+      }
+    },
+    {
+      "id": "engineering_management",
+      "label": "Engineering Management",
+      "label_zh": "工程管理",
+      "domain_id": "operations",
+      "reference_subarea": "Engineering Management",
+      "description": "Engineering Management skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [],
+      "keywords": {
+        "core": [
+          "engineering management",
+          "project management",
+          "technology management"
+        ],
+        "related": [
+          "project planning",
+          "resource allocation",
+          "innovation",
+          "entrepreneurship",
+          "technical leadership"
+        ],
+        "supporting": [
+          "communication",
+          "budgeting"
+        ]
+      }
+    },
+    {
+      "id": "biomedical_engineering",
+      "label": "Biomedical Engineering",
+      "label_zh": "生物医学工程",
+      "domain_id": "biomedical",
+      "reference_subarea": "Biomedical Engineering",
+      "description": "Biomedical Engineering skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [],
+      "keywords": {
+        "core": [
+          "biomedical engineering",
+          "biomedical",
+          "healthcare technology"
+        ],
+        "related": [
+          "biomechanics",
+          "clinical engineering",
+          "medical technology",
+          "physiology"
+        ],
+        "supporting": [
+          "healthcare",
+          "engineering"
+        ]
+      }
+    },
+    {
+      "id": "medical_imaging",
+      "label": "Medical Imaging",
+      "label_zh": "医学成像",
+      "domain_id": "biomedical",
+      "reference_subarea": "Medical Imaging",
+      "description": "Medical Imaging skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [],
+      "keywords": {
+        "core": [
+          "medical imaging",
+          "mri",
+          "ct",
+          "ultrasound"
+        ],
+        "related": [
+          "imaging reconstruction",
+          "pet",
+          "spect",
+          "image analysis",
+          "radiology"
+        ],
+        "supporting": [
+          "signal processing",
+          "healthcare"
+        ]
+      }
+    },
+    {
+      "id": "biomedical_signal_processing",
+      "label": "Biomedical Signal Processing",
+      "label_zh": "生物医学信号处理",
+      "domain_id": "biomedical",
+      "reference_subarea": "Biomedical Signal Processing",
+      "description": "Biomedical Signal Processing skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [],
+      "keywords": {
+        "core": [
+          "biomedical signal",
+          "biosignal",
+          "physiological signals"
+        ],
+        "related": [
+          "ecg",
+          "eeg",
+          "electrophysiological",
+          "signal denoising",
+          "patient monitoring"
+        ],
+        "supporting": [
+          "signal processing",
+          "healthcare"
+        ]
+      }
+    },
+    {
+      "id": "bioinformatics",
+      "label": "Bioinformatics",
+      "label_zh": "生物信息学",
+      "domain_id": "biomedical",
+      "reference_subarea": "Bioinformatics",
+      "description": "Bioinformatics skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [],
+      "keywords": {
+        "core": [
+          "bioinformatics",
+          "sequence analysis",
+          "genomics"
+        ],
+        "related": [
+          "dna",
+          "rna",
+          "protein",
+          "computational biology",
+          "transcriptomics",
+          "sequencing"
+        ],
+        "supporting": [
+          "python",
+          "statistics"
+        ]
+      }
+    },
+    {
+      "id": "medical_devices",
+      "label": "Medical Devices",
+      "label_zh": "医疗器械",
+      "domain_id": "biomedical",
+      "reference_subarea": "Medical Devices",
+      "description": "Medical Devices skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [],
+      "keywords": {
+        "core": [
+          "medical device",
+          "medical devices",
+          "biosensor"
+        ],
+        "related": [
+          "implantable",
+          "wearable medical",
+          "device validation",
+          "medical instrumentation"
+        ],
+        "supporting": [
+          "regulatory affairs",
+          "healthcare"
+        ]
+      }
+    },
+    {
+      "id": "tissue_engineering",
+      "label": "Tissue Engineering",
+      "label_zh": "组织工程",
+      "domain_id": "biomedical",
+      "reference_subarea": "Tissue Engineering",
+      "description": "Tissue Engineering skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [],
+      "keywords": {
+        "core": [
+          "tissue engineering",
+          "stem cell",
+          "biomaterials"
+        ],
+        "related": [
+          "regenerative medicine",
+          "cell culture",
+          "scaffold",
+          "drug delivery"
+        ],
+        "supporting": [
+          "biology",
+          "laboratory"
+        ]
+      }
+    },
+    {
+      "id": "gene_therapy",
+      "label": "Gene Therapy",
+      "label_zh": "基因治疗",
+      "domain_id": "biomedical",
+      "reference_subarea": "Gene Therapy",
+      "description": "Gene Therapy skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [],
+      "keywords": {
+        "core": [
+          "gene therapy",
+          "gene editing",
+          "genetic engineering"
+        ],
+        "related": [
+          "crispr",
+          "car-t",
+          "viral vector",
+          "cell therapy"
+        ],
+        "supporting": [
+          "molecular biology",
+          "clinical research"
+        ]
+      }
+    },
+    {
+      "id": "e_health",
+      "label": "E-Health",
+      "label_zh": "数字健康",
+      "domain_id": "biomedical",
+      "reference_subarea": "E-Health",
+      "description": "E-Health skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [],
+      "keywords": {
+        "core": [
+          "e-health",
+          "telemedicine",
+          "digital health"
+        ],
+        "related": [
+          "mobile-health",
+          "m-health",
+          "tele-medicine",
+          "remote patient monitoring",
+          "health informatics"
+        ],
+        "supporting": [
+          "healthcare",
+          "data privacy"
+        ]
+      }
+    },
+    {
+      "id": "mechanical_design",
+      "label": "Mechanical Design",
+      "label_zh": "机械设计",
+      "domain_id": "mechanical",
+      "reference_subarea": "Mechanical Design",
+      "description": "Mechanical Design skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [],
+      "keywords": {
+        "core": [
+          "mechanical design",
+          "machine design",
+          "solid mechanics"
+        ],
+        "related": [
+          "cad",
+          "solidworks",
+          "finite element analysis",
+          "product design",
+          "mechanical testing"
+        ],
+        "supporting": [
+          "manufacturing",
+          "prototyping"
+        ]
+      }
+    },
+    {
+      "id": "thermodynamics_fluids",
+      "label": "Thermodynamics / Fluids",
+      "label_zh": "热力学与流体",
+      "domain_id": "mechanical",
+      "reference_subarea": "Thermodynamics / Fluids",
+      "description": "Thermodynamics / Fluids skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [],
+      "keywords": {
+        "core": [
+          "thermodynamics",
+          "fluid mechanics",
+          "fluid dynamics",
+          "heat transfer"
+        ],
+        "related": [
+          "computational fluid dynamics",
+          "cfd",
+          "thermal analysis",
+          "hvac"
+        ],
+        "supporting": [
+          "simulation",
+          "energy"
+        ]
+      }
+    },
+    {
+      "id": "manufacturing",
+      "label": "Manufacturing",
+      "label_zh": "制造工程",
+      "domain_id": "mechanical",
+      "reference_subarea": "Manufacturing",
+      "description": "Manufacturing skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [],
+      "keywords": {
+        "core": [
+          "manufacturing",
+          "production systems",
+          "machining"
+        ],
+        "related": [
+          "3d printing",
+          "additive manufacturing",
+          "lean manufacturing",
+          "process improvement",
+          "quality control"
+        ],
+        "supporting": [
+          "automation",
+          "industrial engineering"
+        ]
+      }
+    },
+    {
+      "id": "materials",
+      "label": "Materials",
+      "label_zh": "材料科学",
+      "domain_id": "mechanical",
+      "reference_subarea": "Materials",
+      "description": "Materials skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [],
+      "keywords": {
+        "core": [
+          "materials science",
+          "material science",
+          "materials engineering"
+        ],
+        "related": [
+          "composite",
+          "polymer",
+          "metallurgy",
+          "material characterization",
+          "nanomaterials"
+        ],
+        "supporting": [
+          "chemistry",
+          "manufacturing"
+        ]
+      }
+    },
+    {
+      "id": "calculus",
+      "label": "Calculus",
+      "label_zh": "微积分",
+      "domain_id": "math_algorithms",
+      "reference_subarea": "Calculus",
+      "description": "Calculus skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [],
+      "keywords": {
+        "core": [
+          "calculus",
+          "differentiation",
+          "integration"
+        ],
+        "related": [
+          "differential equations",
+          "multivariable calculus",
+          "partial derivative"
+        ],
+        "supporting": [
+          "mathematical analysis",
+          "modeling"
+        ]
+      }
+    },
+    {
+      "id": "linear_algebra",
+      "label": "Linear Algebra",
+      "label_zh": "线性代数",
+      "domain_id": "math_algorithms",
+      "reference_subarea": "Linear Algebra",
+      "description": "Linear Algebra skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [],
+      "keywords": {
+        "core": [
+          "linear algebra",
+          "matrix",
+          "eigenvalue"
+        ],
+        "related": [
+          "matrices",
+          "singular value decomposition",
+          "vector space",
+          "linear system"
+        ],
+        "supporting": [
+          "optimization",
+          "numerical methods"
+        ]
+      }
+    },
+    {
+      "id": "probability",
+      "label": "Probability",
+      "label_zh": "概率论",
+      "domain_id": "math_algorithms",
+      "reference_subarea": "Probability",
+      "description": "Probability skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [],
+      "keywords": {
+        "core": [
+          "probability",
+          "random variable",
+          "stochastic"
+        ],
+        "related": [
+          "random process",
+          "conditional probability",
+          "probability distribution",
+          "markov chain"
+        ],
+        "supporting": [
+          "statistics",
+          "simulation"
+        ]
+      }
+    },
+    {
+      "id": "statistics",
+      "label": "Statistics",
+      "label_zh": "统计学",
+      "domain_id": "math_algorithms",
+      "reference_subarea": "Statistics",
+      "description": "Statistics skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [],
+      "keywords": {
+        "core": [
+          "statistics",
+          "statistical inference",
+          "hypothesis testing"
+        ],
+        "related": [
+          "regression",
+          "bayesian inference",
+          "experimental design",
+          "confidence interval",
+          "statistical modeling"
+        ],
+        "supporting": [
+          "probability",
+          "data analysis"
+        ]
+      }
+    },
+    {
+      "id": "numerical_methods",
+      "label": "Numerical Methods",
+      "label_zh": "数值方法",
+      "domain_id": "math_algorithms",
+      "reference_subarea": "Numerical Methods",
+      "description": "Numerical Methods skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [],
+      "keywords": {
+        "core": [
+          "numerical methods",
+          "numerical analysis",
+          "numerical computation"
+        ],
+        "related": [
+          "numerical integration",
+          "numerical optimization",
+          "iterative solver",
+          "floating point"
+        ],
+        "supporting": [
+          "linear algebra",
+          "computational libraries"
+        ]
+      }
+    },
+    {
+      "id": "information_retrieval",
+      "label": "Information Retrieval",
+      "label_zh": "信息检索",
+      "domain_id": "data_search",
+      "reference_subarea": null,
+      "description": "Information Retrieval skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [
+        "ir",
+        "text retrieval",
+        "搜索与检索"
+      ],
+      "keywords": {
+        "core": [
+          "information retrieval",
+          "search engine",
+          "bm25",
+          "tf-idf",
+          "document ranking"
+        ],
+        "related": [
+          "inverted index",
+          "query expansion",
+          "relevance feedback",
+          "learning to rank",
+          "semantic search",
+          "ndcg",
+          "precision",
+          "recall"
+        ],
+        "supporting": [
+          "nlp",
+          "text mining",
+          "evaluation"
+        ]
+      }
+    },
+    {
+      "id": "data_engineering",
+      "label": "Data Engineering",
+      "label_zh": "数据工程",
+      "domain_id": "data_search",
+      "reference_subarea": null,
+      "description": "Data Engineering skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [
+        "数据管道"
+      ],
+      "keywords": {
+        "core": [
+          "data engineering",
+          "etl",
+          "elt",
+          "data pipeline",
+          "data warehouse"
+        ],
+        "related": [
+          "sql",
+          "spark",
+          "airflow",
+          "kafka",
+          "dbt",
+          "data lake",
+          "stream processing",
+          "data modeling"
+        ],
+        "supporting": [
+          "python",
+          "cloud",
+          "data quality"
+        ]
+      }
+    },
+    {
+      "id": "business_intelligence",
+      "label": "Business Intelligence",
+      "label_zh": "商业智能",
+      "domain_id": "data_search",
+      "reference_subarea": null,
+      "description": "Business Intelligence skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [
+        "bi",
+        "商业分析"
+      ],
+      "keywords": {
+        "core": [
+          "business intelligence",
+          "dashboard",
+          "reporting",
+          "business analytics"
+        ],
+        "related": [
+          "power bi",
+          "tableau",
+          "looker",
+          "sql",
+          "metrics",
+          "data visualization"
+        ],
+        "supporting": [
+          "excel",
+          "stakeholder communication"
+        ]
+      }
+    },
+    {
+      "id": "mlops",
+      "label": "MLOps",
+      "label_zh": "机器学习工程与运维",
+      "domain_id": "systems_security",
+      "reference_subarea": null,
+      "description": "MLOps skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [
+        "machine learning operations"
+      ],
+      "keywords": {
+        "core": [
+          "mlops",
+          "model deployment",
+          "model monitoring",
+          "ml pipeline"
+        ],
+        "related": [
+          "model registry",
+          "feature store",
+          "experiment tracking",
+          "mlflow",
+          "model serving",
+          "data drift"
+        ],
+        "supporting": [
+          "python",
+          "kubernetes",
+          "ci/cd"
+        ]
+      }
+    },
+    {
+      "id": "mobile_development",
+      "label": "Mobile Development",
+      "label_zh": "移动应用开发",
+      "domain_id": "software_product",
+      "reference_subarea": null,
+      "description": "Mobile Development skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [
+        "移动开发"
+      ],
+      "keywords": {
+        "core": [
+          "mobile development",
+          "android",
+          "ios",
+          "mobile application"
+        ],
+        "related": [
+          "kotlin",
+          "swift",
+          "flutter",
+          "react native",
+          "mobile ui",
+          "app development"
+        ],
+        "supporting": [
+          "testing",
+          "rest api"
+        ]
+      }
+    },
+    {
+      "id": "devops",
+      "label": "DevOps and Site Reliability",
+      "label_zh": "DevOps 与站点可靠性",
+      "domain_id": "systems_security",
+      "reference_subarea": null,
+      "description": "DevOps and Site Reliability skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [
+        "sre",
+        "site reliability engineering"
+      ],
+      "keywords": {
+        "core": [
+          "devops",
+          "site reliability",
+          "ci/cd",
+          "infrastructure as code"
+        ],
+        "related": [
+          "terraform",
+          "docker",
+          "kubernetes",
+          "observability",
+          "incident management",
+          "monitoring"
+        ],
+        "supporting": [
+          "linux",
+          "scripting",
+          "cloud"
+        ]
+      }
+    },
+    {
+      "id": "quality_assurance",
+      "label": "Software Quality Assurance",
+      "label_zh": "软件测试与质量保障",
+      "domain_id": "software_product",
+      "reference_subarea": null,
+      "description": "Software Quality Assurance skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [
+        "qa",
+        "software qa"
+      ],
+      "keywords": {
+        "core": [
+          "quality assurance",
+          "software testing",
+          "test automation"
+        ],
+        "related": [
+          "selenium",
+          "playwright",
+          "integration testing",
+          "regression testing",
+          "test plan",
+          "bug tracking"
+        ],
+        "supporting": [
+          "python",
+          "ci/cd"
+        ]
+      }
+    },
+    {
+      "id": "product_management",
+      "label": "Product Management",
+      "label_zh": "产品管理",
+      "domain_id": "software_product",
+      "reference_subarea": null,
+      "description": "Product Management skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [
+        "产品经理"
+      ],
+      "keywords": {
+        "core": [
+          "product management",
+          "product strategy",
+          "product roadmap"
+        ],
+        "related": [
+          "product discovery",
+          "requirements prioritization",
+          "user stories",
+          "product analytics",
+          "stakeholder management",
+          "a/b testing"
+        ],
+        "supporting": [
+          "communication",
+          "agile",
+          "market research"
+        ]
+      }
+    },
+    {
+      "id": "ux_research",
+      "label": "UX Research",
+      "label_zh": "用户体验研究",
+      "domain_id": "software_product",
+      "reference_subarea": null,
+      "description": "UX Research skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [
+        "user experience research",
+        "用户研究"
+      ],
+      "keywords": {
+        "core": [
+          "ux research",
+          "user research",
+          "usability testing"
+        ],
+        "related": [
+          "user interview",
+          "survey design",
+          "user journey",
+          "qualitative research",
+          "interaction design"
+        ],
+        "supporting": [
+          "prototyping",
+          "statistics"
+        ]
+      }
+    },
+    {
+      "id": "quantitative_research_trading",
+      "label": "Quantitative Research and Trading",
+      "label_zh": "量化研究与交易",
+      "domain_id": "finance",
+      "reference_subarea": null,
+      "description": "Quantitative Research and Trading skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [
+        "quant",
+        "量化交易"
+      ],
+      "keywords": {
+        "core": [
+          "quantitative research",
+          "quantitative trading",
+          "alpha research",
+          "systematic trading"
+        ],
+        "related": [
+          "backtesting",
+          "market microstructure",
+          "time series",
+          "trading strategy",
+          "statistical arbitrage"
+        ],
+        "supporting": [
+          "python",
+          "c++",
+          "probability"
+        ]
+      }
+    },
+    {
+      "id": "corporate_finance",
+      "label": "Corporate Finance",
+      "label_zh": "企业财务",
+      "domain_id": "finance",
+      "reference_subarea": null,
+      "description": "Corporate Finance skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [
+        "fp and a",
+        "财务分析"
+      ],
+      "keywords": {
+        "core": [
+          "corporate finance",
+          "financial planning",
+          "financial analysis",
+          "fp&a"
+        ],
+        "related": [
+          "budgeting",
+          "forecasting",
+          "capital budgeting",
+          "valuation",
+          "cash flow",
+          "financial statements"
+        ],
+        "supporting": [
+          "excel",
+          "accounting"
+        ]
+      }
+    },
+    {
+      "id": "investment_banking",
+      "label": "Investment Banking",
+      "label_zh": "投资银行",
+      "domain_id": "finance",
+      "reference_subarea": null,
+      "description": "Investment Banking skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [
+        "m&a",
+        "投行"
+      ],
+      "keywords": {
+        "core": [
+          "investment banking",
+          "mergers and acquisitions",
+          "capital markets"
+        ],
+        "related": [
+          "deal execution",
+          "valuation",
+          "financial modeling",
+          "ipo",
+          "due diligence",
+          "debt financing"
+        ],
+        "supporting": [
+          "excel",
+          "presentation"
+        ]
+      }
+    },
+    {
+      "id": "asset_management",
+      "label": "Asset Management",
+      "label_zh": "资产管理",
+      "domain_id": "finance",
+      "reference_subarea": null,
+      "description": "Asset Management skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [
+        "buy side",
+        "投资管理"
+      ],
+      "keywords": {
+        "core": [
+          "asset management",
+          "investment management",
+          "portfolio management"
+        ],
+        "related": [
+          "equity research",
+          "fixed income",
+          "asset allocation",
+          "investment analysis",
+          "fund management"
+        ],
+        "supporting": [
+          "financial modeling",
+          "risk"
+        ]
+      }
+    },
+    {
+      "id": "financial_risk",
+      "label": "Financial Risk Management",
+      "label_zh": "金融风险管理",
+      "domain_id": "finance",
+      "reference_subarea": null,
+      "description": "Financial Risk Management skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [
+        "金融风控"
+      ],
+      "keywords": {
+        "core": [
+          "financial risk",
+          "credit risk",
+          "market risk",
+          "risk management"
+        ],
+        "related": [
+          "value at risk",
+          "stress testing",
+          "risk modeling",
+          "liquidity risk",
+          "counterparty risk"
+        ],
+        "supporting": [
+          "statistics",
+          "regulation",
+          "python"
+        ]
+      }
+    },
+    {
+      "id": "accounting",
+      "label": "Accounting",
+      "label_zh": "会计",
+      "domain_id": "accounting",
+      "reference_subarea": null,
+      "description": "Accounting skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [
+        "财务会计"
+      ],
+      "keywords": {
+        "core": [
+          "accounting",
+          "financial reporting",
+          "bookkeeping"
+        ],
+        "related": [
+          "general ledger",
+          "financial statements",
+          "ifrs",
+          "gaap",
+          "reconciliation",
+          "accounts payable"
+        ],
+        "supporting": [
+          "excel",
+          "internal controls"
+        ]
+      }
+    },
+    {
+      "id": "audit_assurance",
+      "label": "Audit and Assurance",
+      "label_zh": "审计与鉴证",
+      "domain_id": "accounting",
+      "reference_subarea": null,
+      "description": "Audit and Assurance skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [
+        "审计"
+      ],
+      "keywords": {
+        "core": [
+          "audit",
+          "auditing",
+          "assurance",
+          "audit evidence"
+        ],
+        "related": [
+          "internal audit",
+          "external audit",
+          "internal controls",
+          "substantive testing",
+          "audit planning"
+        ],
+        "supporting": [
+          "accounting",
+          "risk assessment"
+        ]
+      }
+    },
+    {
+      "id": "tax_advisory",
+      "label": "Tax Advisory",
+      "label_zh": "税务咨询",
+      "domain_id": "accounting",
+      "reference_subarea": null,
+      "description": "Tax Advisory skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [
+        "税务"
+      ],
+      "keywords": {
+        "core": [
+          "tax",
+          "taxation",
+          "tax advisory",
+          "tax compliance"
+        ],
+        "related": [
+          "corporate tax",
+          "transfer pricing",
+          "indirect tax",
+          "tax return",
+          "international tax"
+        ],
+        "supporting": [
+          "accounting",
+          "legislation"
+        ]
+      }
+    },
+    {
+      "id": "banking_markets",
+      "label": "Banking and Markets",
+      "label_zh": "银行与金融市场",
+      "domain_id": "finance",
+      "reference_subarea": null,
+      "description": "Banking and Markets skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [
+        "银行业务"
+      ],
+      "keywords": {
+        "core": [
+          "banking",
+          "commercial banking",
+          "global markets"
+        ],
+        "related": [
+          "corporate banking",
+          "retail banking",
+          "treasury",
+          "lending",
+          "sales and trading",
+          "client relationship"
+        ],
+        "supporting": [
+          "finance",
+          "risk",
+          "regulation"
+        ]
+      }
+    },
+    {
+      "id": "management_consulting",
+      "label": "Management Consulting",
+      "label_zh": "管理咨询",
+      "domain_id": "operations",
+      "reference_subarea": null,
+      "description": "Management Consulting skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [
+        "咨询"
+      ],
+      "keywords": {
+        "core": [
+          "management consulting",
+          "strategy consulting",
+          "business transformation"
+        ],
+        "related": [
+          "problem structuring",
+          "case analysis",
+          "business strategy",
+          "operating model",
+          "client engagement"
+        ],
+        "supporting": [
+          "presentation",
+          "analytics",
+          "research"
+        ]
+      }
+    },
+    {
+      "id": "business_operations",
+      "label": "Business Operations",
+      "label_zh": "业务运营",
+      "domain_id": "operations",
+      "reference_subarea": null,
+      "description": "Business Operations skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [
+        "业务管理"
+      ],
+      "keywords": {
+        "core": [
+          "business operations",
+          "operations management",
+          "process improvement"
+        ],
+        "related": [
+          "operational excellence",
+          "business process",
+          "performance metrics",
+          "program coordination",
+          "resource planning"
+        ],
+        "supporting": [
+          "excel",
+          "communication",
+          "analytics"
+        ]
+      }
+    },
+    {
+      "id": "digital_marketing",
+      "label": "Digital Marketing",
+      "label_zh": "数字营销",
+      "domain_id": "marketing",
+      "reference_subarea": null,
+      "description": "Digital Marketing skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [
+        "网络营销"
+      ],
+      "keywords": {
+        "core": [
+          "digital marketing",
+          "performance marketing",
+          "campaign management"
+        ],
+        "related": [
+          "seo",
+          "sem",
+          "social media marketing",
+          "content marketing",
+          "email marketing",
+          "marketing analytics"
+        ],
+        "supporting": [
+          "copywriting",
+          "a/b testing",
+          "communication"
+        ]
+      }
+    },
+    {
+      "id": "public_relations",
+      "label": "Public Relations and Communications",
+      "label_zh": "公共关系与传播",
+      "domain_id": "marketing",
+      "reference_subarea": null,
+      "description": "Public Relations and Communications skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [
+        "pr",
+        "公共关系"
+      ],
+      "keywords": {
+        "core": [
+          "public relations",
+          "corporate communications",
+          "media relations"
+        ],
+        "related": [
+          "press release",
+          "reputation management",
+          "crisis communications",
+          "strategic communications",
+          "stakeholder engagement"
+        ],
+        "supporting": [
+          "writing",
+          "research",
+          "social media"
+        ]
+      }
+    },
+    {
+      "id": "market_research",
+      "label": "Market Research",
+      "label_zh": "市场研究",
+      "domain_id": "marketing",
+      "reference_subarea": null,
+      "description": "Market Research skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [
+        "消费者研究"
+      ],
+      "keywords": {
+        "core": [
+          "market research",
+          "consumer insights",
+          "competitive analysis"
+        ],
+        "related": [
+          "customer segmentation",
+          "survey design",
+          "market sizing",
+          "consumer behavior",
+          "focus group"
+        ],
+        "supporting": [
+          "statistics",
+          "presentation",
+          "research"
+        ]
+      }
+    },
+    {
+      "id": "human_resources",
+      "label": "Human Resources and Recruiting",
+      "label_zh": "人力资源与招聘",
+      "domain_id": "people",
+      "reference_subarea": null,
+      "description": "Human Resources and Recruiting skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [
+        "hr",
+        "招聘"
+      ],
+      "keywords": {
+        "core": [
+          "human resources",
+          "recruiting",
+          "talent acquisition"
+        ],
+        "related": [
+          "candidate sourcing",
+          "employee relations",
+          "hr analytics",
+          "compensation",
+          "workforce planning",
+          "recruitment"
+        ],
+        "supporting": [
+          "communication",
+          "data analysis"
+        ]
+      }
+    },
+    {
+      "id": "learning_development",
+      "label": "Learning and Development",
+      "label_zh": "学习与人才发展",
+      "domain_id": "people",
+      "reference_subarea": null,
+      "description": "Learning and Development skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [
+        "l&d",
+        "人才发展"
+      ],
+      "keywords": {
+        "core": [
+          "learning and development",
+          "talent development",
+          "training design"
+        ],
+        "related": [
+          "instructional design",
+          "learning program",
+          "leadership development",
+          "training evaluation",
+          "learning management system"
+        ],
+        "supporting": [
+          "facilitation",
+          "communication"
+        ]
+      }
+    },
+    {
+      "id": "legal_compliance",
+      "label": "Legal and Compliance",
+      "label_zh": "法律与合规",
+      "domain_id": "legal",
+      "reference_subarea": null,
+      "description": "Legal and Compliance skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [
+        "法务",
+        "合规"
+      ],
+      "keywords": {
+        "core": [
+          "legal",
+          "compliance",
+          "regulatory compliance"
+        ],
+        "related": [
+          "contract review",
+          "legal research",
+          "anti money laundering",
+          "kyc",
+          "regulatory affairs",
+          "data protection"
+        ],
+        "supporting": [
+          "risk assessment",
+          "documentation"
+        ]
+      }
+    },
+    {
+      "id": "sustainability_esg",
+      "label": "Sustainability and ESG",
+      "label_zh": "可持续发展与 ESG",
+      "domain_id": "sustainability",
+      "reference_subarea": null,
+      "description": "Sustainability and ESG skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [
+        "可持续发展",
+        "环境社会治理"
+      ],
+      "keywords": {
+        "core": [
+          "sustainability",
+          "esg",
+          "decarbonization"
+        ],
+        "related": [
+          "carbon accounting",
+          "climate risk",
+          "sustainability reporting",
+          "environmental impact",
+          "renewable energy",
+          "social responsibility"
+        ],
+        "supporting": [
+          "data analysis",
+          "policy",
+          "research"
+        ]
+      }
+    },
+    {
+      "id": "scientific_research",
+      "label": "Scientific Research",
+      "label_zh": "科学研究",
+      "domain_id": "research",
+      "reference_subarea": null,
+      "description": "Scientific Research skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [
+        "科研"
+      ],
+      "keywords": {
+        "core": [
+          "scientific research",
+          "experimental research",
+          "research methodology"
+        ],
+        "related": [
+          "literature review",
+          "experiment design",
+          "laboratory",
+          "data collection",
+          "hypothesis",
+          "research publication"
+        ],
+        "supporting": [
+          "statistics",
+          "technical writing"
+        ]
+      }
+    },
+    {
+      "id": "sales_business_development",
+      "label": "Sales and Business Development",
+      "label_zh": "销售与业务拓展",
+      "domain_id": "operations",
+      "reference_subarea": null,
+      "description": "Sales and Business Development skills, methods and career work; neighboring topics may overlap.",
+      "aliases": [
+        "bd",
+        "业务拓展"
+      ],
+      "keywords": {
+        "core": [
+          "business development",
+          "sales",
+          "client acquisition"
+        ],
+        "related": [
+          "account management",
+          "lead generation",
+          "crm",
+          "sales pipeline",
+          "negotiation",
+          "partnership development"
+        ],
+        "supporting": [
+          "communication",
+          "market research"
+        ]
+      }
+    }
+  ]
+}

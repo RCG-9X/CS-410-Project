@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0",
+  "status": "confirmed",
+  "display_name": "测试用户（虚构）",
+  "education": [
+    {
+      "institution": "Example University",
+      "degree": "BSc",
+      "field_of_study": "Computer Science",
+      "graduation": "May 2028"
+    }
+  ],
+  "skills": [
+    "Python",
+    "SQL",
+    "Git",
+    "Java"
+  ],
+  "projects": [],
+  "experience": [],
+  "interests": [
+    "information retrieval",
+    "data engineering"
+  ],
+  "preferences": {
+    "target_roles": [
+      "Data Engineering Internship"
+    ],
+    "locations": [
+      "Singapore",
+      "United States"
+    ],
+    "opportunity_types": [
+      "internship"
+    ],
+    "work_modes": [
+      "hybrid"
+    ],
+    "availability": "May to August 2027",
+    "constraints": []
+  },
+  "evidence": [],
+  "missing_fields": [],
+  "search_terms": [
+    "Data Engineering Internship",
+    "information retrieval",
+    "data engineering",
+    "Python",
+    "SQL",
+    "Git",
+    "Java"
+  ],
+  "provenance": {
+    "method": "manual",
+    "input_kind": "manual",
+    "deployment": null,
+    "created_at": "2026-11-21T04:34:48+00:00",
+    "confirmed_at": "2026-11-21T04:35:02+00:00",
+    "edited_fields": [
+      "education",
+      "preferences.opportunity_types",
+      "preferences.work_modes",
+      "skills"
+    ],
+    "warnings": []
+  }
+}

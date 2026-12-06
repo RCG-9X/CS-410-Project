@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>认识你 · CareerLens</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <aside class="story">
+    <a class="brand" href="/" aria-label="CareerLens 首页"><img src="/favicon.svg" alt="" width="38" height="38"><span>CareerLens</span></a>
+    <div class="story-copy"><span class="eyebrow">YOUR NEXT CHAPTER</span><h1>让机会，<br>从认识你开始。</h1><p>你的经历、兴趣与擅长之处，<br>都是发现合适机会的线索。</p></div>
+    <div class="lens-art" aria-hidden="true"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit orbit-three"></div><div class="lens-core"><svg viewBox="0 0 60 60"><circle cx="30" cy="20" r="9"/><path d="M13 47c0-10 7-16 17-16s17 6 17 16"/></svg></div><span class="art-tag tag-one">技能与经历</span><span class="art-tag tag-two">兴趣与方向</span><span class="art-tag tag-three">适合你的机会</span></div>
+    <p class="story-footer">先建立画像，后续用于个性化职业信息检索。</p>
+  </aside>
+
+  <main>
+    <header class="topbar"><span class="top-label">个人画像</span><button type="button" class="text-button" id="example-button">试用虚构示例</button></header>
+    <nav class="steps" aria-label="初始化进度"><span data-step="1" class="active"><b>1</b> 认识你</span><i></i><span data-step="2"><b>2</b> 确认画像</span><i></i><span data-step="3"><b>3</b> 准备就绪</span></nav>
+    <div id="error" class="notice error" role="alert" hidden></div>
+    <div id="busy-message" class="notice" role="status" aria-live="polite" hidden></div>
+
+    <section id="step-one" class="stage">
+      <div class="heading"><span class="eyebrow">HELLO, YOU</span><h2>先聊聊你自己</h2><p>选择一种方式开始。信息不必完整，之后都可以修改。</p></div>
+      <div class="mode-picker" aria-label="选择输入方式">
+        <button class="mode-card selected" type="button" data-mode="resume" aria-pressed="true"><span class="mode-icon">▤</span><strong>使用简历</strong><small>上传文件或粘贴文字</small></button>
+        <button class="mode-card" type="button" data-mode="introduction" aria-pressed="false"><span class="mode-icon">✧</span><strong>聊聊自己</strong><small>用自己的话介绍兴趣与特长</small></button>
+        <button class="mode-card" type="button" data-mode="manual" aria-pressed="false"><span class="mode-icon">＋</span><strong>直接填写</strong><small>按几个简单问题建立画像</small></button>
+      </div>
+      <form id="input-form">
+        <div id="resume-input" class="mode-panel">
+          <label class="upload-box" for="resume-file"><span class="upload-symbol">＋</span><strong id="file-label">选择一份简历</strong><span>PDF、DOCX 或 TXT，最多 5 MB</span><input id="resume-file" type="file" accept=".pdf,.docx,.txt"></label>
+          <label class="field-label" for="resume-text">或直接粘贴简历文字</label><textarea id="resume-text" rows="7" maxlength="40000" placeholder="教育背景、技能、项目与工作经历……"></textarea>
+          <p class="helper">文件会先在本机提取文字。扫描图片型 PDF 暂不支持。</p>
+        </div>
+        <div id="introduction-input" class="mode-panel" hidden><label class="field-label" for="intro-text">你擅长什么，又对什么感兴趣？</label><textarea id="intro-text" rows="9" maxlength="40000" placeholder="例如：我在读计算机专业，常用 Python 和 SQL，做过一个课程搜索项目。我喜欢数据分析和信息检索，想找暑期实习，但也愿意了解技术类学生项目。"></textarea><p class="helper">可以写课程、项目、社团经历，也可以直接描述你想探索的方向。</p></div>
+        <div id="manual-input" class="mode-panel" hidden>
+          <div class="field-grid"><label>怎么称呼你（选填）<input id="manual-name" maxlength="100" placeholder="你的称呼"></label><label>你的技能与特长<input id="manual-skills" maxlength="3000" placeholder="Python、SQL、写作、沟通……"></label></div>
+          <label>你的兴趣方向<textarea id="manual-interests" rows="3" maxlength="3000" placeholder="数据工程、信息检索、金融、市场传播……"></textarea></label><p class="helper">多个条目用逗号、顿号或换行分隔，至少填写一项技能、兴趣或目标方向。</p>
+        </div>
+        <details class="preferences-box"><summary>想找什么样的机会？<span>选填，也可以稍后补充</span></summary><div class="field-grid"><label>目标方向<input id="input-roles" maxlength="2000" placeholder="如 Data Engineering Internship"></label><label>期望地点<input id="input-locations" maxlength="2000" placeholder="如 Singapore、United States"></label></div><label>可以参与的时间<input id="input-availability" maxlength="1500" placeholder="如 2027 年 5–8 月，每周全职"></label></details>
+        <div id="ai-notice" class="notice subdued" hidden>AI 整理尚未连接。你可以先直接填写，或试用虚构示例。</div>
+        <label id="consent-row" class="consent"><input type="checkbox" id="ai-consent"><span>同意将上方文字发送至已配置的 Azure AI 服务，用于整理这次画像。</span></label>
+        <div class="form-footer"><span id="input-note" class="helper">先整理，再由你确认。</span><button id="create-button" class="primary" type="submit">用 AI 整理画像</button></div>
+      </form>
+    </section>
+
+    <section id="step-two" class="stage" hidden>
+      <div class="heading"><span class="eyebrow">MADE OF YOUR EXPERIENCE</span><h2>这份画像，像你吗？</h2><p>检查并修改下面的信息。空白项可以保留，不会替你猜测。</p></div>
+      <div id="review-notice" class="notice" hidden></div>
+      <form id="review-form">
+        <div class="section-heading"><h3>关于你</h3><span>已有能力与个人兴趣</span></div>
+        <label>怎么称呼你<input id="review-name" maxlength="100" placeholder="选填"></label>
+        <div class="field-grid"><label>技能与特长<textarea id="review-skills" rows="3" maxlength="10000" placeholder="用逗号或换行分隔"></textarea></label><label>兴趣方向<textarea id="review-interests" rows="3" maxlength="10000" placeholder="想深入了解的领域"></textarea></label></div>
+        <div id="detail-sections"></div>
+        <div class="section-heading"><h3>你想寻找的机会</h3><span>偏好由你决定，随时可改</span></div>
+        <div class="field-grid"><label>目标方向<input id="review-roles" maxlength="6000" placeholder="尚未确定也可以留空"></label><label>期望地点<input id="review-locations" maxlength="6000" placeholder="如 Singapore、United States"></label></div>
+        <fieldset><legend>机会类型</legend><div class="check-options" id="opportunity-options"><label><input type="checkbox" value="internship"> 实习岗位</label><label><input type="checkbox" value="research_internship"> 研究实习</label><label><input type="checkbox" value="early_talent_program"> 学生发展项目</label><label><input type="checkbox" value="graduate_development_program"> 毕业生培养项目</label></div></fieldset>
+        <fieldset><legend>工作方式</legend><div class="check-options" id="work-options"><label><input type="checkbox" value="onsite"> 线下</label><label><input type="checkbox" value="hybrid"> 混合</label><label><input type="checkbox" value="remote"> 远程</label></div></fieldset>
+        <label>可以参与的时间<input id="review-availability" maxlength="1500" placeholder="时间与每周投入"></label><label>其他条件<textarea id="review-constraints" rows="2" maxlength="6000" placeholder="你明确提出的要求，一行一个；未确定可留空"></textarea></label>
+        <details id="evidence-details" class="evidence-box"><summary>查看提取时的原文依据</summary><div id="evidence-list"></div></details>
+        <p class="helper">确认后的画像保存在当前浏览器中，可清除或导出。服务端不保存原始简历。</p>
+        <div class="form-footer"><button id="back-button" type="button" class="secondary">返回修改输入</button><button class="primary" type="submit">确认并保存画像</button></div>
+      </form>
+    </section>
+
+    <section id="step-three" class="stage complete" hidden><div class="success-mark" aria-hidden="true">✓</div><span class="eyebrow">A CLEARER START</span><h2>已经更了解你了。</h2><p>你的画像已确认，可以作为后续检索与推荐的起点。</p><div id="complete-summary" class="complete-summary"></div><div class="completion-actions"><button class="primary" id="export-button" type="button">导出我的画像</button><button class="secondary" id="edit-button" type="button">继续修改</button></div><p class="helper" id="save-state">已保存在当前浏览器。</p><button class="text-button muted" id="clear-button" type="button">清除画像，重新开始</button></section>
+    <footer class="page-footer">CareerLens <span>从你的经历出发</span></footer>
+  </main>
+</body>
+</html>

@@ -1,0 +1,11 @@
+{
+  "education": [{"institution": "Example University", "degree": "BSc", "field_of_study": "Computer Science", "graduation": "May 2028", "evidence": "Education: Example University, BSc Computer Science, expected May 2028."}],
+  "skills": [{"name": "Python", "evidence": "Skills: Python, SQL, Git."}, {"name": "SQL", "evidence": "Skills: Python, SQL, Git."}, {"name": "Git", "evidence": "Skills: Python, SQL, Git."}],
+  "projects": [{"title": "Campus Course Search", "description": "Built a BM25 prototype for ranking course descriptions.", "skills": ["Python", "BM25"], "evidence": "Project: Campus Course Search. Built a BM25 search prototype in Python to rank course descriptions."}],
+  "experience": [{"organization": "Campus Tech Club", "title": "Student developer", "description": "Maintained a course-data import script.", "evidence": "Experience: Student developer at Campus Tech Club. Maintained a small course-data import script."}],
+  "interests": [{"name": "information retrieval", "evidence": "Interests: information retrieval and data engineering."}, {"name": "data engineering", "evidence": "Interests: information retrieval and data engineering."}],
+  "target_roles": [{"name": "data engineering internship", "evidence": "Career goals: data engineering or software engineering internships."}, {"name": "software engineering internship", "evidence": "Career goals: data engineering or software engineering internships."}],
+  "locations": [{"name": "Singapore", "evidence": "Preferred locations: Singapore or United States."}, {"name": "United States", "evidence": "Preferred locations: Singapore or United States."}],
+  "availability": {"name": "May to August 2027", "evidence": "Availability: May to August 2027."},
+  "constraints": []
+}

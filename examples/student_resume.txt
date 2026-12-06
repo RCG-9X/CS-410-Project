@@ -1,0 +1,11 @@
+FICTIONAL EXAMPLE. This is not a real person's resume.
+
+Alex
+Education: Example University, BSc Computer Science, expected May 2028.
+Skills: Python, SQL, Git.
+Project: Campus Course Search. Built a BM25 search prototype in Python to rank course descriptions.
+Experience: Student developer at Campus Tech Club. Maintained a small course-data import script.
+Interests: information retrieval and data engineering.
+Career goals: data engineering or software engineering internships.
+Preferred locations: Singapore or United States.
+Availability: May to August 2027.

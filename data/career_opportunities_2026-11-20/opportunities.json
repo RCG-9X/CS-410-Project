@@ -1,0 +1,937 @@
+[
+  {
+    "doc_id": "CL0001",
+    "company": "KPMG",
+    "title": "Audit - Mid-Year Internship (May 2027 to Jul 2027)",
+    "opportunity_type": "internship",
+    "role_family": [
+      "audit",
+      "accounting"
+    ],
+    "locations": [
+      "Singapore"
+    ],
+    "country_codes": [
+      "SG"
+    ],
+    "work_mode": null,
+    "program_period": "May-July 2027; described as 12 weeks",
+    "published_date": null,
+    "application_open_date": "2026-11-17",
+    "application_deadline": null,
+    "date_evidence_type": "official_application_open_date",
+    "date_note": "The page labels November 17 as the start of applications, not the publication date. No closing date is supplied.",
+    "summary": "An audit placement in Singapore introduces students to client engagements across industries. Interns collaborate with audit professionals and use technology and analytics in audit work. The programme includes practical training and networking. Applicants should be studying accounting and demonstrate curiosity, accountability and teamwork.",
+    "summary_zh": "新加坡审计实习，面向会计本科生，接触客户项目、审计技术与数据分析。",
+    "skills_explicit": [
+      "data analytics",
+      "teamwork"
+    ],
+    "eligibility": "Accounting bachelor's students; interest in technology and continuous improvement.",
+    "work_authorization": null,
+    "source_platform": "company_website",
+    "source_type": "official_job_page",
+    "source_url": "https://careers.kpmg.com.sg/job/Audit-Mid-Year-Internship-(May-2027-to-Jul-2027)/61614144/",
+    "source_access": "page_read",
+    "application_status": "listed",
+    "status_note": "Job description and application link were visible. Submission was not tested.",
+    "recency_status": "dated_recent",
+    "recency_date": "2026-11-17",
+    "supporting_sources": [],
+    "collected_date": "2026-11-20",
+    "collection_timezone": "America/Chicago",
+    "language": "en",
+    "content_type": "curated_paraphrase_not_original_post",
+    "parent_source_id": "SRC-b9c9c5d2afe3",
+    "content": "Audit - Mid-Year Internship (May 2027 to Jul 2027)\nKPMG\nSingapore\nAn audit placement in Singapore introduces students to client engagements across industries. Interns collaborate with audit professionals and use technology and analytics in audit work. The programme includes practical training and networking. Applicants should be studying accounting and demonstrate curiosity, accountability and teamwork.\nSkills mentioned: data analytics, teamwork\nEligibility: Accounting bachelor's students; interest in technology and continuous improvement.\nProgramme timing: May-July 2027; described as 12 weeks",
+    "content_sha256": "814b247971112a43e57867b601734951cdf5bc1bfcc745393b6d72926102cf22"
+  },
+  {
+    "doc_id": "CL0002",
+    "company": "KPMG",
+    "title": "Advisory - Consulting, Governance & Risk | Off-Cycle Internship (Jan 2027 to Jun 2027)",
+    "opportunity_type": "internship",
+    "role_family": [
+      "consulting",
+      "risk",
+      "sustainability"
+    ],
+    "locations": [
+      "Singapore"
+    ],
+    "country_codes": [
+      "SG"
+    ],
+    "work_mode": null,
+    "program_period": "January-June 2027",
+    "published_date": null,
+    "application_open_date": "2026-11-07",
+    "application_deadline": null,
+    "date_evidence_type": "official_application_open_date",
+    "date_note": "November 7 is the application opening date. The closing-date field is blank.",
+    "summary": "Undergraduates support governance and risk consultants on client projects. Work can involve regulatory frameworks, internal controls, sustainability advice, research, analysis and workshop preparation. The placement provides exposure to consulting engagements and client collaboration. Business and accounting students are encouraged, while students from other disciplines are also eligible; analytics experience is useful but optional.",
+    "summary_zh": "治理与风险咨询实习，涉及内控、监管、可持续发展及研究分析，不限本科专业。",
+    "skills_explicit": [
+      "data analytics",
+      "research",
+      "writing",
+      "risk management"
+    ],
+    "eligibility": "Undergraduates in any discipline; business/accountancy backgrounds encouraged.",
+    "work_authorization": null,
+    "source_platform": "company_website",
+    "source_type": "official_job_page",
+    "source_url": "https://careers.kpmg.com.sg/job/Advisory-Consulting,-Governance-&-Risk-Off-Cycle-Internship-(Jan-2027-to-Jun-2027)/58777944/",
+    "source_access": "page_read",
+    "application_status": "listed",
+    "status_note": "Job description and application link were visible. Submission was not tested.",
+    "recency_status": "dated_recent",
+    "recency_date": "2026-11-07",
+    "supporting_sources": [],
+    "collected_date": "2026-11-20",
+    "collection_timezone": "America/Chicago",
+    "language": "en",
+    "content_type": "curated_paraphrase_not_original_post",
+    "parent_source_id": "SRC-2086bbadb29b",
+    "content": "Advisory - Consulting, Governance & Risk | Off-Cycle Internship (Jan 2027 to Jun 2027)\nKPMG\nSingapore\nUndergraduates support governance and risk consultants on client projects. Work can involve regulatory frameworks, internal controls, sustainability advice, research, analysis and workshop preparation. The placement provides exposure to consulting engagements and client collaboration. Business and accounting students are encouraged, while students from other disciplines are also eligible; analytics experience is useful but optional.\nSkills mentioned: data analytics, research, writing, risk management\nEligibility: Undergraduates in any discipline; business/accountancy backgrounds encouraged.\nProgramme timing: January-June 2027",
+    "content_sha256": "8d94864fd0865d5e345ad95cf1b96926dfb670f08eab11a5ad8b44db31a627e8"
+  },
+  {
+    "doc_id": "CL0003",
+    "company": "Citi",
+    "title": "Technology- Application Development, Summer Analyst, Singapore 2027",
+    "opportunity_type": "internship",
+    "role_family": [
+      "software engineering",
+      "financial technology"
+    ],
+    "locations": [
+      "Singapore"
+    ],
+    "country_codes": [
+      "SG"
+    ],
+    "work_mode": "hybrid",
+    "program_period": "Summer 2027; programme starts in early June",
+    "published_date": "2026-11-04",
+    "application_open_date": null,
+    "application_deadline": null,
+    "date_evidence_type": "official_publication_date",
+    "date_note": "The job page explicitly supplies the posting date. Requisition 261005873.",
+    "summary": "Technology summer analysts build and test scalable banking applications in agile teams. Assignments may involve backend services, web or mobile interfaces, analytics and generative AI tools. Training, mentoring and networking accompany project work. The Singapore programme seeks technology-related bachelor's students graduating from December 2027 through June 2028; a GPA of at least 3.0 is preferred.",
+    "summary_zh": "新加坡软件开发暑期项目，涉及后端、前端、移动开发及生成式 AI。",
+    "skills_explicit": [
+      "Java",
+      "Python",
+      "Spring",
+      "React",
+      "TypeScript",
+      "Angular"
+    ],
+    "eligibility": "Technology-related bachelor's degree; graduation December 2027-June 2028; technical interview.",
+    "work_authorization": "Singapore work authorization without present or future employer sponsorship is required.",
+    "source_platform": "company_website",
+    "source_type": "official_job_page",
+    "source_url": "https://jobs.citi.com/job/singapore/technology-application-development-summer-analyst-singapore-2027/287/102841893216",
+    "source_access": "page_read",
+    "application_status": "listed",
+    "status_note": "Job description and Apply link were visible; no deadline was stated.",
+    "recency_status": "dated_recent",
+    "recency_date": "2026-11-04",
+    "supporting_sources": [],
+    "collected_date": "2026-11-20",
+    "collection_timezone": "America/Chicago",
+    "language": "en",
+    "content_type": "curated_paraphrase_not_original_post",
+    "parent_source_id": "SRC-a7b5f7c85667",
+    "content": "Technology- Application Development, Summer Analyst, Singapore 2027\nCiti\nSingapore\nTechnology summer analysts build and test scalable banking applications in agile teams. Assignments may involve backend services, web or mobile interfaces, analytics and generative AI tools. Training, mentoring and networking accompany project work. The Singapore programme seeks technology-related bachelor's students graduating from December 2027 through June 2028; a GPA of at least 3.0 is preferred.\nSkills mentioned: Java, Python, Spring, React, TypeScript, Angular\nEligibility: Technology-related bachelor's degree; graduation December 2027-June 2028; technical interview.\nWork authorization: Singapore work authorization without present or future employer sponsorship is required.\nProgramme timing: Summer 2027; programme starts in early June",
+    "content_sha256": "a3be1941aa0331e8f5e019bd89c4a052e799b0da53bb52f05c91a48e50e6f295"
+  },
+  {
+    "doc_id": "CL0004",
+    "company": "Citi",
+    "title": "Technology, Application Development, Summer Analyst, Jacksonville - USA, 2027",
+    "opportunity_type": "internship",
+    "role_family": [
+      "software engineering",
+      "financial technology"
+    ],
+    "locations": [
+      "Jacksonville, Florida, United States"
+    ],
+    "country_codes": [
+      "US"
+    ],
+    "work_mode": "hybrid",
+    "program_period": "Summer 2027; programme starts in early June",
+    "published_date": "2026-11-19",
+    "application_open_date": null,
+    "application_deadline": null,
+    "date_evidence_type": "official_publication_date",
+    "date_note": "The live page supplies November 19. Requisition 261004418.",
+    "summary": "The Jacksonville technology internship combines software implementation, testing and deployment support with structured analyst training. Teams may use backend, frontend, mobile and AI development tools. Participants gain banking technology experience and collaborate with a cohort of analysts. Candidates should be technology bachelor's students graduating from December 2027 through May 2028; a 3.0 GPA is preferred.",
+    "summary_zh": "美国 Jacksonville 软件开发暑期实习，提供培训并参与银行技术项目。",
+    "skills_explicit": [
+      "Java",
+      "Python",
+      "React",
+      "TypeScript",
+      "testing",
+      "generative AI"
+    ],
+    "eligibility": "Technology-related bachelor's students graduating December 2027-May 2028.",
+    "work_authorization": "US work authorization without present or future employer sponsorship is required.",
+    "source_platform": "company_website",
+    "source_type": "official_job_page",
+    "source_url": "https://jobs.citi.com/job/jacksonville/technology-application-development-summer-analyst-jacksonville-usa-2027/287/102348284384",
+    "source_access": "page_read",
+    "application_status": "listed",
+    "status_note": "Job description and Apply link were visible; no deadline was stated.",
+    "recency_status": "dated_recent",
+    "recency_date": "2026-11-19",
+    "supporting_sources": [],
+    "collected_date": "2026-11-20",
+    "collection_timezone": "America/Chicago",
+    "language": "en",
+    "content_type": "curated_paraphrase_not_original_post",
+    "parent_source_id": "SRC-6484a40150ce",
+    "content": "Technology, Application Development, Summer Analyst, Jacksonville - USA, 2027\nCiti\nJacksonville, Florida, United States\nThe Jacksonville technology internship combines software implementation, testing and deployment support with structured analyst training. Teams may use backend, frontend, mobile and AI development tools. Participants gain banking technology experience and collaborate with a cohort of analysts. Candidates should be technology bachelor's students graduating from December 2027 through May 2028; a 3.0 GPA is preferred.\nSkills mentioned: Java, Python, React, TypeScript, testing, generative AI\nEligibility: Technology-related bachelor's students graduating December 2027-May 2028.\nWork authorization: US work authorization without present or future employer sponsorship is required.\nProgramme timing: Summer 2027; programme starts in early June",
+    "content_sha256": "6c687f5a936e205c2e2e80d40c2379aafc52fb579a25e7cf733024ac1bc43cd8"
+  },
+  {
+    "doc_id": "CL0005",
+    "company": "Citi",
+    "title": "Functions - Finance, Summer Associate, Buffalo - USA, 2027",
+    "opportunity_type": "internship",
+    "role_family": [
+      "corporate finance",
+      "leadership development"
+    ],
+    "locations": [
+      "Getzville, New York, United States"
+    ],
+    "country_codes": [
+      "US"
+    ],
+    "work_mode": "hybrid",
+    "program_period": "Summer 2027; 10 weeks",
+    "published_date": "2026-11-05",
+    "application_open_date": null,
+    "application_deadline": null,
+    "date_evidence_type": "official_publication_date",
+    "date_note": "Use the page's November 5 date rather than the search snippet's November 12 date. Requisition 261008038.",
+    "summary": "Financial Management Associate interns undertake corporate finance projects with mentoring and senior-leader exposure. Possible areas include treasury, controlling, tax and financial planning. The programme develops future finance leaders and can lead to full-time opportunities. It targets MBA or related master's students graduating December 2027-June 2028 who already have at least three years of relevant professional experience.",
+    "summary_zh": "企业财务领导力暑期项目，面向具有相关工作经验的 MBA 或硕士生。",
+    "skills_explicit": [
+      "Excel",
+      "PowerPoint",
+      "financial analysis",
+      "data analytics"
+    ],
+    "eligibility": "MBA or relevant master's degree; graduation December 2027-June 2028; at least three years of related full-time experience.",
+    "work_authorization": "US work authorization without employer sponsorship is required.",
+    "source_platform": "company_website",
+    "source_type": "official_job_page",
+    "source_url": "https://jobs.citi.com/job/getzville/functions-finance-summer-associate-buffalo-usa-2027/287/102910130192",
+    "source_access": "page_read",
+    "application_status": "listed",
+    "status_note": "Job description and Apply link were visible; no deadline was stated.",
+    "recency_status": "dated_recent",
+    "recency_date": "2026-11-05",
+    "supporting_sources": [],
+    "collected_date": "2026-11-20",
+    "collection_timezone": "America/Chicago",
+    "language": "en",
+    "content_type": "curated_paraphrase_not_original_post",
+    "parent_source_id": "SRC-28311360b9c9",
+    "content": "Functions - Finance, Summer Associate, Buffalo - USA, 2027\nCiti\nGetzville, New York, United States\nFinancial Management Associate interns undertake corporate finance projects with mentoring and senior-leader exposure. Possible areas include treasury, controlling, tax and financial planning. The programme develops future finance leaders and can lead to full-time opportunities. It targets MBA or related master's students graduating December 2027-June 2028 who already have at least three years of relevant professional experience.\nSkills mentioned: Excel, PowerPoint, financial analysis, data analytics\nEligibility: MBA or relevant master's degree; graduation December 2027-June 2028; at least three years of related full-time experience.\nWork authorization: US work authorization without employer sponsorship is required.\nProgramme timing: Summer 2027; 10 weeks",
+    "content_sha256": "9875100a9ae213977dac7e3a6d3725dfa3f81b3902812aaf0b935efccc110d43"
+  },
+  {
+    "doc_id": "CL0006",
+    "company": "Caterpillar",
+    "title": "Human Resources Intern (Credit Bearing)",
+    "opportunity_type": "internship",
+    "role_family": [
+      "human resources",
+      "recruitment"
+    ],
+    "locations": [
+      "Singapore"
+    ],
+    "country_codes": [
+      "SG"
+    ],
+    "work_mode": "onsite",
+    "program_period": "Minimum six-month commitment; start date not specified",
+    "published_date": "2026-10-30",
+    "application_open_date": null,
+    "application_deadline": "2026-11-29",
+    "date_evidence_type": "official_publication_date",
+    "date_note": "Both posting and closing dates appear on the page. Requisition R0000393208.",
+    "summary": "A regional HR internship covers recruiting coordination, employee policies, benefits, reports and training events. Interns can help prepare digital communications and work with Asia-Pacific colleagues. The role requires a credit-bearing placement through a Singapore autonomous university, onsite attendance five days a week and at least six months of availability.",
+    "summary_zh": "新加坡区域 HR 实习，涉及招聘、员工政策、福利与培训，要求学分实习和六个月时间。",
+    "skills_explicit": [
+      "Microsoft Office",
+      "communication",
+      "organization"
+    ],
+    "eligibility": "HR or related studies; credit-bearing placement at a Singapore autonomous university; six-month availability.",
+    "work_authorization": "Employer sponsorship is unavailable, including future sponsorship needs.",
+    "source_platform": "company_website",
+    "source_type": "official_job_page",
+    "source_url": "https://careers.caterpillar.com/en/jobs/r0000393208/human-resources-intern-credit-bearing/",
+    "source_access": "page_read",
+    "application_status": "listed",
+    "status_note": "Apply link was visible and stated deadline is after the collection date.",
+    "recency_status": "dated_recent",
+    "recency_date": "2026-10-30",
+    "supporting_sources": [],
+    "collected_date": "2026-11-20",
+    "collection_timezone": "America/Chicago",
+    "language": "en",
+    "content_type": "curated_paraphrase_not_original_post",
+    "parent_source_id": "SRC-f2829b045b7e",
+    "content": "Human Resources Intern (Credit Bearing)\nCaterpillar\nSingapore\nA regional HR internship covers recruiting coordination, employee policies, benefits, reports and training events. Interns can help prepare digital communications and work with Asia-Pacific colleagues. The role requires a credit-bearing placement through a Singapore autonomous university, onsite attendance five days a week and at least six months of availability.\nSkills mentioned: Microsoft Office, communication, organization\nEligibility: HR or related studies; credit-bearing placement at a Singapore autonomous university; six-month availability.\nWork authorization: Employer sponsorship is unavailable, including future sponsorship needs.\nProgramme timing: Minimum six-month commitment; start date not specified",
+    "content_sha256": "ea979d65bf89c806bdb2f391a47233e52402a5fbd6484994d96e00e1a9c3f251"
+  },
+  {
+    "doc_id": "CL0007",
+    "company": "Schonfeld Strategic Advisors",
+    "title": "2027 Software Engineering Intern",
+    "opportunity_type": "internship",
+    "role_family": [
+      "software engineering",
+      "financial technology"
+    ],
+    "locations": [
+      "Singapore"
+    ],
+    "country_codes": [
+      "SG"
+    ],
+    "work_mode": null,
+    "program_period": "Summer 2027; 10 weeks",
+    "published_date": "2026-11-11",
+    "application_open_date": null,
+    "application_deadline": null,
+    "date_evidence_type": "secondary_publication_date",
+    "date_note": "Content checked on the employer's Greenhouse page. November 11 is reported by Sottava, not printed on that page.",
+    "summary": "An engineering intern joins the accounting and valuation technology team to improve applications and cloud-based data services. Projects address performance, stability and scalability, with a manager and mentor providing support. Technical or quantitative students need programming experience, basic database and Git knowledge, and an interest in finance. Previous finance employment is optional; Java is preferred.",
+    "summary_zh": "新加坡对冲基金软件实习，参与会计估值平台和数据服务开发，Java 优先。",
+    "skills_explicit": [
+      "Java",
+      "Python",
+      "C#",
+      "C++",
+      "Git",
+      "databases"
+    ],
+    "eligibility": "Technical or quantitative degree students with evidence of software development ability.",
+    "work_authorization": null,
+    "source_platform": "company_ats",
+    "source_type": "employer_hosted_greenhouse",
+    "source_url": "https://job-boards.greenhouse.io/schonfeld/jobs/8356747",
+    "source_access": "page_read",
+    "application_status": "listed",
+    "status_note": "Employer job description and application form were readable.",
+    "recency_status": "dated_recent_secondary",
+    "recency_date": "2026-11-11",
+    "supporting_sources": [
+      {
+        "url": "https://sottava.com/j/2027-software-engineering-intern-at-schonfeld-124536",
+        "purpose": "Secondary posting-date evidence",
+        "access": "page_read"
+      }
+    ],
+    "collected_date": "2026-11-20",
+    "collection_timezone": "America/Chicago",
+    "language": "en",
+    "content_type": "curated_paraphrase_not_original_post",
+    "parent_source_id": "SRC-d1e7cc7c9ef4",
+    "content": "2027 Software Engineering Intern\nSchonfeld Strategic Advisors\nSingapore\nAn engineering intern joins the accounting and valuation technology team to improve applications and cloud-based data services. Projects address performance, stability and scalability, with a manager and mentor providing support. Technical or quantitative students need programming experience, basic database and Git knowledge, and an interest in finance. Previous finance employment is optional; Java is preferred.\nSkills mentioned: Java, Python, C#, C++, Git, databases\nEligibility: Technical or quantitative degree students with evidence of software development ability.\nProgramme timing: Summer 2027; 10 weeks",
+    "content_sha256": "19a79563c84a4d40da51ab6a77739ba5c099068ad8c6aec47f4db93e06423c9d"
+  },
+  {
+    "doc_id": "CL0008",
+    "company": "Schonfeld Strategic Advisors",
+    "title": "2027 Enterprise Data Intern",
+    "opportunity_type": "internship",
+    "role_family": [
+      "data engineering",
+      "software engineering"
+    ],
+    "locations": [
+      "Singapore"
+    ],
+    "country_codes": [
+      "SG"
+    ],
+    "work_mode": null,
+    "program_period": "Summer 2027; 10 weeks",
+    "published_date": "2026-11-11",
+    "application_open_date": null,
+    "application_deadline": null,
+    "date_evidence_type": "secondary_indexed_publication_date",
+    "date_note": "The employer page has no date. RoleFinder's indexed listing reports November 11.",
+    "summary": "Enterprise data interns help develop reference-data platforms for securities, corporate actions, issuers and other financial records. They work with senior developers on reliability, efficiency and scalability, and present a summer project. The programme accepts technical or quantitative students with programming, database and Git fundamentals. Finance experience is optional, while curiosity about financial data is valuable.",
+    "summary_zh": "新加坡企业数据实习，参与证券等参考数据平台开发，适合数据工程或软件方向。",
+    "skills_explicit": [
+      "C++",
+      "Java",
+      "Python",
+      "Git",
+      "databases"
+    ],
+    "eligibility": "Technical or quantitative degree students with demonstrated programming skills.",
+    "work_authorization": null,
+    "source_platform": "company_ats",
+    "source_type": "employer_hosted_greenhouse",
+    "source_url": "https://job-boards.greenhouse.io/schonfeld/jobs/8356741",
+    "source_access": "page_read",
+    "application_status": "listed",
+    "status_note": "Employer job description and application form were readable.",
+    "recency_status": "dated_recent_secondary",
+    "recency_date": "2026-11-11",
+    "supporting_sources": [
+      {
+        "url": "https://jobs.urbanodx.com/job/2027-enterprise-data-intern-at-schonfeld-6af4cd7019b879ea5b2c0911",
+        "purpose": "Secondary posting-date evidence",
+        "access": "search_index_only"
+      }
+    ],
+    "collected_date": "2026-11-20",
+    "collection_timezone": "America/Chicago",
+    "language": "en",
+    "content_type": "curated_paraphrase_not_original_post",
+    "parent_source_id": "SRC-28cc46899560",
+    "content": "2027 Enterprise Data Intern\nSchonfeld Strategic Advisors\nSingapore\nEnterprise data interns help develop reference-data platforms for securities, corporate actions, issuers and other financial records. They work with senior developers on reliability, efficiency and scalability, and present a summer project. The programme accepts technical or quantitative students with programming, database and Git fundamentals. Finance experience is optional, while curiosity about financial data is valuable.\nSkills mentioned: C++, Java, Python, Git, databases\nEligibility: Technical or quantitative degree students with demonstrated programming skills.\nProgramme timing: Summer 2027; 10 weeks",
+    "content_sha256": "59070fce75fb9ea3e1a0abd931ee7e209abee255ca24895213a45f81d78a84a7"
+  },
+  {
+    "doc_id": "CL0009",
+    "company": "Waymo",
+    "title": "2027 Summer Intern, PhD, Agentic AI",
+    "opportunity_type": "research_internship",
+    "role_family": [
+      "machine learning",
+      "AI research"
+    ],
+    "locations": [
+      "Mountain View, California, United States"
+    ],
+    "country_codes": [
+      "US"
+    ],
+    "work_mode": "onsite_or_hybrid",
+    "program_period": "Summer 2027",
+    "published_date": "2026-11-19",
+    "application_open_date": null,
+    "application_deadline": null,
+    "date_evidence_type": "secondary_publication_date",
+    "date_note": "The employer page is readable but undated. Fable12 reports November 19. Page header says onsite; body describes hybrid onsite.",
+    "summary": "This PhD research internship develops autonomous research agents, experimental feedback loops and evaluation pipelines. Work includes reinforcement-learning workflows, debugging agent behaviour and communicating research findings. Applicants need relevant doctoral study and strong research experience in machine learning, agents or human-machine interaction. Publications and experience with self-improving agent systems are preferred.",
+    "summary_zh": "博士研究实习，研究智能体、强化学习、自改进实验流程与评估。",
+    "skills_explicit": [
+      "reinforcement learning",
+      "LLM orchestration",
+      "agentic AI",
+      "research"
+    ],
+    "eligibility": "Current CS or related PhD student with substantial relevant research and agent-development experience.",
+    "work_authorization": null,
+    "source_platform": "company_website",
+    "source_type": "official_job_page",
+    "source_url": "https://careers.withwaymo.com/jobs/2027-summer-intern-phd-agentic-ai-mountain-view-california-united-states",
+    "source_access": "page_read",
+    "application_status": "listed",
+    "status_note": "The employer states rolling consideration until filled.",
+    "recency_status": "dated_recent_secondary",
+    "recency_date": "2026-11-19",
+    "supporting_sources": [
+      {
+        "url": "https://fable12.com/jobs/greenhouse:waymo:8401116",
+        "purpose": "Secondary posting-date evidence",
+        "access": "page_read"
+      }
+    ],
+    "collected_date": "2026-11-20",
+    "collection_timezone": "America/Chicago",
+    "language": "en",
+    "content_type": "curated_paraphrase_not_original_post",
+    "parent_source_id": "SRC-422aa22c4d7a",
+    "content": "2027 Summer Intern, PhD, Agentic AI\nWaymo\nMountain View, California, United States\nThis PhD research internship develops autonomous research agents, experimental feedback loops and evaluation pipelines. Work includes reinforcement-learning workflows, debugging agent behaviour and communicating research findings. Applicants need relevant doctoral study and strong research experience in machine learning, agents or human-machine interaction. Publications and experience with self-improving agent systems are preferred.\nSkills mentioned: reinforcement learning, LLM orchestration, agentic AI, research\nEligibility: Current CS or related PhD student with substantial relevant research and agent-development experience.\nProgramme timing: Summer 2027",
+    "content_sha256": "182f9bd56ae8bf4d7cd8662890b64c4a52dd186e0e2da432b7851fe4134f30bb"
+  },
+  {
+    "doc_id": "CL0010",
+    "company": "Amazon Web Services",
+    "title": "Infrastructure Partner Management Intern, AWS Infrastructure Services",
+    "opportunity_type": "internship",
+    "role_family": [
+      "business operations",
+      "partner management",
+      "data analysis"
+    ],
+    "locations": [
+      "Singapore"
+    ],
+    "country_codes": [
+      "SG"
+    ],
+    "work_mode": null,
+    "program_period": "4 January-30 June 2027; full time",
+    "published_date": "2026-10-23",
+    "application_open_date": null,
+    "application_deadline": null,
+    "date_evidence_type": "official_indexed_publication_date",
+    "date_note": "October 23 comes from Amazon's indexed search results for job 10587269. The readable job page itself omits the posting date.",
+    "summary": "This placement supports AWS relationships with external data-centre providers. Interns prepare partner-review materials, track service levels and actions, clean data, maintain dashboards and contribute to process automation. It is a commercial and coordination role rather than hands-on infrastructure engineering. Applicants need a relevant bachelor's programme, spreadsheet confidence and Singapore work eligibility.",
+    "summary_zh": "AWS 合作伙伴管理实习，涉及数据清洗、服务水平跟踪、商业复盘与流程自动化。",
+    "skills_explicit": [
+      "spreadsheets",
+      "data analysis",
+      "communication",
+      "automation"
+    ],
+    "eligibility": "Relevant bachelor's students graduating December 2027-August 2028; full-time six-month availability.",
+    "work_authorization": "Legal permission to work in Singapore is required; sponsorship policy not stated.",
+    "source_platform": "company_website",
+    "source_type": "official_job_page",
+    "source_url": "https://www.amazon.jobs/de/jobs/10587269/infrastructure-partner-management-intern-aws-infrastructure-services",
+    "source_access": "page_read",
+    "application_status": "listed",
+    "status_note": "Readable English job body on a German-localized official page; application link visible.",
+    "recency_status": "dated_recent",
+    "recency_date": "2026-10-23",
+    "supporting_sources": [
+      {
+        "url": "https://www.amazon.jobs/en/search?country=SGP&distanceType=Mi&loc_query=Singapore&radius=24km&result_limit=10",
+        "purpose": "Official indexed posting date",
+        "access": "search_index_only"
+      }
+    ],
+    "collected_date": "2026-11-20",
+    "collection_timezone": "America/Chicago",
+    "language": "en",
+    "content_type": "curated_paraphrase_not_original_post",
+    "parent_source_id": "SRC-5c7a55ec688d",
+    "content": "Infrastructure Partner Management Intern, AWS Infrastructure Services\nAmazon Web Services\nSingapore\nThis placement supports AWS relationships with external data-centre providers. Interns prepare partner-review materials, track service levels and actions, clean data, maintain dashboards and contribute to process automation. It is a commercial and coordination role rather than hands-on infrastructure engineering. Applicants need a relevant bachelor's programme, spreadsheet confidence and Singapore work eligibility.\nSkills mentioned: spreadsheets, data analysis, communication, automation\nEligibility: Relevant bachelor's students graduating December 2027-August 2028; full-time six-month availability.\nWork authorization: Legal permission to work in Singapore is required; sponsorship policy not stated.\nProgramme timing: 4 January-30 June 2027; full time",
+    "content_sha256": "95d4bcca9e4574f7ee3ae8dc411b67bcfc66250ac06af15c6748082dc7d329ed"
+  },
+  {
+    "doc_id": "CL0011",
+    "company": "H/Advisors",
+    "title": "2027 Summer Internship Program",
+    "opportunity_type": "internship",
+    "role_family": [
+      "strategic communications",
+      "public relations",
+      "research"
+    ],
+    "locations": [
+      "New York, United States",
+      "Los Angeles, United States",
+      "Washington, DC, United States"
+    ],
+    "country_codes": [
+      "US"
+    ],
+    "work_mode": null,
+    "program_period": "7 June-13 August 2027; 10 weeks",
+    "published_date": null,
+    "application_open_date": "2026-11-01",
+    "application_deadline": "2026-12-31",
+    "date_evidence_type": "official_application_open_date",
+    "date_note": "The employer PDF states the application window. Some university mirrors display different expiry dates; use the employer's December 31 deadline.",
+    "summary": "Paid communications interns support research, media monitoring, document editing and client teams. The programme includes training and a collaborative research presentation. Candidates should have finished their junior undergraduate year by the start and be interested in communications, business, policy or related subjects. Applications require a CV, cover letter and preferred office location.",
+    "summary_zh": "美国战略传播暑期实习，涉及研究、媒体监测、编辑与客户项目。",
+    "skills_explicit": [
+      "writing",
+      "research",
+      "editing",
+      "analytical thinking"
+    ],
+    "eligibility": "At least junior undergraduate year completed before the programme starts.",
+    "work_authorization": "US employment eligibility required; work-visa sponsorship is unavailable.",
+    "source_platform": "company_website",
+    "source_type": "official_program_pdf",
+    "source_url": "https://us.h-advisors.global/wp-content/uploads/sites/30/2026/10/h-advisors-2027-summer-internship-program-job-description.pdf",
+    "source_access": "pdf_read",
+    "application_status": "listed",
+    "status_note": "Employer instructions specify rolling email applications within the stated window.",
+    "recency_status": "dated_recent",
+    "recency_date": "2026-11-01",
+    "supporting_sources": [
+      {
+        "url": "https://us.h-advisors.global/careers-2/",
+        "purpose": "Employer landing page confirms November opening",
+        "access": "page_read"
+      }
+    ],
+    "collected_date": "2026-11-20",
+    "collection_timezone": "America/Chicago",
+    "language": "en",
+    "content_type": "curated_paraphrase_not_original_post",
+    "parent_source_id": "SRC-65f1cdfa281b",
+    "content": "2027 Summer Internship Program\nH/Advisors\nNew York, United States, Los Angeles, United States, Washington, DC, United States\nPaid communications interns support research, media monitoring, document editing and client teams. The programme includes training and a collaborative research presentation. Candidates should have finished their junior undergraduate year by the start and be interested in communications, business, policy or related subjects. Applications require a CV, cover letter and preferred office location.\nSkills mentioned: writing, research, editing, analytical thinking\nEligibility: At least junior undergraduate year completed before the programme starts.\nWork authorization: US employment eligibility required; work-visa sponsorship is unavailable.\nProgramme timing: 7 June-13 August 2027; 10 weeks",
+    "content_sha256": "4a81717ea1521ae3b36379f7a384ca75f610cc986489667888d3d49478874303"
+  },
+  {
+    "doc_id": "CL0012",
+    "company": "H/Advisors",
+    "title": "2027 Associate Pool Program",
+    "opportunity_type": "graduate_development_program",
+    "role_family": [
+      "strategic communications",
+      "public relations",
+      "graduate development"
+    ],
+    "locations": [
+      "New York, United States",
+      "Los Angeles, United States",
+      "Washington, DC, United States"
+    ],
+    "country_codes": [
+      "US"
+    ],
+    "work_mode": null,
+    "program_period": "Starts 12 July 2027; approximately 14 months",
+    "published_date": null,
+    "application_open_date": "2026-11-01",
+    "application_deadline": "2026-12-31",
+    "date_evidence_type": "official_application_open_date",
+    "date_note": "Application dates are taken from the employer's associate-program PDF, separately from the summer-internship PDF.",
+    "summary": "Graduate associates receive structured communications training and experience across client practices. Assignments include media analysis, business research, drafting communications and account support. Mentoring and regular feedback support development toward an account-executive role. Candidates must have graduated from college and bring strong writing, analysis and organizational ability.",
+    "summary_zh": "约十四个月的毕业生培养项目，提供传播领域轮岗、培训、导师与客户项目经验。",
+    "skills_explicit": [
+      "writing",
+      "analysis",
+      "spreadsheets",
+      "PowerPoint"
+    ],
+    "eligibility": "College graduates; business/finance familiarity desirable.",
+    "work_authorization": "US employment eligibility required; work-visa sponsorship is unavailable.",
+    "source_platform": "company_website",
+    "source_type": "official_program_pdf",
+    "source_url": "https://us.h-advisors.global/wp-content/uploads/sites/30/2026/10/h-advisors-2027-associate-program-job-description.pdf",
+    "source_access": "pdf_read",
+    "application_status": "listed",
+    "status_note": "Employer instructions specify rolling email applications within the stated window.",
+    "recency_status": "dated_recent",
+    "recency_date": "2026-11-01",
+    "supporting_sources": [],
+    "collected_date": "2026-11-20",
+    "collection_timezone": "America/Chicago",
+    "language": "en",
+    "content_type": "curated_paraphrase_not_original_post",
+    "parent_source_id": "SRC-23ee08fb54b9",
+    "content": "2027 Associate Pool Program\nH/Advisors\nNew York, United States, Los Angeles, United States, Washington, DC, United States\nGraduate associates receive structured communications training and experience across client practices. Assignments include media analysis, business research, drafting communications and account support. Mentoring and regular feedback support development toward an account-executive role. Candidates must have graduated from college and bring strong writing, analysis and organizational ability.\nSkills mentioned: writing, analysis, spreadsheets, PowerPoint\nEligibility: College graduates; business/finance familiarity desirable.\nWork authorization: US employment eligibility required; work-visa sponsorship is unavailable.\nProgramme timing: Starts 12 July 2027; approximately 14 months",
+    "content_sha256": "858af8d5b6989170606ddd2846f7ed4cc1f7e80dd30f051d0709c3bedbdf8333"
+  },
+  {
+    "doc_id": "CL0013",
+    "company": "HSBC",
+    "title": "2027 HSBC Singapore Summer Internship Programme",
+    "opportunity_type": "internship",
+    "role_family": [
+      "banking",
+      "payments",
+      "trade finance",
+      "securities services"
+    ],
+    "locations": [
+      "Singapore"
+    ],
+    "country_codes": [
+      "SG"
+    ],
+    "work_mode": null,
+    "program_period": "10 weeks from June 2027",
+    "published_date": null,
+    "application_open_date": null,
+    "application_deadline": "2026-12-04",
+    "date_evidence_type": "dated_upload_path_only",
+    "date_note": "HSBC-branded flyer hosted by CUHK-Shenzhen; URL contains 20261117. That is an upload-path indicator, not a verified publication date.",
+    "summary": "A Singapore banking internship offers placements in payments, trade solutions or securities services. It is intended for penultimate-year students available for the full ten weeks. The flyer describes cross-market collaboration and development of commercial and technical capability. Applications are considered on a rolling basis.",
+    "summary_zh": "新加坡银行暑期项目，覆盖支付、贸易金融和证券服务，面向倒数第二学年学生。",
+    "skills_explicit": [],
+    "eligibility": "Penultimate-year students available full time for ten weeks beginning June 2027.",
+    "work_authorization": null,
+    "source_platform": "university_website",
+    "source_type": "employer_branded_flyer_on_university_site",
+    "source_url": "https://career.cuhk.edu.cn/attachment/careercuhk/ueditor/file/20261117/1593_%5BApply%20Now%5D%202027%20HSBC%20Singapore%20Summer%20Intern%20%26%20Graduate%20Programmes.pdf",
+    "source_access": "pdf_read",
+    "application_status": "not_live_verified",
+    "status_note": "Flyer deadline is after collection; linked application availability was not verified. Only one global application per year is described.",
+    "recency_status": "publication_unverified",
+    "recency_date": null,
+    "supporting_sources": [],
+    "collected_date": "2026-11-20",
+    "collection_timezone": "America/Chicago",
+    "language": "en",
+    "content_type": "curated_paraphrase_not_original_post",
+    "parent_source_id": "SRC-32d1cd0cfa75",
+    "content": "2027 HSBC Singapore Summer Internship Programme\nHSBC\nSingapore\nA Singapore banking internship offers placements in payments, trade solutions or securities services. It is intended for penultimate-year students available for the full ten weeks. The flyer describes cross-market collaboration and development of commercial and technical capability. Applications are considered on a rolling basis.\nEligibility: Penultimate-year students available full time for ten weeks beginning June 2027.\nProgramme timing: 10 weeks from June 2027",
+    "content_sha256": "a007b9702accb11329de58a0e44ed35c8df1f33dad4f6d397229b39bc596db74"
+  },
+  {
+    "doc_id": "CL0014",
+    "company": "HSBC",
+    "title": "2027 HSBC Singapore Graduate Programme - Global Trade Solutions",
+    "opportunity_type": "graduate_development_program",
+    "role_family": [
+      "banking",
+      "trade finance",
+      "graduate development"
+    ],
+    "locations": [
+      "Singapore"
+    ],
+    "country_codes": [
+      "SG"
+    ],
+    "work_mode": null,
+    "program_period": "Full-time availability from July 2027",
+    "published_date": null,
+    "application_open_date": null,
+    "application_deadline": "2026-12-04",
+    "date_evidence_type": "dated_upload_path_only",
+    "date_note": "Same employer-branded flyer as CL0013. Upload folder 20261117 is not treated as a publication date.",
+    "summary": "The flyer separately advertises a Singapore graduate opportunity in trade solutions. It targets final-year students or recent graduates able to begin full-time work from July 2027. The announcement highlights banking exposure and professional development, with applications reviewed as they arrive.",
+    "summary_zh": "新加坡贸易金融毕业生项目，要求可从 2027 年七月开始全职工作。",
+    "skills_explicit": [],
+    "eligibility": "Final-year students or recent graduates available for full-time work from July 2027.",
+    "work_authorization": null,
+    "source_platform": "university_website",
+    "source_type": "employer_branded_flyer_on_university_site",
+    "source_url": "https://career.cuhk.edu.cn/attachment/careercuhk/ueditor/file/20261117/1593_%5BApply%20Now%5D%202027%20HSBC%20Singapore%20Summer%20Intern%20%26%20Graduate%20Programmes.pdf",
+    "source_access": "pdf_read",
+    "application_status": "not_live_verified",
+    "status_note": "Flyer deadline is after collection; linked application availability was not verified. Shares an announcement with CL0013.",
+    "recency_status": "publication_unverified",
+    "recency_date": null,
+    "supporting_sources": [],
+    "collected_date": "2026-11-20",
+    "collection_timezone": "America/Chicago",
+    "language": "en",
+    "content_type": "curated_paraphrase_not_original_post",
+    "parent_source_id": "SRC-32d1cd0cfa75",
+    "content": "2027 HSBC Singapore Graduate Programme - Global Trade Solutions\nHSBC\nSingapore\nThe flyer separately advertises a Singapore graduate opportunity in trade solutions. It targets final-year students or recent graduates able to begin full-time work from July 2027. The announcement highlights banking exposure and professional development, with applications reviewed as they arrive.\nEligibility: Final-year students or recent graduates available for full-time work from July 2027.\nProgramme timing: Full-time availability from July 2027",
+    "content_sha256": "3294ffc2ffe3702302d9c9c814f554a12d1a8ff0b8e26faa8d9530a87aa82adf"
+  },
+  {
+    "doc_id": "CL0015",
+    "company": "Nordex Group",
+    "title": "Communications & Marketing Internship - Starting Summer 2027",
+    "opportunity_type": "internship",
+    "role_family": [
+      "marketing",
+      "communications",
+      "social media"
+    ],
+    "locations": [
+      "Didsbury, Manchester, United Kingdom"
+    ],
+    "country_codes": [
+      "GB"
+    ],
+    "work_mode": null,
+    "program_period": "12-month full-time placement from August 2027",
+    "published_date": null,
+    "application_open_date": null,
+    "application_deadline": "2026-11-20",
+    "date_evidence_type": "relative_publication_label",
+    "date_note": "LinkedIn displays '1 month ago'; no exact date was inferred. The actual placement starts in August despite the title's Summer wording.",
+    "summary": "A renewable-energy communications placement supports social content, editorial planning, copy editing and visual assets. Interns use Canva, help create short videos and monitor engagement, particularly on LinkedIn. The position welcomes marketing or business students seeking a placement and recent graduates with relevant content experience. Applicants must commit for a full year.",
+    "summary_zh": "英国市场传播实习，侧重 LinkedIn 内容、Canva 设计与编辑，需承诺十二个月。",
+    "skills_explicit": [
+      "Canva",
+      "copy editing",
+      "social media",
+      "Microsoft Office"
+    ],
+    "eligibility": "Marketing/business placement students or recent graduates; demonstrated content skills and strong English.",
+    "work_authorization": null,
+    "source_platform": "linkedin",
+    "source_type": "public_job_listing",
+    "source_url": "https://uk.linkedin.com/jobs/view/communications-marketing-internship-starting-summer-2027-at-nordex-uk-ireland-4477402709",
+    "source_access": "page_read",
+    "application_status": "deadline_today",
+    "status_note": "Stated deadline is the collection date. No cutoff time is supplied; early closure is possible.",
+    "recency_status": "relative_recent",
+    "recency_date": null,
+    "published_relative_text": "1 month ago",
+    "supporting_sources": [],
+    "collected_date": "2026-11-20",
+    "collection_timezone": "America/Chicago",
+    "language": "en",
+    "content_type": "curated_paraphrase_not_original_post",
+    "parent_source_id": "SRC-18b50e4dc39f",
+    "content": "Communications & Marketing Internship - Starting Summer 2027\nNordex Group\nDidsbury, Manchester, United Kingdom\nA renewable-energy communications placement supports social content, editorial planning, copy editing and visual assets. Interns use Canva, help create short videos and monitor engagement, particularly on LinkedIn. The position welcomes marketing or business students seeking a placement and recent graduates with relevant content experience. Applicants must commit for a full year.\nSkills mentioned: Canva, copy editing, social media, Microsoft Office\nEligibility: Marketing/business placement students or recent graduates; demonstrated content skills and strong English.\nProgramme timing: 12-month full-time placement from August 2027",
+    "content_sha256": "085d9bb5f3ba9d3cafecd7bdf897436d62e0e63379508ef37d4c7e6e8aa113a7"
+  },
+  {
+    "doc_id": "CL0016",
+    "company": "The Hartford",
+    "title": "Tech & Data Internship Program - Summer 2027",
+    "opportunity_type": "recruiting_announcement",
+    "role_family": [
+      "software engineering",
+      "data engineering",
+      "analytics"
+    ],
+    "locations": [],
+    "country_codes": [],
+    "work_mode": null,
+    "program_period": "Summer 2027",
+    "published_date": null,
+    "application_open_date": null,
+    "application_deadline": "2026-09-25",
+    "date_evidence_type": "relative_publication_label",
+    "date_note": "The public LinkedIn post displays '2mo'. Location and exact publication date are not supplied in the post.",
+    "summary": "A recruiting post announces software and data engineering internships for the summer intake. It describes mentoring, agile collaboration and exposure to AI, analytics and cloud technologies. Strong performers may be considered for future full-time positions. The announcement remains useful as a historical recruiting document, but its stated application deadline has already passed.",
+    "summary_zh": "技术与数据暑期招聘公告，覆盖软件和数据工程；公告中的申请截止日已过。",
+    "skills_explicit": [
+      "software engineering",
+      "data engineering",
+      "AI",
+      "analytics",
+      "cloud"
+    ],
+    "eligibility": "Student recruiting announcement; detailed education and graduation requirements are not specified.",
+    "work_authorization": null,
+    "source_platform": "linkedin",
+    "source_type": "public_recruiting_post",
+    "source_url": "https://www.linkedin.com/posts/kami-carter-mba-217457b3_internships-and-early-career-programs-activity-7497751601491828737-PuK9",
+    "source_access": "page_read",
+    "application_status": "deadline_passed",
+    "status_note": "The post states September 25, 2026. Current openings elsewhere at the company were not assessed.",
+    "recency_status": "relative_recent",
+    "recency_date": null,
+    "published_relative_text": "2mo",
+    "supporting_sources": [],
+    "collected_date": "2026-11-20",
+    "collection_timezone": "America/Chicago",
+    "language": "en",
+    "content_type": "curated_paraphrase_not_original_post",
+    "parent_source_id": "SRC-bc532b9409e3",
+    "content": "Tech & Data Internship Program - Summer 2027\nThe Hartford\nA recruiting post announces software and data engineering internships for the summer intake. It describes mentoring, agile collaboration and exposure to AI, analytics and cloud technologies. Strong performers may be considered for future full-time positions. The announcement remains useful as a historical recruiting document, but its stated application deadline has already passed.\nSkills mentioned: software engineering, data engineering, AI, analytics, cloud\nEligibility: Student recruiting announcement; detailed education and graduation requirements are not specified.\nProgramme timing: Summer 2027",
+    "content_sha256": "fa9154f880c8b6c293d1c926af840b014be4ea7bf3e3f58ad9cfedb65dda9ee9"
+  },
+  {
+    "doc_id": "CL0017",
+    "company": "NVIDIA",
+    "title": "NVIDIA 2027 Ignite Internships: Software Engineering",
+    "opportunity_type": "early_talent_program",
+    "role_family": [
+      "software engineering",
+      "machine learning",
+      "early talent"
+    ],
+    "locations": [
+      "Santa Clara, California, United States"
+    ],
+    "country_codes": [
+      "US"
+    ],
+    "work_mode": "onsite",
+    "program_period": "Summer 2027; 12 weeks",
+    "published_date": null,
+    "application_open_date": "2026-10-05",
+    "application_deadline": "2026-10-18",
+    "date_evidence_type": "official_indexed_application_window",
+    "date_note": "The official indexed description gives the October window. Relative 'Posted Yesterday' text was not converted into a date. Requisition JR2026958.",
+    "summary": "Ignite is an introductory technical programme for first- and second-year undergraduates at US four-year universities. Participants work with engineers on software, AI or systems projects. Relevant study areas include computing, engineering and mathematics; basic programming is expected. The official description was recoverable through search indexing, while the live ATS page yielded no readable text. An NVIDIA forum response confirms closure.",
+    "summary_zh": "面向美国四年制大学低年级本科生的技术培养项目；本轮申请已关闭。",
+    "skills_explicit": [
+      "C",
+      "C++",
+      "Python",
+      "Perl",
+      "MATLAB"
+    ],
+    "eligibility": "US four-year university first- or second-year undergraduates in relevant subjects; expected classes of 2030 or 2029.",
+    "work_authorization": null,
+    "source_platform": "company_ats",
+    "source_type": "official_workday_posting",
+    "source_url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Ignite-Internships--Software-Engineering_JR2026958",
+    "source_access": "search_index_only",
+    "application_status": "closed_confirmed",
+    "status_note": "NVIDIA staff relayed HR closure in the developer forum on October 20. The indexed boilerplate about ongoing applications does not override that closure.",
+    "recency_status": "dated_recent",
+    "recency_date": "2026-10-05",
+    "supporting_sources": [
+      {
+        "url": "https://forums.developer.nvidia.com/t/an-error-on-job-application-jr2026958-possible-workday-error/386151",
+        "purpose": "NVIDIA staff reports HR-confirmed closure",
+        "access": "page_read"
+      }
+    ],
+    "collected_date": "2026-11-20",
+    "collection_timezone": "America/Chicago",
+    "language": "en",
+    "content_type": "curated_paraphrase_not_original_post",
+    "parent_source_id": "SRC-0e3ccd222c16",
+    "content": "NVIDIA 2027 Ignite Internships: Software Engineering\nNVIDIA\nSanta Clara, California, United States\nIgnite is an introductory technical programme for first- and second-year undergraduates at US four-year universities. Participants work with engineers on software, AI or systems projects. Relevant study areas include computing, engineering and mathematics; basic programming is expected. The official description was recoverable through search indexing, while the live ATS page yielded no readable text. An NVIDIA forum response confirms closure.\nSkills mentioned: C, C++, Python, Perl, MATLAB\nEligibility: US four-year university first- or second-year undergraduates in relevant subjects; expected classes of 2030 or 2029.\nProgramme timing: Summer 2027; 12 weeks",
+    "content_sha256": "08dc163f0822baaa5eaf3316da65c296b8be93c9ea6f64dfa3cb09696ceb40f7"
+  },
+  {
+    "doc_id": "CL0018",
+    "company": "Dyson",
+    "title": "2027 Internship Intake",
+    "opportunity_type": "internship_intake",
+    "role_family": [
+      "engineering",
+      "data",
+      "marketing",
+      "supply chain",
+      "communications"
+    ],
+    "locations": [
+      "Singapore"
+    ],
+    "country_codes": [
+      "SG"
+    ],
+    "work_mode": null,
+    "program_period": "2027; specific dates vary by placement",
+    "published_date": null,
+    "application_open_date": null,
+    "application_deadline": "2026-11-30",
+    "date_evidence_type": "conflicting_recent_indicators",
+    "date_note": "RoleFinder reports October 26, while the indexed official page says Posted 5 Days Ago at an older crawl. Exact initial publication/reposting is unresolved. November 30 is the indexed official deadline, not live-verified.",
+    "summary": "A Singapore intake matches students to technical or commercial teams. Areas include product engineering, AI and automation, security, supply-chain planning, marketing and communications. Interns support projects, analyse problems, collaborate across functions and present recommendations. Requirements depend on the placement. Candidates should submit a current CV and indicate their preferred internship area.",
+    "summary_zh": "新加坡综合实习批次，覆盖工程、AI 与数据、供应链、市场及传播。",
+    "skills_explicit": [
+      "research",
+      "analysis",
+      "problem solving",
+      "collaboration"
+    ],
+    "eligibility": "Students; academic and technical requirements vary with the matched placement.",
+    "work_authorization": null,
+    "source_platform": "company_ats",
+    "source_type": "official_workday_posting_with_secondary_mirror",
+    "source_url": "https://dyson.wd3.myworkdayjobs.com/en-US/dyson_careers/job/Engineering-Internship_JR39384",
+    "source_access": "search_index_and_secondary_page",
+    "application_status": "not_live_verified",
+    "status_note": "Official ATS page yielded no readable text. Content corroborated with the indexed official posting and a readable mirror.",
+    "recency_status": "dated_recent_secondary",
+    "recency_date": "2026-10-26",
+    "supporting_sources": [
+      {
+        "url": "https://jobs.urbanodx.com/job/2027-internship-intake-at-dyson-6ae0bc1ddeeb47ae1e6829fb",
+        "purpose": "Readable description and secondary October 26 date",
+        "access": "page_read"
+      }
+    ],
+    "collected_date": "2026-11-20",
+    "collection_timezone": "America/Chicago",
+    "language": "en",
+    "content_type": "curated_paraphrase_not_original_post",
+    "parent_source_id": "SRC-9eb03bc325d2",
+    "content": "2027 Internship Intake\nDyson\nSingapore\nA Singapore intake matches students to technical or commercial teams. Areas include product engineering, AI and automation, security, supply-chain planning, marketing and communications. Interns support projects, analyse problems, collaborate across functions and present recommendations. Requirements depend on the placement. Candidates should submit a current CV and indicate their preferred internship area.\nSkills mentioned: research, analysis, problem solving, collaboration\nEligibility: Students; academic and technical requirements vary with the matched placement.\nProgramme timing: 2027; specific dates vary by placement",
+    "content_sha256": "dc2a6c95be7efec3b483e8bd24381fb2f3a065491c244b38c8601000323a9100"
+  }
+]

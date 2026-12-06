@@ -1,0 +1,130 @@
+{
+  "dataset_name": "CareerLens curated opportunity seed corpus",
+  "as_of_date": "2026-11-20",
+  "timezone": "America/Chicago",
+  "recent_window_start_inclusive": "2026-08-22",
+  "record_unit": "One opportunity; not necessarily one independent source document",
+  "record_count": 18,
+  "company_count": 12,
+  "companies": [
+    "Amazon Web Services",
+    "Caterpillar",
+    "Citi",
+    "Dyson",
+    "H/Advisors",
+    "HSBC",
+    "KPMG",
+    "NVIDIA",
+    "Nordex Group",
+    "Schonfeld Strategic Advisors",
+    "The Hartford",
+    "Waymo"
+  ],
+  "unique_primary_source_count": 17,
+  "records_with_exact_official_publication_date": 4,
+  "records_with_any_dated_recent_evidence": 14,
+  "records_with_relative_recent_evidence": 2,
+  "records_without_verified_publication_recency": [
+    "CL0013",
+    "CL0014"
+  ],
+  "companies_with_dated_or_relative_recent_evidence": 11,
+  "by_primary_platform": {
+    "company_website": 10,
+    "company_ats": 4,
+    "university_website": 2,
+    "linkedin": 2
+  },
+  "by_opportunity_type": {
+    "internship": 12,
+    "research_internship": 1,
+    "graduate_development_program": 2,
+    "recruiting_announcement": 1,
+    "early_talent_program": 1,
+    "internship_intake": 1
+  },
+  "by_application_status": {
+    "listed": 12,
+    "not_live_verified": 3,
+    "deadline_today": 1,
+    "deadline_passed": 1,
+    "closed_confirmed": 1
+  },
+  "by_source_access": {
+    "page_read": 12,
+    "pdf_read": 4,
+    "search_index_only": 1,
+    "search_index_and_secondary_page": 1
+  },
+  "country_counts": {
+    "SG": 10,
+    "US": 6,
+    "GB": 1
+  },
+  "locations_unknown": [
+    "CL0016"
+  ],
+  "deduplication": "Unique company/title/location tuples. HSBC summer and graduate opportunities share a parent_source_id.",
+  "content_method": "Assistant-curated English paraphrases of observed sources, with short Chinese summaries. Not full scraped job descriptions. No synthetic vacancies.",
+  "role_family_method": "Manually assigned descriptive categories, not employer-provided labels.",
+  "publication_date_policy": "Publication, application opening, deadline and collection dates remain separate. Relative crawl labels are never converted to exact publication dates.",
+  "open_status_policy": "listed means a readable description/application link or instructions were observed. It does not guarantee successful application or continued availability.",
+  "platform_search_coverage": [
+    {
+      "platform": "company career websites and employer ATS",
+      "outcome": "Collected; dynamic ATS content sometimes required indexed text or a secondary mirror."
+    },
+    {
+      "platform": "LinkedIn",
+      "outcome": "Two readable public sources included; no signed-in or automated account access."
+    },
+    {
+      "platform": "X/Twitter",
+      "outcome": "Searched public index; no qualifying recent company opportunity verified. Zero included records."
+    },
+    {
+      "platform": "Instagram",
+      "outcome": "Searched public index; no qualifying recent company opportunity verified. Zero included records."
+    },
+    {
+      "platform": "university career site",
+      "outcome": "One HSBC-branded flyer provides two opportunities; publication date unverified."
+    }
+  ],
+  "representative_search_queries": [
+    "2027 summer internship November 2026 software company",
+    "2027 internship Singapore 2026 applications careers",
+    "site:linkedin.com/posts 2027 internship November",
+    "site:instagram.com/p/ 2027 internship applications",
+    "site:x.com 2027 internship applications",
+    "site:instagram.com internship hiring November 2026",
+    "site:x.com internship hiring November 2026"
+  ],
+  "excluded_examples": [
+    {
+      "url": "https://www.google.com/about/careers/applications/jobs/results/115691171337904838-forward-deployed-engineer-intern-2027",
+      "reason": "Opening the indexed result led to a job-not-found page."
+    },
+    {
+      "url": "https://jobs.gsk.com/us/en/job/451563/Register-Your-Interest-May-June-July-to-December-2027-Internship-Singapore",
+      "reason": "Official page reported filled; insufficient current job body for an indexed-only corpus record."
+    },
+    {
+      "url": "https://careers.adobe.com/us/en/job/R173319",
+      "reason": "Official page reported filled."
+    },
+    {
+      "url": "https://careers.gevernova.com/ge-vernova-internship-2027-project-management-office/job/R5059079",
+      "reason": "Opening the result returned 404."
+    }
+  ],
+  "limitations": [
+    "Small manually curated development corpus; not a representative platform sample or evaluation benchmark.",
+    "18 opportunities are derived from 17 primary source documents; use parent_source_id to group shared announcements.",
+    "Two HSBC records have no verified publication date; a dated upload path alone does not establish publication.",
+    "Some dates rely on explicitly marked secondary reports or indexed official results.",
+    "NVIDIA is closed, The Hartford's stated deadline has passed, and Nordex's deadline is the collection date.",
+    "Dyson's initial posting versus repost date is unresolved and its live ATS text could not be read.",
+    "No click data, resumes, relevance labels or personalized ranking results are included."
+  ]
+}

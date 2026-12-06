@@ -1,0 +1,619 @@
+{
+  "source_project": "cuhk-course-agent",
+  "source_file": "F:\\LLM Playground\\MS HK hackathon\\cuhk-course-agent\\subareas.py",
+  "source_sha256": "534f7ac5b25c71552c6207a4377a4c97333eb73ee15cf9e73cc57c230bf87563",
+  "note": "Read-only literal snapshot. Reference keywords and aliases have no word probabilities.",
+  "subarea_keywords": {
+    "Python Programming": [
+      "python",
+      "numpy",
+      "scipy",
+      "pandas"
+    ],
+    "C/C++ Programming": [
+      "c++",
+      "c programming",
+      "system programming with c",
+      "pointers",
+      "memory management"
+    ],
+    "Java Programming": [
+      "java"
+    ],
+    "Programming Foundations": [
+      "programming",
+      "programming language",
+      "coding",
+      "software tools",
+      "hands-on introduction"
+    ],
+    "Software Engineering": [
+      "software engineering",
+      "software development",
+      "software design",
+      "software architecture",
+      "testing",
+      "ci/cd",
+      "requirements",
+      "spec-driven",
+      "software agent"
+    ],
+    "Web Applications": [
+      "web application",
+      "web/database",
+      "html",
+      "css",
+      "javascript",
+      "frontend",
+      "backend"
+    ],
+    "Databases": [
+      "database",
+      "sql",
+      "relational",
+      "transaction",
+      "query",
+      "data management"
+    ],
+    "Data Systems": [
+      "data systems",
+      "big data",
+      "distributed data",
+      "data storage",
+      "data processing"
+    ],
+    "Data Mining": [
+      "data mining",
+      "pattern mining",
+      "knowledge discovery"
+    ],
+    "Data Science": [
+      "data science",
+      "data analysis",
+      "analytics",
+      "structured data",
+      "data-oriented"
+    ],
+    "Machine Learning": [
+      "machine learning",
+      "statistical learning",
+      "supervised learning",
+      "unsupervised learning",
+      "reinforcement learning",
+      "model training"
+    ],
+    "Deep Learning": [
+      "deep learning",
+      "neural network",
+      "neural networks",
+      "cnn",
+      "rnn",
+      "lstm",
+      "transformer",
+      "gnn",
+      "graph neural network",
+      "resnet",
+      "attention"
+    ],
+    "Artificial Intelligence": [
+      "artificial intelligence",
+      " ai ",
+      "intelligent",
+      "knowledge representation",
+      "search algorithm"
+    ],
+    "Generative AI": [
+      "generative ai",
+      "genai",
+      "generative model",
+      "vae",
+      "gan",
+      "foundation model",
+      "multimodal"
+    ],
+    "Large Language Models": [
+      "large language model",
+      "large language models",
+      "llm",
+      "language model",
+      "language models",
+      "vllm",
+      "llm serving"
+    ],
+    "Agentic AI": [
+      "agentic ai",
+      "agentic",
+      "multi-agent",
+      "using tools",
+      "autonomous coding agents",
+      "ai agent",
+      "ai agents",
+      "intelligent agent",
+      "intelligent agents"
+    ],
+    "Recommender Systems": [
+      "recommender system",
+      "recommender systems",
+      "recommendation system",
+      "recommendation systems",
+      "collaborative filtering",
+      "content-based recommendation"
+    ],
+    "Planning and Search": [
+      "planning and search",
+      "automated planning",
+      "heuristic search",
+      "path planning",
+      "constraint satisfaction",
+      "search problem"
+    ],
+    "Natural Language Processing": [
+      "natural language processing",
+      "nlp",
+      "parser",
+      "language modeling",
+      "large language models"
+    ],
+    "Computer Vision": [
+      "computer vision",
+      "image processing",
+      "scene recognition",
+      "object detection",
+      "image recognition",
+      "visual recognition",
+      "imaging"
+    ],
+    "Graphics / Multimedia": [
+      "graphics",
+      "multimedia",
+      "visualisation",
+      "visualization",
+      "computer music",
+      "audio",
+      "music information retrieval",
+      "sound and music"
+    ],
+    "Human-Computer Interaction": [
+      "human-computer interaction",
+      "human computer interaction",
+      "hci",
+      "interface design",
+      "virtual reality",
+      "augmented reality"
+    ],
+    "Algorithms": [
+      "algorithm",
+      "algorithms",
+      "algorithmic",
+      "problem solving",
+      "competitive programming"
+    ],
+    "Data Structures": [
+      "data structures",
+      "abstract data types",
+      "data type"
+    ],
+    "Theory / Discrete Math": [
+      "discrete mathematics",
+      "discrete math",
+      "formal language",
+      "automata",
+      "computability",
+      "computational complexity"
+    ],
+    "Optimization": [
+      "optimization",
+      "optimisation",
+      "linear programming",
+      "convex",
+      "gradient descent",
+      "newton",
+      "quasi-newton",
+      "constrained optimization"
+    ],
+    "Computer Architecture": [
+      "computer organization",
+      "computer principles",
+      "computer architecture",
+      "assembly language",
+      "von neumann",
+      "data representations",
+      "digital logic"
+    ],
+    "Computer Systems": [
+      "computer systems",
+      "computer principles",
+      "system programming",
+      "operating systems"
+    ],
+    "Operating Systems": [
+      "operating system",
+      "operating systems",
+      "process scheduling",
+      "thread",
+      "file system",
+      "kernel"
+    ],
+    "Distributed Systems": [
+      "distributed system",
+      "distributed systems",
+      "parallel computing",
+      "parallel programming",
+      "parallel systems",
+      "cluster computing",
+      "consensus protocol"
+    ],
+    "Cloud Computing": [
+      "cloud",
+      "cloud computing",
+      "serverless",
+      "container",
+      "kubernetes"
+    ],
+    "Networking": [
+      "computer networking",
+      "computer network",
+      "computer networks",
+      "network protocol",
+      "internet protocol",
+      "routing",
+      "wireless network",
+      "wireless networks"
+    ],
+    "Cybersecurity": [
+      "cybersecurity",
+      "cyber security",
+      "information security",
+      "computer security",
+      "network security",
+      "security protocol",
+      "privacy-preserving",
+      "adversarial attack"
+    ],
+    "Cryptography": [
+      "cryptography",
+      "cryptographic",
+      "encryption"
+    ],
+    "Blockchain": [
+      "blockchain",
+      "distributed ledger"
+    ],
+    "Quantum Computing": [
+      "quantum computing",
+      "quantum information",
+      "qubit"
+    ],
+    "Robotics": [
+      "robotics",
+      "robot",
+      "robotic",
+      "autonomous robot",
+      "autonomous systems",
+      "embodied intelligence",
+      "robot navigation",
+      "manipulator"
+    ],
+    "Digital Electronics": [
+      "digital electronics",
+      "digital logic",
+      "logic design",
+      "digital circuit",
+      "fpga"
+    ],
+    "Analog Electronics": [
+      "analog electronics",
+      "analogue electronics",
+      "analog circuit",
+      "amplifier"
+    ],
+    "Circuit Design": [
+      "circuit design",
+      "circuits",
+      "electronic circuits",
+      "circuit analysis"
+    ],
+    "IC Design": [
+      "ic design",
+      "integrated circuit",
+      "vlsi",
+      "cmos",
+      "chip design"
+    ],
+    "Semiconductors": [
+      "semiconductor",
+      "semiconductors",
+      "device physics",
+      "solid state"
+    ],
+    "Nanoelectronics": [
+      "nanoelectronics",
+      "nanotechnology",
+      "nanomaterials",
+      "nano-materials",
+      "mems",
+      "micro-fabricated"
+    ],
+    "Photonics / Optoelectronics": [
+      "photonics",
+      "optoelectronics",
+      "optical",
+      "laser",
+      "biophotonics"
+    ],
+    "Signal Processing": [
+      "signal processing",
+      "digital signal",
+      "speech signal",
+      "audio signal"
+    ],
+    "Communication Systems": [
+      "communication systems",
+      "telecommunication",
+      "telecommunications",
+      "wireless",
+      "information theory",
+      "optical communication",
+      "mobile communication",
+      "digital communication",
+      "data communication",
+      "modulation",
+      "channel coding",
+      "mimo",
+      "ofdm",
+      "5g",
+      "cellular network"
+    ],
+    "Embedded Systems": [
+      "embedded",
+      "microcontroller",
+      "iot",
+      "sensor networks",
+      "firmware"
+    ],
+    "Control Systems": [
+      "control system",
+      "control systems",
+      "feedback control",
+      "controller design"
+    ],
+    "Power / Energy Systems": [
+      "power electronics",
+      "power system",
+      "power systems",
+      "energy storage",
+      "renewable energy",
+      "battery"
+    ],
+    "Operations Research": [
+      "operations research",
+      "operation research",
+      "decision analytics"
+    ],
+    "Financial Engineering": [
+      "financial engineering",
+      "finance",
+      "risk management",
+      "portfolio",
+      "derivative"
+    ],
+    "Supply Chain / Logistics": [
+      "supply chain",
+      "logistics",
+      "inventory",
+      "transportation"
+    ],
+    "Simulation": [
+      "simulation",
+      "simulating",
+      "monte carlo"
+    ],
+    "Engineering Management": [
+      "engineering management",
+      "project management",
+      "entrepreneurship",
+      "innovation"
+    ],
+    "Biomedical Engineering": [
+      "biomedical engineering",
+      "biomedical",
+      "medical",
+      "healthcare"
+    ],
+    "Medical Imaging": [
+      "medical imaging",
+      "imaging modalities",
+      "ct",
+      "mri",
+      "ultrasound",
+      "pet",
+      "spect"
+    ],
+    "Biomedical Signal Processing": [
+      "biosignal",
+      "physiological signals",
+      "electrophysiological",
+      "biomedical signal"
+    ],
+    "Bioinformatics": [
+      "bioinformatics",
+      "dna",
+      "rna",
+      "protein",
+      "sequence analysis"
+    ],
+    "Medical Devices": [
+      "medical device",
+      "medical devices",
+      "wearable medical",
+      "implantable",
+      "biosensor"
+    ],
+    "Tissue Engineering": [
+      "tissue engineering",
+      "stem cell",
+      "stem cells",
+      "biomaterials",
+      "drug delivery"
+    ],
+    "Gene Therapy": [
+      "gene therapy",
+      "genetic engineering",
+      "gene editing",
+      "car-t"
+    ],
+    "E-Health": [
+      "e-health",
+      "tele-medicine",
+      "telemedicine",
+      "mobile-health",
+      "m-health"
+    ],
+    "Mechanical Design": [
+      "mechanical design",
+      "machine design",
+      "solid mechanics"
+    ],
+    "Thermodynamics / Fluids": [
+      "thermodynamics",
+      "fluid mechanics",
+      "fluid dynamics",
+      "heat transfer"
+    ],
+    "Manufacturing": [
+      "manufacturing",
+      "production systems",
+      "machining",
+      "3d printing"
+    ],
+    "Materials": [
+      "materials",
+      "material science",
+      "composite",
+      "polymer"
+    ],
+    "Calculus": [
+      "calculus",
+      "differentiation",
+      "integration"
+    ],
+    "Linear Algebra": [
+      "linear algebra",
+      "matrix",
+      "matrices",
+      "eigenvalue"
+    ],
+    "Probability": [
+      "probability",
+      "random variable",
+      "random process",
+      "stochastic"
+    ],
+    "Statistics": [
+      "statistics",
+      "statistical",
+      "regression",
+      "hypothesis testing"
+    ],
+    "Numerical Methods": [
+      "numerical methods",
+      "numerical analysis",
+      "computational libraries"
+    ]
+  },
+  "canonical_aliases": {
+    "Artificial Intelligence": [
+      "ai",
+      "artificial intelligence",
+      "intelligent systems"
+    ],
+    "Machine Learning": [
+      "ml",
+      "machine learning",
+      "statistical learning",
+      "model training"
+    ],
+    "Deep Learning": [
+      "deep learning",
+      "neural network",
+      "neural networks"
+    ],
+    "Data Science": [
+      "data science",
+      "data analytics",
+      "data analysis",
+      "analytics"
+    ],
+    "Data Mining": [
+      "data mining",
+      "knowledge discovery",
+      "pattern mining"
+    ],
+    "Databases": [
+      "database",
+      "databases",
+      "database systems",
+      "database management systems",
+      "dbms",
+      "data management"
+    ],
+    "Computer Vision": [
+      "cv",
+      "computer vision",
+      "image recognition",
+      "image processing"
+    ],
+    "Natural Language Processing": [
+      "nlp",
+      "natural language processing",
+      "language processing",
+      "language model",
+      "language models"
+    ],
+    "Cybersecurity": [
+      "security",
+      "cybersecurity",
+      "cyber security",
+      "network security",
+      "system security",
+      "information security"
+    ],
+    "Software Engineering": [
+      "software",
+      "software engineering",
+      "software development"
+    ],
+    "Computer Systems": [
+      "systems",
+      "computer systems",
+      "system programming"
+    ],
+    "Operating Systems": [
+      "os",
+      "operating system",
+      "operating systems"
+    ],
+    "Networking": [
+      "network",
+      "networks",
+      "computer network",
+      "computer networks",
+      "computer networking",
+      "networking"
+    ],
+    "Algorithms": [
+      "algorithm",
+      "algorithms"
+    ],
+    "Data Structures": [
+      "data structure",
+      "data structures"
+    ],
+    "Theoretical Computer Science": [
+      "theoretical computer science",
+      "theory",
+      "theory of computation",
+      "computational complexity"
+    ]
+  }
+}
