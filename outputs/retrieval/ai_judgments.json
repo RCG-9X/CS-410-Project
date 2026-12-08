@@ -1,0 +1,628 @@
+{
+  "cutoff": 5,
+  "corpus_sha256": {
+    "opportunities.jsonl": "a066f620ee7c5e849a95990d0dc40b175146256c6e8f9a67f36279b2e5e904a9",
+    "opportunity_topics.jsonl": "fdbbe1f6a85cdbb3f11b6ab7891798035bf3f42383b4ae1b5fe0460cf7f90d6a",
+    "topic_catalog.json": "237395a36727bb90355754e45261c9fd775d7f054fafada5903e7bc8625313d9",
+    "country_regions.json": "2ee68a244b1c1c9460780e06963ba1fc181d89863d0705c10137162b9ad6d2c9"
+  },
+  "ranker_sha256": "fdaa8ab814f5b68c9db1ef212b9972e5f4359830738b7952f7897ea6a2e3a138",
+  "cases": [
+    {
+      "case": {
+        "id": "pull-network-us",
+        "task": "pull",
+        "query": "networking internship in the United States",
+        "needs": "A US internship with computer networking duties such as routing, protocols or network operations.",
+        "profile": {
+          "topic_scores": {
+            "embedded_systems": 3,
+            "networking": 2
+          }
+        }
+      },
+      "documents": [
+        {
+          "doc_id": "CL-LINKEDIN-4482194024",
+          "title": "2027 Summer Internship - Business Systems Analyst",
+          "company": "WSFS Bank",
+          "content": "2027 Summer Internship - Business Systems Analyst\nWSFS Bank\nBerwyn, PA\nproject management, human resources, transportation, networking, finance, legal",
+          "source_url": "https://www.linkedin.com/jobs/view/2027-summer-internship-business-systems-analyst-at-wsfs-bank-4482194024",
+          "content_type": "metadata_and_detail_terms",
+          "grade": 0,
+          "note": "The business systems analyst listing has generic networking among business terms. It gives no evidence of protocols, network support, or operations."
+        },
+        {
+          "doc_id": "CL-LINKEDIN-4485508615",
+          "title": "Treasury Intern",
+          "company": "Federal Home Loan Bank of Indianapolis (FHLBI)",
+          "content": "Treasury Intern\nFederal Home Loan Bank of Indianapolis (FHLBI)\nIndianapolis, IN\nnetworking, accounting, reporting, treasury, banking, finance",
+          "source_url": "https://www.linkedin.com/jobs/view/treasury-intern-at-federal-home-loan-bank-of-indianapolis-fhlbi-4485508615",
+          "content_type": "metadata_and_detail_terms",
+          "grade": 0,
+          "note": "The treasury and banking duties are financial. The isolated networking term does not establish technical network work."
+        },
+        {
+          "doc_id": "CL-LINKEDIN-4468272437",
+          "title": "Supply Chain Intern Summer 2027",
+          "company": "Bass Pro Shops",
+          "content": "Supply Chain Intern Summer 2027\nBass Pro Shops\nSpringfield, MO\ndecision making, manufacturing, forecasting, networking, functions, logistics",
+          "source_url": "https://www.linkedin.com/jobs/view/supply-chain-intern-summer-2027-at-bass-pro-shops-4468272437",
+          "content_type": "metadata_and_detail_terms",
+          "grade": 0,
+          "note": "Forecasting and logistics point to supply-chain work. Networking appears without a technical qualifier."
+        },
+        {
+          "doc_id": "CL-LINKEDIN-4480843636",
+          "title": "Engineering Intern",
+          "company": "AFB International",
+          "content": "Engineering Intern\nAFB International\nAurora, MO\noperational excellence, compensation, performance, networking, innovation, reporting, excel",
+          "source_url": "https://www.linkedin.com/jobs/view/engineering-intern-at-afb-international-4480843636",
+          "content_type": "metadata_and_detail_terms",
+          "grade": 0,
+          "note": "The engineering title is broad and the indexed terms emphasize operational excellence. The networking term does not identify computer-network duties."
+        },
+        {
+          "doc_id": "CL-LINKEDIN-4475979335",
+          "title": "Civil Engineering Intern - Highway Design",
+          "company": "Colliers Engineering & Design",
+          "content": "Civil Engineering Intern - Highway Design\nColliers Engineering & Design\nAlbany, NY\nproblem solving, compensation, networking",
+          "source_url": "https://www.linkedin.com/jobs/view/civil-engineering-intern-highway-design-at-colliers-engineering-design-4475979335",
+          "content_type": "metadata_and_detail_terms",
+          "grade": 0,
+          "note": "The title identifies highway design. No computer-network duties are stated."
+        },
+        {
+          "doc_id": "CL-LINKEDIN-4464665466",
+          "title": "Graphic Design Intern",
+          "company": "Fossil Group, Inc.",
+          "content": "Graphic Design Intern\nFossil Group, Inc.\nRichardson, TX\npresentation, compensation, networking, attention, policy",
+          "source_url": "https://www.linkedin.com/jobs/view/graphic-design-intern-at-fossil-group-inc-4464665466",
+          "content_type": "metadata_and_detail_terms",
+          "grade": 0,
+          "note": "The title identifies graphic design, with no technical network responsibilities in the excerpt."
+        },
+        {
+          "doc_id": "CL-LINKEDIN-4493920277",
+          "title": "IT & AV Support Intern",
+          "company": "Kiln",
+          "content": "IT & AV Support Intern\nKiln\nLehi, UT\nasset management, documentation, networking, operations, routing, testing",
+          "source_url": "https://www.linkedin.com/jobs/view/it-av-support-intern-at-kiln-4493920277",
+          "content_type": "metadata_and_detail_terms",
+          "grade": 2,
+          "note": "Networking and routing are explicit indexed terms for an IT and AV support internship. The role spans other support duties."
+        },
+        {
+          "doc_id": "CL-LINKEDIN-4494182573",
+          "title": "Networking & Cybersecurity Intern",
+          "company": "Hewlett Packard Enterprise",
+          "content": "Networking & Cybersecurity Intern\nHewlett Packard Enterprise\nSan Jose, CA",
+          "source_url": "https://www.linkedin.com/jobs/view/networking-cybersecurity-intern-at-hewlett-packard-enterprise-4494182573",
+          "content_type": "metadata_only",
+          "grade": 3,
+          "note": "The San Jose internship title explicitly names networking and cybersecurity. The snapshot gives no separate duty description."
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "pull-marketing",
+        "task": "pull",
+        "query": "marketing internship",
+        "needs": "An internship with marketing work such as campaigns, content strategy, or audience analysis. Data engineering alone does not satisfy the search.",
+        "profile": {
+          "topic_scores": {
+            "data_engineering": 3
+          }
+        }
+      },
+      "documents": [
+        {
+          "doc_id": "CL-LINKEDIN-4493217683",
+          "title": "Marketing Intern",
+          "company": "EP Wealth Advisors",
+          "content": "Marketing Intern\nEP Wealth Advisors\nTorrance, CA\nartificial intelligence, digital marketing, data collection, documentation, operations, recruiting, attention, logistics, excel, ai",
+          "source_url": "https://www.linkedin.com/jobs/view/marketing-intern-at-ep-wealth-advisors-4493217683",
+          "content_type": "metadata_and_detail_terms",
+          "grade": 2,
+          "note": "The marketing title and digital marketing keyword support relevance. The excerpt does not show a specific campaign, content task, or audience-analysis duty."
+        },
+        {
+          "doc_id": "CL-LINKEDIN-4494895488",
+          "title": "Digital Marketing Intern",
+          "company": "King Technology, Inc.",
+          "content": "Digital Marketing Intern\nKing Technology, Inc.\nMinnetonka, MN\nquality assurance, digital marketing, email marketing, optimization, compensation, performance, networking, functions",
+          "source_url": "https://www.linkedin.com/jobs/view/digital-marketing-intern-at-king-technology-inc-4494895488",
+          "content_type": "metadata_and_detail_terms",
+          "grade": 3,
+          "note": "The digital marketing title is supported by email marketing and optimization terms."
+        },
+        {
+          "doc_id": "CL-LINKEDIN-4488979896",
+          "title": "Intern, Marketing",
+          "company": "USA Football",
+          "content": "Intern, Marketing\nUSA Football\nIndianapolis, IN\nquality assurance, content marketing, market research, email marketing, presentation, consistency, copywriting, proof, sales",
+          "source_url": "https://www.linkedin.com/jobs/view/intern-marketing-at-usa-football-4488979896",
+          "content_type": "metadata_and_detail_terms",
+          "grade": 3,
+          "note": "Content marketing, market research, email marketing, and copywriting directly support the marketing intent."
+        },
+        {
+          "doc_id": "CL-LINKEDIN-4486762477",
+          "title": "Digital Marketing Intern",
+          "company": "Chubb Benefits",
+          "content": "Digital Marketing Intern\nChubb Benefits\nChicago, IL\ndigital marketing, public relations, email marketing, documentation, social media, scheduling, cloud, excel, sales, ct",
+          "source_url": "https://www.linkedin.com/jobs/view/digital-marketing-intern-at-chubb-benefits-4486762477",
+          "content_type": "metadata_and_detail_terms",
+          "grade": 3,
+          "note": "The digital marketing role names email, social media, and public relations in the excerpt."
+        },
+        {
+          "doc_id": "CL-LINKEDIN-4483736396",
+          "title": "Marketing Intern",
+          "company": "UtiliSave LLC",
+          "content": "Marketing Intern\nUtiliSave LLC\nNew York, NY\ndigital marketing, email marketing, lead generation, social media, attention, excel, seo, ai",
+          "source_url": "https://www.linkedin.com/jobs/view/marketing-intern-at-utilisave-llc-4483736396",
+          "content_type": "metadata_and_detail_terms",
+          "grade": 3,
+          "note": "Email marketing, lead generation, social media, and SEO give multiple concrete marketing signals."
+        },
+        {
+          "doc_id": "CL-LINKEDIN-4488259674",
+          "title": "Growth Marketing Intern",
+          "company": "Georg Fischer",
+          "content": "Growth Marketing Intern\nGeorg Fischer\nApple Valley, MN\nsocial media marketing, email marketing, compensation, crm",
+          "source_url": "https://www.linkedin.com/jobs/view/growth-marketing-intern-at-georg-fischer-4488259674",
+          "content_type": "metadata_and_detail_terms",
+          "grade": 3,
+          "note": "Email marketing and social media marketing directly support the growth marketing title."
+        },
+        {
+          "doc_id": "CL-LINKEDIN-4492967194",
+          "title": "Marketing Internship 2027: Prediction Markets Marketing Intern",
+          "company": "Interactive Brokers",
+          "content": "Marketing Internship 2027: Prediction Markets Marketing Intern\nInteractive Brokers\nGreenwich, CT",
+          "source_url": "https://www.linkedin.com/jobs/view/marketing-internship-2027-prediction-markets-marketing-intern-at-interactive-brokers-4492967194",
+          "content_type": "metadata_only",
+          "grade": 2,
+          "note": "The title explicitly identifies a marketing internship focused on prediction markets. The snapshot does not show its duties."
+        },
+        {
+          "doc_id": "CL-LINKEDIN-4478443365",
+          "title": "Digital Marketing Internship - Summer 2027",
+          "company": "Uline",
+          "content": "Digital Marketing Internship - Summer 2027\nUline\nMilwaukee, WI",
+          "source_url": "https://www.linkedin.com/jobs/view/digital-marketing-internship-summer-2027-at-uline-4478443365",
+          "content_type": "metadata_only",
+          "grade": 2,
+          "note": "The title explicitly identifies a digital marketing internship. The snapshot does not show particular marketing duties."
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "pull-uk-graduates",
+        "task": "pull",
+        "query": "英国的毕业生项目",
+        "needs": "A structured graduate or trainee program available in the United Kingdom.",
+        "profile": {
+          "topic_scores": {
+            "data_engineering": 3
+          }
+        }
+      },
+      "documents": [
+        {
+          "doc_id": "CL-LINKEDIN-4424183629",
+          "title": "Global Leadership Graduate Programme (Outperformer) – Business & Finance Tracks",
+          "company": "Hilti Great Britain",
+          "content": "Global Leadership Graduate Programme (Outperformer) – Business & Finance Tracks\nHilti Great Britain\nEngland, United Kingdom",
+          "source_url": "https://uk.linkedin.com/jobs/view/global-leadership-graduate-programme-outperformer-%E2%80%93-business-finance-tracks-at-hilti-great-britain-4424183629",
+          "content_type": "metadata_only",
+          "grade": 3,
+          "note": "The title identifies a graduate leadership programme with business and finance tracks, and the location is England, UK."
+        },
+        {
+          "doc_id": "CL-LINKEDIN-4462950655",
+          "title": "Planning Graduate Programme 2026 - Assistant Planning Consultant",
+          "company": "Newmark",
+          "content": "Planning Graduate Programme 2026 - Assistant Planning Consultant\nNewmark\nLondon, England, United Kingdom",
+          "source_url": "https://uk.linkedin.com/jobs/view/planning-graduate-programme-2026-assistant-planning-consultant-at-newmark-4462950655",
+          "content_type": "metadata_only",
+          "grade": 3,
+          "note": "The title explicitly identifies a graduate planning programme and assistant consultant path in London, UK."
+        },
+        {
+          "doc_id": "CL-LINKEDIN-4465616989",
+          "title": "Graduate Programme 2027 - Technology Risk Auditing",
+          "company": "Menzies LLP",
+          "content": "Graduate Programme 2027 - Technology Risk Auditing\nMenzies LLP\nLondon, England, United Kingdom",
+          "source_url": "https://uk.linkedin.com/jobs/view/graduate-programme-2027-technology-risk-auditing-at-menzies-llp-4465616989",
+          "content_type": "metadata_only",
+          "grade": 3,
+          "note": "The title explicitly identifies a 2027 graduate programme in technology risk auditing in London, UK."
+        },
+        {
+          "doc_id": "CL-LINKEDIN-4463867033",
+          "title": "Graduate Management Trainee - Dunfermline",
+          "company": "Enterprise",
+          "content": "Graduate Management Trainee - Dunfermline\nEnterprise\nDunfermline, Scotland, United Kingdom",
+          "source_url": "https://uk.linkedin.com/jobs/view/graduate-management-trainee-dunfermline-at-enterprise-4463867033",
+          "content_type": "metadata_only",
+          "grade": 3,
+          "note": "The title explicitly identifies a graduate management trainee role in Dunfermline, Scotland, UK."
+        },
+        {
+          "doc_id": "CL-LINKEDIN-4463877081",
+          "title": "Graduate Management Trainee - Glasgow",
+          "company": "Enterprise",
+          "content": "Graduate Management Trainee - Glasgow\nEnterprise\nGlasgow, Scotland, United Kingdom",
+          "source_url": "https://uk.linkedin.com/jobs/view/graduate-management-trainee-glasgow-at-enterprise-4463877081",
+          "content_type": "metadata_only",
+          "grade": 3,
+          "note": "The title explicitly identifies a graduate management trainee role in Glasgow, Scotland, UK."
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "pull-data-us",
+        "task": "pull",
+        "query": "data engineering internship in United States",
+        "needs": "A US internship involving design, maintenance, or testing of data pipelines, platforms, or infrastructure.",
+        "profile": {
+          "topic_scores": {
+            "information_retrieval": 3,
+            "data_engineering": 2
+          }
+        }
+      },
+      "documents": [
+        {
+          "doc_id": "CL-LINKEDIN-4485386686",
+          "title": "Product Management Intern (Summer 2027)",
+          "company": "Snowflake",
+          "content": "Product Management Intern (Summer 2027)\nSnowflake\nMenlo Park, CA\nartificial intelligence, competitive analysis, product management, machine learning, data engineering, product strategy, market research, product design, compensation, innovation, data lake, container, database, security, privacy, ai",
+          "source_url": "https://www.linkedin.com/jobs/view/product-management-intern-summer-2027-at-snowflake-4485386686",
+          "content_type": "metadata_and_detail_terms",
+          "grade": 1,
+          "note": "Data engineering, data lakes, and databases appear in a product management listing. Hands-on pipeline or platform duties are not established."
+        },
+        {
+          "doc_id": "CL-LINKEDIN-4476865432",
+          "title": "Supply Chain, Purchasing, Procurement and Logistics - Summer 2027 Internships",
+          "company": "Rivian",
+          "content": "Supply Chain, Purchasing, Procurement and Logistics - Summer 2027 Internships\nRivian\nNormal, IL\nindustrial engineering, operations research, business analytics, large datasets, generative ai, data modeling, supply chain, data privacy, procurement, logistics, policy, logic, excel",
+          "source_url": "https://www.linkedin.com/jobs/view/supply-chain-purchasing-procurement-and-logistics-summer-2027-internships-at-rivian-4476865432",
+          "content_type": "metadata_and_detail_terms",
+          "grade": 1,
+          "note": "Large datasets and data modeling give some overlap. The internship focuses on procurement and logistics, with no pipeline or platform duty stated."
+        },
+        {
+          "doc_id": "CL-LINKEDIN-4495424854",
+          "title": "Software Engineering Intern",
+          "company": "Podium",
+          "content": "Software Engineering Intern\nPodium\nLehi, UT\nprogramming language, software engineering, distributed systems, production systems, software design, data structures, observability, data systems, performance, automation, javascript, typescript, algorithms, security, backend, testing",
+          "source_url": "https://www.linkedin.com/jobs/view/software-engineering-intern-at-podium-4495424854",
+          "content_type": "metadata_and_detail_terms",
+          "grade": 2,
+          "note": "Data systems, distributed production systems, observability, and testing support data infrastructure work within a broader software engineering role."
+        },
+        {
+          "doc_id": "CL-LINKEDIN-4476867317",
+          "title": "Software Engineering - Summer 2027 Internships",
+          "company": "Rivian",
+          "content": "Software Engineering - Summer 2027 Internships\nRivian\nPlymouth, MI\nsoftware development, mobile development, data structures, data protection, data privacy, social media, recruitment, javascript, typescript, algorithms, recruiting, security, android, python, coding, kotlin",
+          "source_url": "https://www.linkedin.com/jobs/view/software-engineering-summer-2027-internships-at-rivian-4476867317",
+          "content_type": "metadata_and_detail_terms",
+          "grade": 0,
+          "note": "Mobile development and general data structures are visible. Pipeline, data platform, or data infrastructure duties are not supported."
+        },
+        {
+          "doc_id": "CL-LINKEDIN-4483421053",
+          "title": "Finance Intern",
+          "company": "Axos Bank",
+          "content": "Finance Intern\nAxos Bank\nSan Diego, CA\nfinancial statements, investment analysis, performance metrics, corporate finance, software tools, large datasets, documentation, data analysis, forecasting, automation, networking, operations, functions, reporting, treasury, banking",
+          "source_url": "https://www.linkedin.com/jobs/view/finance-intern-at-axos-bank-4483421053",
+          "content_type": "metadata_and_detail_terms",
+          "grade": 0,
+          "note": "The finance excerpt mentions data analysis and large datasets. It does not establish work building or maintaining pipelines or platforms."
+        },
+        {
+          "doc_id": "CL-LINKEDIN-4490600867",
+          "title": "Data Science Intern",
+          "company": "Hewlett Packard Enterprise",
+          "content": "Data Science Intern\nHewlett Packard Enterprise\nDurham, NC\nexploratory data analysis, software development, data visualization, machine learning, data science, presentation, performance, integration, hypothesis, modeling, python, matrix, eda, etl",
+          "source_url": "https://www.linkedin.com/jobs/view/data-science-intern-at-hewlett-packard-enterprise-4490600867",
+          "content_type": "metadata_and_detail_terms",
+          "grade": 2,
+          "note": "ETL and integration are direct pipeline-related evidence within a broader data science internship."
+        },
+        {
+          "doc_id": "CL-LINKEDIN-4343679484",
+          "title": "Software Engineer Project Intern (Lead Ads) - 2026 Start (BS/MS)",
+          "company": "TikTok",
+          "content": "Software Engineer Project Intern (Lead Ads) - 2026 Start (BS/MS)\nTikTok\nSan Jose, CA\ndata pipeline, optimization, compensation, integration, debugging, functions, backend, ranking, python, stack, c++, crm",
+          "source_url": "https://www.linkedin.com/jobs/view/software-engineer-project-intern-lead-ads-2026-start-bs-ms-at-tiktok-4343679484",
+          "content_type": "metadata_and_detail_terms",
+          "grade": 2,
+          "note": "Data pipeline, integration, debugging, and backend work are explicit indexed terms. The general Lead Ads software title leaves the share of pipeline work unclear."
+        },
+        {
+          "doc_id": "CL-LINKEDIN-4452823673",
+          "title": "Civil Engineering Intern",
+          "company": "Mead & Hunt",
+          "content": "Civil Engineering Intern\nMead & Hunt\nSan Diego, CA  +1 benefits\ndata collection, documentation, compensation, compliance, testing",
+          "source_url": "https://www.linkedin.com/jobs/view/civil-engineering-intern-at-mead-hunt-4452823673",
+          "content_type": "metadata_and_detail_terms",
+          "grade": 0,
+          "note": "Civil engineering data collection and testing do not show work on data pipelines or infrastructure."
+        },
+        {
+          "doc_id": "CL-LINKEDIN-4467917779",
+          "title": "Transportation Civil Engineering Intern",
+          "company": "HR Green, Inc.",
+          "content": "Transportation Civil Engineering Intern\nHR Green, Inc.\nAurora, IL\ndata collection, transportation, documentation, compensation",
+          "source_url": "https://www.linkedin.com/jobs/view/transportation-civil-engineering-intern-at-hr-green-inc-4467917779",
+          "content_type": "metadata_and_detail_terms",
+          "grade": 0,
+          "note": "The transportation role mentions data collection and documentation. There is no data-engineering duty in the excerpt."
+        },
+        {
+          "doc_id": "CL-LINKEDIN-4459012094",
+          "title": "Internship - Civil Engineering - Transportation",
+          "company": "Ayres Associates",
+          "content": "Internship - Civil Engineering - Transportation\nAyres Associates\nGreen Bay, WI\ndata collection, transportation, documentation",
+          "source_url": "https://www.linkedin.com/jobs/view/internship-civil-engineering-transportation-at-ayres-associates-4459012094",
+          "content_type": "metadata_and_detail_terms",
+          "grade": 0,
+          "note": "The transportation civil engineering role mentions data collection with no evidence of data pipelines or platforms."
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "push-data-us",
+        "task": "push",
+        "needs": "For this US internship seeker, data engineering is the primary interest and information retrieval is also welcome.",
+        "profile": {
+          "topic_scores": {
+            "data_engineering": 3,
+            "information_retrieval": 2
+          },
+          "preferences": {
+            "locations": [
+              "United States"
+            ],
+            "opportunity_types": [
+              "internship"
+            ]
+          }
+        }
+      },
+      "documents": [
+        {
+          "doc_id": "CL-LINKEDIN-4424656023",
+          "title": "Logistics Partnership Management Project Intern (TikTok Shop - US Operation) - 2026 Start (BS/MS)",
+          "company": "TikTok",
+          "content": "Logistics Partnership Management Project Intern (TikTok Shop - US Operation) - 2026 Start (BS/MS)\nTikTok\nSeattle, WA\nproject management, decision making, market research, contract review, transportation, documentation, data analysis, optimization, supply chain, compensation, performance, procurement, fulfillment, negotiation, operations, logistics",
+          "source_url": "https://www.linkedin.com/jobs/view/logistics-partnership-management-project-intern-tiktok-shop-us-operation-2026-start-bs-ms-at-tiktok-4424656023",
+          "content_type": "metadata_and_detail_terms",
+          "grade": 0,
+          "note": "The role focuses on logistics partnerships and procurement. Data analysis and optimization do not establish data engineering or information retrieval."
+        },
+        {
+          "doc_id": "CL-LINKEDIN-4476865432",
+          "title": "Supply Chain, Purchasing, Procurement and Logistics - Summer 2027 Internships",
+          "company": "Rivian",
+          "content": "Supply Chain, Purchasing, Procurement and Logistics - Summer 2027 Internships\nRivian\nNormal, IL\nindustrial engineering, operations research, business analytics, large datasets, generative ai, data modeling, supply chain, data privacy, procurement, logistics, policy, logic, excel",
+          "source_url": "https://www.linkedin.com/jobs/view/supply-chain-purchasing-procurement-and-logistics-summer-2027-internships-at-rivian-4476865432",
+          "content_type": "metadata_and_detail_terms",
+          "grade": 1,
+          "note": "Large datasets and data modeling have some overlap with data engineering, but the stated work is supply chain and procurement."
+        },
+        {
+          "doc_id": "CL-LINKEDIN-4483421053",
+          "title": "Finance Intern",
+          "company": "Axos Bank",
+          "content": "Finance Intern\nAxos Bank\nSan Diego, CA\nfinancial statements, investment analysis, performance metrics, corporate finance, software tools, large datasets, documentation, data analysis, forecasting, automation, networking, operations, functions, reporting, treasury, banking",
+          "source_url": "https://www.linkedin.com/jobs/view/finance-intern-at-axos-bank-4483421053",
+          "content_type": "metadata_and_detail_terms",
+          "grade": 0,
+          "note": "The finance role uses data for analysis and forecasting. The excerpt does not show data engineering or information retrieval duties."
+        },
+        {
+          "doc_id": "CL-LINKEDIN-4277122877",
+          "title": "Product Designer Project Intern (TikTok-Design-UX) - 2026 Start (BS/MS)",
+          "company": "TikTok",
+          "content": "Product Designer Project Intern (TikTok-Design-UX) - 2026 Start (BS/MS)\nTikTok\nSan Jose, CA\nhuman-computer interaction, interaction design, data analysis, user research, optimization, social media, compensation, a/b testing, attention, android, coding, hci, ios, ai",
+          "source_url": "https://www.linkedin.com/jobs/view/product-designer-project-intern-tiktok-design-ux-2026-start-bs-ms-at-tiktok-4277122877",
+          "content_type": "metadata_and_detail_terms",
+          "grade": 0,
+          "note": "The UX role cites data analysis, user research, and A/B testing. None of those terms establishes work on data pipelines or search systems."
+        },
+        {
+          "doc_id": "CL-LINKEDIN-4490600867",
+          "title": "Data Science Intern",
+          "company": "Hewlett Packard Enterprise",
+          "content": "Data Science Intern\nHewlett Packard Enterprise\nDurham, NC\nexploratory data analysis, software development, data visualization, machine learning, data science, presentation, performance, integration, hypothesis, modeling, python, matrix, eda, etl",
+          "source_url": "https://www.linkedin.com/jobs/view/data-science-intern-at-hewlett-packard-enterprise-4490600867",
+          "content_type": "metadata_and_detail_terms",
+          "grade": 2,
+          "note": "ETL and integration support the primary data engineering interest, alongside broader data science work."
+        },
+        {
+          "doc_id": "CL-LINKEDIN-4343679484",
+          "title": "Software Engineer Project Intern (Lead Ads) - 2026 Start (BS/MS)",
+          "company": "TikTok",
+          "content": "Software Engineer Project Intern (Lead Ads) - 2026 Start (BS/MS)\nTikTok\nSan Jose, CA\ndata pipeline, optimization, compensation, integration, debugging, functions, backend, ranking, python, stack, c++, crm",
+          "source_url": "https://www.linkedin.com/jobs/view/software-engineer-project-intern-lead-ads-2026-start-bs-ms-at-tiktok-4343679484",
+          "content_type": "metadata_and_detail_terms",
+          "grade": 2,
+          "note": "Data pipeline work aligns with the primary interest, and ranking is adjacent to the secondary interest. The mixed listing leaves their prominence unclear."
+        },
+        {
+          "doc_id": "CL-LINKEDIN-4491896668",
+          "title": "EATON - Supply Chain Intern",
+          "company": "Cummins Inc.",
+          "content": "EATON - Supply Chain Intern\nCummins Inc.\nGalesburg, MI\nbusiness intelligence, documentation, supply chain, forecasting, operations, reporting, security, power bi, tableau, policy, logic, http",
+          "source_url": "https://www.linkedin.com/jobs/view/eaton-supply-chain-intern-at-cummins-inc-4491896668",
+          "content_type": "metadata_and_detail_terms",
+          "grade": 1,
+          "note": "Business intelligence and Power BI/Tableau give adjacent data work. The supply-chain role does not state pipeline or search responsibilities."
+        },
+        {
+          "doc_id": "CL-LINKEDIN-4444709477",
+          "title": "Product Manager Intern",
+          "company": "Appian",
+          "content": "Product Manager Intern\nAppian\nMcLean, VA\ntalent acquisition, compensation, negotiation, automation, scheduling, operations, usability, metrics, ai",
+          "source_url": "https://www.linkedin.com/jobs/view/product-manager-intern-at-appian-4444709477",
+          "content_type": "metadata_and_detail_terms",
+          "grade": 0,
+          "note": "The product role lists automation, usability, and metrics without evidence of pipelines, search, or retrieval."
+        },
+        {
+          "doc_id": "CL-LINKEDIN-3816306198",
+          "title": "Business Analyst Intern",
+          "company": "Sandhills Global",
+          "content": "Business Analyst Intern\nSandhills Global\nLincoln, NE\nproblem solving, operations, logic",
+          "source_url": "https://www.linkedin.com/jobs/view/business-analyst-intern-at-sandhills-global-3816306198",
+          "content_type": "metadata_and_detail_terms",
+          "grade": 0,
+          "note": "The business analyst excerpt is limited to problem solving, operations, and logic. It gives no evidence of the requested fields."
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "push-networks-us",
+        "task": "push",
+        "needs": "For this US internship seeker, computer networks are the primary interest and embedded systems are also welcome.",
+        "profile": {
+          "topic_scores": {
+            "networking": 3,
+            "embedded_systems": 2
+          },
+          "preferences": {
+            "locations": [
+              "United States"
+            ],
+            "opportunity_types": [
+              "internship"
+            ]
+          }
+        }
+      },
+      "documents": [
+        {
+          "doc_id": "CL-LINKEDIN-4424656023",
+          "title": "Logistics Partnership Management Project Intern (TikTok Shop - US Operation) - 2026 Start (BS/MS)",
+          "company": "TikTok",
+          "content": "Logistics Partnership Management Project Intern (TikTok Shop - US Operation) - 2026 Start (BS/MS)\nTikTok\nSeattle, WA\nproject management, decision making, market research, contract review, transportation, documentation, data analysis, optimization, supply chain, compensation, performance, procurement, fulfillment, negotiation, operations, logistics",
+          "source_url": "https://www.linkedin.com/jobs/view/logistics-partnership-management-project-intern-tiktok-shop-us-operation-2026-start-bs-ms-at-tiktok-4424656023",
+          "content_type": "metadata_and_detail_terms",
+          "grade": 0,
+          "note": "The title and excerpt describe supply-chain operations and logistics partnerships. Neither technical networking nor embedded systems is supported."
+        },
+        {
+          "doc_id": "CL-LINKEDIN-4277122877",
+          "title": "Product Designer Project Intern (TikTok-Design-UX) - 2026 Start (BS/MS)",
+          "company": "TikTok",
+          "content": "Product Designer Project Intern (TikTok-Design-UX) - 2026 Start (BS/MS)\nTikTok\nSan Jose, CA\nhuman-computer interaction, interaction design, data analysis, user research, optimization, social media, compensation, a/b testing, attention, android, coding, hci, ios, ai",
+          "source_url": "https://www.linkedin.com/jobs/view/product-designer-project-intern-tiktok-design-ux-2026-start-bs-ms-at-tiktok-4277122877",
+          "content_type": "metadata_and_detail_terms",
+          "grade": 0,
+          "note": "The listing concerns user experience design. Android and iOS terms alone do not establish embedded systems or computer-network duties."
+        },
+        {
+          "doc_id": "CL-LINKEDIN-4476838100",
+          "title": "IT Security Analyst Internship - Summer 2027",
+          "company": "Allison Transmission",
+          "content": "IT Security Analyst Internship - Summer 2027\nAllison Transmission\nGreater Indianapolis\ninformation security, computer networking, security operations, incident response, data protection, cybersecurity, performance, banking",
+          "source_url": "https://www.linkedin.com/jobs/view/it-security-analyst-internship-summer-2027-at-allison-transmission-4476838100",
+          "content_type": "metadata_and_detail_terms",
+          "grade": 2,
+          "note": "Computer networking, security operations, and incident response align with the primary interest, within a broader security internship."
+        },
+        {
+          "doc_id": "CL-LINKEDIN-4343679484",
+          "title": "Software Engineer Project Intern (Lead Ads) - 2026 Start (BS/MS)",
+          "company": "TikTok",
+          "content": "Software Engineer Project Intern (Lead Ads) - 2026 Start (BS/MS)\nTikTok\nSan Jose, CA\ndata pipeline, optimization, compensation, integration, debugging, functions, backend, ranking, python, stack, c++, crm",
+          "source_url": "https://www.linkedin.com/jobs/view/software-engineer-project-intern-lead-ads-2026-start-bs-ms-at-tiktok-4343679484",
+          "content_type": "metadata_and_detail_terms",
+          "grade": 0,
+          "note": "The Lead Ads excerpt is about backend, pipelines, and ranking. C++ alone does not establish embedded systems or network work."
+        },
+        {
+          "doc_id": "CL-LINKEDIN-4444709477",
+          "title": "Product Manager Intern",
+          "company": "Appian",
+          "content": "Product Manager Intern\nAppian\nMcLean, VA\ntalent acquisition, compensation, negotiation, automation, scheduling, operations, usability, metrics, ai",
+          "source_url": "https://www.linkedin.com/jobs/view/product-manager-intern-at-appian-4444709477",
+          "content_type": "metadata_and_detail_terms",
+          "grade": 0,
+          "note": "The product management excerpt includes automation and usability without evidence of networks or embedded systems."
+        },
+        {
+          "doc_id": "CL-LINKEDIN-4485508615",
+          "title": "Treasury Intern",
+          "company": "Federal Home Loan Bank of Indianapolis (FHLBI)",
+          "content": "Treasury Intern\nFederal Home Loan Bank of Indianapolis (FHLBI)\nIndianapolis, IN\nnetworking, accounting, reporting, treasury, banking, finance",
+          "source_url": "https://www.linkedin.com/jobs/view/treasury-intern-at-federal-home-loan-bank-of-indianapolis-fhlbi-4485508615",
+          "content_type": "metadata_and_detail_terms",
+          "grade": 0,
+          "note": "Treasury and accounting dominate the excerpt. The isolated networking term does not indicate technical work."
+        },
+        {
+          "doc_id": "CL-LINKEDIN-4468272437",
+          "title": "Supply Chain Intern Summer 2027",
+          "company": "Bass Pro Shops",
+          "content": "Supply Chain Intern Summer 2027\nBass Pro Shops\nSpringfield, MO\ndecision making, manufacturing, forecasting, networking, functions, logistics",
+          "source_url": "https://www.linkedin.com/jobs/view/supply-chain-intern-summer-2027-at-bass-pro-shops-4468272437",
+          "content_type": "metadata_and_detail_terms",
+          "grade": 0,
+          "note": "The supply-chain role lists forecasting and logistics. The isolated networking term does not indicate computer-network work."
+        },
+        {
+          "doc_id": "CL-LINKEDIN-4493920277",
+          "title": "IT & AV Support Intern",
+          "company": "Kiln",
+          "content": "IT & AV Support Intern\nKiln\nLehi, UT\nasset management, documentation, networking, operations, routing, testing",
+          "source_url": "https://www.linkedin.com/jobs/view/it-av-support-intern-at-kiln-4493920277",
+          "content_type": "metadata_and_detail_terms",
+          "grade": 2,
+          "note": "Networking, routing, and testing align with the primary interest. The role also covers general IT and AV support."
+        },
+        {
+          "doc_id": "CL-LINKEDIN-3816306198",
+          "title": "Business Analyst Intern",
+          "company": "Sandhills Global",
+          "content": "Business Analyst Intern\nSandhills Global\nLincoln, NE\nproblem solving, operations, logic",
+          "source_url": "https://www.linkedin.com/jobs/view/business-analyst-intern-at-sandhills-global-3816306198",
+          "content_type": "metadata_and_detail_terms",
+          "grade": 0,
+          "note": "The business analyst excerpt offers no networking or embedded-systems evidence."
+        },
+        {
+          "doc_id": "CL-LINKEDIN-4494182573",
+          "title": "Networking & Cybersecurity Intern",
+          "company": "Hewlett Packard Enterprise",
+          "content": "Networking & Cybersecurity Intern\nHewlett Packard Enterprise\nSan Jose, CA",
+          "source_url": "https://www.linkedin.com/jobs/view/networking-cybersecurity-intern-at-hewlett-packard-enterprise-4494182573",
+          "content_type": "metadata_only",
+          "grade": 3,
+          "note": "The US internship explicitly specializes in networking and cybersecurity in its title. The snapshot gives no separate duty description."
+        }
+      ]
+    }
+  ],
+  "judgment_provenance": {
+    "method": "ai_assisted",
+    "annotator": "Codex",
+    "human_reviewed": false,
+    "evidence": "Frozen corpus excerpts, job titles, companies, and location text in the annotation pool. Live postings were not used.",
+    "blinding": "Judgments use no system ranks, model-generated job topic scores, or generated summaries.",
+    "rubric": "0 irrelevant or insufficient evidence, 1 partial or adjacent, 2 substantially aligned, 3 clearly satisfies the core need."
+  }
+}

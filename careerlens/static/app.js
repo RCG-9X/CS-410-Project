@@ -1,10 +1,9 @@
 'use strict';
 
 const $ = id => document.getElementById(id);
-const STORAGE_KEY = 'careerlens.confirmed-profile.v1';
-const state = { mode: 'resume', profile: null, details: {}, aiAvailable: false, busy: false };
+const state = { mode: 'resume', profile: null, retrievalProfile: null, resultsQuery: '', details: {}, aiAvailable: false, busy: false };
 const list = text => [...new Set(String(text || '').split(/[,，、;；\n]+/).map(s => s.trim()).filter(Boolean))];
-const fieldLabels = { skills: '技能', interests: '兴趣', target_roles: '目标方向', locations: '地点', availability: '时间安排' };
+const fieldLabels = { skills: 'Skills', interests: 'Interests', target_roles: 'Target roles', locations: 'Preferred locations', availability: 'Availability' };
 
 function node(tag, text, className) {
   const element = document.createElement(tag);
@@ -24,11 +23,11 @@ async function api(path, payload) {
       signal: controller.signal,
     });
     const result = await response.json();
-    if (!response.ok) throw new Error(result.error || '暂时无法完成，请稍后重试。');
+    if (!response.ok) throw new Error(result.error || 'Something went wrong. Please try again.');
     return result;
   } catch (error) {
-    if (error.name === 'AbortError') throw new Error('处理超时，请重试或先手动填写。');
-    if (error instanceof TypeError) throw new Error('无法连接本机服务，请确认 CareerLens 正在运行。');
+    if (error.name === 'AbortError') throw new Error('The request timed out. Try again or enter your details manually.');
+    if (error instanceof TypeError) throw new Error('Could not connect to the local server. Make sure CareerLens is running.');
     throw error;
   } finally {
     clearTimeout(timeout);
@@ -44,7 +43,7 @@ function showError(message) {
 function availability() {
   const manual = state.mode === 'manual';
   $('create-button').disabled = state.busy || (!manual && !state.aiAvailable);
-  $('create-button').textContent = manual ? '整理我的画像' : '用 AI 整理画像';
+  $('create-button').textContent = manual ? 'Draft my profile' : 'Draft my profile with AI';
   $('consent-row').hidden = manual;
   $('ai-notice').hidden = state.aiAvailable || manual;
 }
@@ -59,7 +58,7 @@ async function task(message, callback) {
   try {
     await callback();
   } catch (error) {
-    showError(error.message || '处理失败，请重试。');
+    showError(error.message || 'Something went wrong. Please try again.');
   } finally {
     state.busy = false;
     $('busy-message').hidden = true;
@@ -89,7 +88,7 @@ function showStep(step) {
     if (number === step) element.setAttribute('aria-current', 'step');
     else element.removeAttribute('aria-current');
   });
-  document.title = ['认识你', '确认画像', '准备就绪'][step - 1] + ' · CareerLens';
+  document.title = ['Build your profile', 'Review your profile', 'Explore opportunities'][step - 1] + ' · CareerLens';
   window.scrollTo({ top: 0, behavior: 'smooth' });
 }
 
@@ -103,14 +102,14 @@ function inputPreferences() {
 }
 
 const detailDefinitions = {
-  education: { title: '教育背景', add: '添加教育经历', fields: [
-    ['institution', '学校', false], ['degree', '学位', false], ['field_of_study', '专业', false], ['graduation', '毕业时间', false],
+  education: { title: 'Education', add: 'Add education', fields: [
+    ['institution', 'School', false], ['degree', 'Degree', false], ['field_of_study', 'Field of study', false], ['graduation', 'Graduation date', false],
   ] },
-  projects: { title: '项目经历', add: '添加项目', fields: [
-    ['title', '项目名称', false, true], ['description', '项目内容', true], ['skills', '用到的技能', false],
+  projects: { title: 'Projects', add: 'Add project', fields: [
+    ['title', 'Project name', false, true], ['description', 'Description', true], ['skills', 'Skills used', false],
   ] },
-  experience: { title: '工作与其他经历', add: '添加经历', fields: [
-    ['organization', '组织或公司', false], ['title', '角色', false], ['description', '经历内容', true],
+  experience: { title: 'Work and other experience', add: 'Add experience', fields: [
+    ['organization', 'Organization or company', false], ['title', 'Role', false], ['description', 'Description', true],
   ] },
 };
 
@@ -148,7 +147,7 @@ function renderDetails() {
     heading.append(addButton);
     section.append(heading);
     const items = state.details[key] || [];
-    if (!items.length) section.append(node('p', '暂未填写，可以稍后补充。', 'detail-empty'));
+    if (!items.length) section.append(node('p', 'No entries yet.', 'detail-empty'));
     items.forEach((item, index) => {
       const card = node('div', undefined, 'detail-card');
       for (const [field, labelText, multiline, required] of definition.fields) {
@@ -162,7 +161,7 @@ function renderDetails() {
         label.append(input);
         card.append(label);
       }
-      const remove = node('button', '移除这条经历', 'text-button muted');
+      const remove = node('button', 'Remove this entry', 'text-button muted');
       remove.type = 'button';
       remove.addEventListener('click', () => {
         // Read every card before removing, preserving other unsaved edits.
@@ -193,7 +192,7 @@ function showReview(profile) {
   state.details = structuredClone({ education: profile.education, projects: profile.projects, experience: profile.experience });
   renderDetails();
   const messages = [...profile.provenance.warnings];
-  if (profile.missing_fields.length) messages.push('可以补充：' + profile.missing_fields.map(x => fieldLabels[x] || x).join('、') + '。');
+  if (profile.missing_fields.length) messages.push('Optional details to add: ' + profile.missing_fields.map(x => fieldLabels[x] || x).join(', ') + '.');
   $('review-notice').textContent = messages.join('\n');
   $('review-notice').hidden = !messages.length;
   $('evidence-list').replaceChildren();
@@ -202,7 +201,7 @@ function showReview(profile) {
     item.append(node('b', evidence.value), node('p', evidence.quote));
     $('evidence-list').append(item);
   }
-  if (!profile.evidence.length) $('evidence-list').append(node('p', '当前信息由你直接填写，没有 AI 提取的原文依据。', 'helper'));
+  if (!profile.evidence.length) $('evidence-list').append(node('p', 'No excerpts are available for this profile.', 'helper'));
   $('evidence-details').open = false;
   showStep(2);
 }
@@ -234,9 +233,9 @@ function showComplete(profile) {
   state.profile = structuredClone(profile);
   $('complete-summary').replaceChildren();
   const values = [
-    ['称呼', profile.display_name || '尚未填写'], ['技能与特长', profile.skills.join('、') || '尚未填写'],
-    ['兴趣方向', profile.interests.join('、') || '尚未填写'], ['目标方向', profile.preferences.target_roles.join('、') || '尚未填写'],
-    ['期望地点', profile.preferences.locations.join('、') || '尚未填写'], ['参与时间', profile.preferences.availability || '尚未填写'],
+    ['Name', profile.display_name || 'Not provided'], ['Skills', profile.skills.join(', ') || 'Not provided'],
+    ['Interests', profile.interests.join(', ') || 'Not provided'], ['Target roles', profile.preferences.target_roles.join(', ') || 'Not provided'],
+    ['Preferred locations', profile.preferences.locations.join(', ') || 'Not provided'], ['Availability', profile.preferences.availability || 'Not provided'],
   ];
   values.forEach(([label, value]) => {
     const row = node('div', undefined, 'summary-row');
@@ -245,25 +244,71 @@ function showComplete(profile) {
   });
   if (profile.provenance.method === 'example') {
     const row = node('div', undefined, 'summary-row');
-    row.append(node('strong', '示例说明'), node('span', '这是虚构示例画像，未进行真实 LLM 调用。'));
+    row.append(node('strong', 'About this sample'), node('span', 'This fictional profile is prefilled and does not use an AI request.'));
     $('complete-summary').append(row);
   }
   showStep(3);
 }
 
+const opportunityTypes = {
+  internship: 'Internship', research_internship: 'Research internship',
+  early_talent_program: 'Student development program', graduate_development_program: 'Graduate development program',
+};
+
+function opportunityCard(result) {
+  const card = node('article', undefined, 'opportunity-card');
+  const locations = result.locations.map(({ country, region }) => [country, region].filter(Boolean).join(' · '));
+  const metadata = [
+    result.company || 'Company not listed',
+    locations.join(' / ') || 'Location not listed',
+    opportunityTypes[result.opportunity_type] || result.opportunity_type || 'Opportunity type not listed',
+  ];
+  card.append(node('h4', result.title), node('p', metadata.join(' | '), 'opportunity-meta'),
+    node('p', result.summary, 'opportunity-summary'));
+  if (typeof result.source_url === 'string' && /^https?:\/\//i.test(result.source_url)) {
+    const link = node('a', 'View original posting', 'text-button');
+    link.href = result.source_url;
+    link.target = '_blank';
+    link.rel = 'noopener noreferrer';
+    link.setAttribute('aria-label', 'View original posting for ' + result.title);
+    card.append(link);
+  }
+  return card;
+}
+
+async function loadOpportunities(query = '') {
+  state.resultsQuery = query;
+  $('results-title').textContent = query ? 'Search results' : 'Recommended for you';
+  $('results-status').textContent = '';
+  $('opportunity-results').replaceChildren();
+  const profile = state.retrievalProfile;
+  const result = query
+    ? await api('/api/opportunities/search', { query, profile })
+    : await api('/api/opportunities/recommend', { profile });
+  const empty = {
+    empty_profile: 'We couldn’t match the interests in your profile. Edit your profile or try a search.',
+    no_topic_match: 'No recommendations match your interests and current preferences. Edit your preferences or try a search.',
+    unrecognized_location: 'Unrecognized preferred locations: ' + result.unresolved_locations?.join(', ') + '. Enter countries or regions in your profile, or try a search.',
+  };
+  $('results-status').textContent = result.total
+    ? `Showing ${result.results.length} of ${result.total} opportunities`
+    : empty[result.reason] || 'No opportunities found. Try a different search.';
+  $('opportunity-results').replaceChildren(...result.results.map(opportunityCard));
+}
+
 document.querySelectorAll('[data-mode]').forEach(button => button.addEventListener('click', () => switchMode(button.dataset.mode)));
 $('input-form').addEventListener('submit', event => {
   event.preventDefault();
-  task(state.mode === 'manual' ? '正在整理你填写的信息…' : '正在由 AI 整理画像，请稍候…', async () => {
+  task(state.mode === 'manual' ? 'Drafting your profile…' : 'Drafting your profile with AI…', async () => {
     const preferences = inputPreferences();
     if (state.mode === 'manual') {
       const result = await api('/api/profiles/manual', { display_name: $('manual-name').value.trim() || null,
         skills: list($('manual-skills').value), interests: list($('manual-interests').value), preferences });
       showReview(result.profile);
     } else {
-      if (!$('ai-consent').checked) throw new Error('请先勾选同意使用 AI 整理文字，或选择直接填写。');
+      if (!$('ai-consent').checked) throw new Error('Agree to send your text to the AI service or choose manual entry.');
       const text = $(state.mode === 'resume' ? 'resume-text' : 'intro-text').value.trim();
-      if (text.length < 12) throw new Error('请先补充至少 12 个字符的简历或自我介绍。');
+      if (text.length < 12) throw new Error('Enter at least 12 characters about your experience or interests.');
       const result = await api('/api/profiles/extract', { text, input_kind: state.mode, preferences, consent: true });
       showReview(result.profile);
     }
@@ -273,21 +318,21 @@ $('input-form').addEventListener('submit', event => {
 $('resume-file').addEventListener('change', event => {
   const file = event.target.files[0];
   if (!file) return;
-  task('正在本机提取简历文字…', async () => {
-    if (file.size > 5 * 1024 * 1024) throw new Error('文件不能超过 5 MB。');
+  task('Reading your résumé locally…', async () => {
+    if (file.size > 5 * 1024 * 1024) throw new Error('The file must be 5 MB or smaller.');
     const encoded = await new Promise((resolve, reject) => {
       const reader = new FileReader();
       reader.onload = () => resolve(String(reader.result).split(',')[1]);
-      reader.onerror = () => reject(new Error('无法读取文件，请重新选择。'));
+      reader.onerror = () => reject(new Error('Could not read the file. Choose another file.'));
       reader.readAsDataURL(file);
     });
     const result = await api('/api/resume/text', { filename: file.name, content_base64: encoded });
     $('resume-text').value = result.text;
-    $('file-label').textContent = file.name + ' · 已提取文字';
+    $('file-label').textContent = file.name + ' · Text extracted';
   });
 });
 
-$('example-button').addEventListener('click', () => task('正在载入虚构示例…', async () => {
+$('example-button').addEventListener('click', () => task('Loading the sample profile…', async () => {
   const result = await api('/api/example');
   $('resume-text').value = result.source_text;
   showReview(result.profile);
@@ -295,16 +340,27 @@ $('example-button').addEventListener('click', () => task('正在载入虚构示�
 $('back-button').addEventListener('click', () => showStep(1));
 $('review-form').addEventListener('submit', event => {
   event.preventDefault();
-  task('正在确认画像…', async () => {
+  task('Confirming your profile…', async () => {
     const result = await api('/api/profiles/confirm', collectReview());
-    try {
-      localStorage.setItem(STORAGE_KEY, JSON.stringify(result.profile));
-      $('save-state').textContent = '已保存在当前浏览器，可随时清除或导出。';
-    } catch {
-      $('save-state').textContent = '画像已确认，但浏览器未能保存。请先导出，避免刷新后丢失。';
-    }
+    state.retrievalProfile = result.retrieval_profile;
+    $('search-form').reset();
     showComplete(result.profile);
+    await loadOpportunities();
   });
+});
+$('search-form').addEventListener('submit', event => {
+  event.preventDefault();
+  const query = $('opportunity-query').value.trim();
+  task(query ? 'Searching…' : 'Loading recommendations…', () => loadOpportunities(query));
+});
+$('clear-search').addEventListener('click', () => task('Loading recommendations…', async () => {
+  $('search-form').reset();
+  await loadOpportunities();
+}));
+$('opportunity-query').addEventListener('input', () => {
+  if (state.resultsQuery && !$('opportunity-query').value.trim()) {
+    task('Loading recommendations…', () => loadOpportunities());
+  }
 });
 $('edit-button').addEventListener('click', () => showReview(state.profile));
 $('export-button').addEventListener('click', () => {
@@ -318,11 +374,15 @@ $('export-button').addEventListener('click', () => {
   setTimeout(() => URL.revokeObjectURL(url), 1000);
 });
 $('clear-button').addEventListener('click', () => {
-  try { localStorage.removeItem(STORAGE_KEY); } catch { showError('浏览器未能清除保存内容，请检查浏览器存储设置。'); return; }
   state.profile = null;
+  state.retrievalProfile = null;
+  state.resultsQuery = '';
   state.details = {};
   $('input-form').reset();
-  $('file-label').textContent = '选择一份简历';
+  $('search-form').reset();
+  $('complete-summary').replaceChildren();
+  $('opportunity-results').replaceChildren();
+  $('file-label').textContent = 'Choose a résumé';
   switchMode('resume');
   showStep(1);
 });
@@ -335,11 +395,5 @@ $('clear-button').addEventListener('click', () => {
   } catch (error) {
     availability();
     showError(error.message);
-  }
-  try {
-    const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || 'null');
-    if (saved?.schema_version === '1.0' && saved.status === 'confirmed' && saved.provenance && saved.preferences && Array.isArray(saved.skills) && Array.isArray(saved.interests)) showComplete(saved);
-  } catch {
-    // A malformed or unavailable browser store does not block a new profile.
   }
 })();

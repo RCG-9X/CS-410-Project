@@ -1,4 +1,4 @@
-CareerLens 用户初始化与画像模块
+CareerLens 职业机会检索、推荐与用户画像
 
 快速启动（Python 3.10+）
 1. python -m pip install -r requirements.txt
@@ -12,7 +12,7 @@ CareerLens 用户初始化与画像模块
 直接填写：不调用模型，填写技能、兴趣和求职偏好。
 三种方式都进入同一份可编辑画像，用户确认后才标记为 confirmed。
 教育、项目和工作经历可以在确认页添加、修改和删除。
-用户可在浏览器保留已确认画像、导出 JSON，或清除画像重新开始。
+用户可在当前页面使用已确认画像、导出 JSON，或清除画像重新开始。
 提供的 Alex 样例是虚构且预先整理的，页面和导出元数据均明确标记为 example。
 
 Azure OpenAI 配置
@@ -51,22 +51,26 @@ GET  /api/example                 明确标记的虚构样例。
 POST /api/resume/text             {filename, content_base64} -> {text}
 POST /api/profiles/extract        {text, input_kind, consent:true, preferences?} -> {profile}
 POST /api/profiles/manual         {display_name?, skills?, interests?, preferences?, education?, projects?, experience?}
-POST /api/profiles/confirm        {profile, edited_fields:[]} -> {profile}
+POST /api/profiles/confirm        {profile, edited_fields:[]} -> {profile, retrieval_profile}
+POST /api/opportunities/search    {query, profile?, top_k?, mode?} -> {results, total, filters, ...}
+POST /api/opportunities/recommend {profile, top_k?, mode?} -> {results, total, filters, ...}
 
 工程边界
 这是绑定到 127.0.0.1 的课程项目原型，未部署到公网，也未实现账号体系。
 服务端不保存原始文件、完整简历、用户画像或请求正文；文件提取在内存完成。
-已确认画像含提取依据，保存在当前浏览器 localStorage，导出文件由用户自行保存。
-浏览器存储不适合共享设备；页面提供清除按钮。真实 .env 已加入 .gitignore。
+已确认画像含提取依据，只在当前页面内存中使用，导出文件由用户自行保存。
+页面提供清除按钮。真实 .env 已加入 .gitignore。
 PDF 不支持 OCR；支持最多 20 页，文件最多 5 MB，文字最多 40,000 字符。
-本模块尚未接入岗位检索或推荐；先导出统一画像，供后续 Push / Pull 使用。
+确认画像后自动显示推荐，也可按岗位、公司、方向、地点或类型搜索。
+不配置 Azure 时，可点击 **Try a sample profile** 走完整检索流程。
+排序策略、画像交接字段及人工标注评价命令见 docs/RETRIEVAL_AND_EVALUATION.md。
 
 验证
 python -m unittest discover -s tests -v
 覆盖真实 PDF / DOCX / TXT 文本提取、空白/加密/错误文件、原文引用检查、
 缺失偏好、人工修改、HTTP 初始化流程和真实 SDK + MockTransport 的 Azure 请求格式。
 测试不访问真实 Azure，不消耗 API 额度。
-浏览器实测通过手动填写、修改技能、添加教育、确认保存、刷新恢复和 JSON 导出。
+浏览器实测通过示例画像确认、推荐、搜索、打开原帖链接、空结果和返回推荐。刷新后重新进入画像入口。
 文件选择器的浏览器自动化未完成；文件提取与上传接口已通过测试。
 
 官方接口依据
@@ -80,7 +84,7 @@ docs/PROFILE_AND_TOPIC_DESIGN.md 对应说明画像初始化、信息需求表�
 
 Topic 词库与词概率先验
 已创建 16 个领域、100 个细分 topic，包含关键词档位与共享词表上的 P(word|topic)。
-这是人工初始化先验，未从岗位语料训练，也尚未接入画像页面或 BM25。
+词概率是人工初始化先验。检索使用目录标签和别名映射查询及画像，并使用预计算岗位 topic 分数召回。
 可编辑输入：data/topics/topic_seeds.json；参考目录快照：data/topics/reference_taxonomy.json。
 完整概率：data/topics/topic_catalog.json；分组摘要：outputs/topics/topic_summary.json。
 重建：python scripts/build_topic_catalog.py

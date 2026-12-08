@@ -174,12 +174,12 @@ class DocumentTests(unittest.TestCase):
         writer.add_blank_page(width=500, height=500)
         buffer = io.BytesIO()
         writer.write(buffer)
-        with self.assertRaisesRegex(ProfileError, "没有识别"):
+        with self.assertRaisesRegex(ProfileError, "No readable text"):
             extract_resume_text("scan.pdf", buffer.getvalue())
         writer.encrypt("test-password")
         encrypted = io.BytesIO()
         writer.write(encrypted)
-        with self.assertRaisesRegex(ProfileError, "加密"):
+        with self.assertRaisesRegex(ProfileError, "Encrypted PDFs"):
             extract_resume_text("locked.pdf", encrypted.getvalue())
         for filename, data in [("bad.exe", b"not a resume"), ("bad.docx", b"not a zip"), ("large.txt", b"x" * (MAX_FILE_BYTES + 1))]:
             with self.subTest(filename=filename), self.assertRaises(ProfileError):
@@ -230,7 +230,7 @@ class HTTPTests(unittest.TestCase):
     def test_consent_required_and_cross_origin_requests_rejected(self):
         status, result = self.call("/api/profiles/extract", {"text": sample_text(), "consent": False})
         self.assertEqual(status, 400)
-        self.assertIn("同意", result["error"])
+        self.assertIn("Agree to send", result["error"])
         status, _ = self.call("/api/profiles/manual", {"skills": ["Python"]}, {"Origin": "https://untrusted.example"})
         self.assertEqual(status, 403)
 

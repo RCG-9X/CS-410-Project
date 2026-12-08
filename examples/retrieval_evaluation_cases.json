@@ -1,0 +1,48 @@
+[
+  {
+    "id": "pull-network-us",
+    "task": "pull",
+    "query": "networking internship in the United States",
+    "needs": "A US internship with computer networking duties such as routing, protocols or network operations.",
+    "profile": {"topic_scores": {"embedded_systems": 3, "networking": 2}}
+  },
+  {
+    "id": "pull-marketing",
+    "task": "pull",
+    "query": "marketing internship",
+    "needs": "An internship with marketing work such as campaigns, content strategy, or audience analysis. Data engineering alone does not satisfy the search.",
+    "profile": {"topic_scores": {"data_engineering": 3}}
+  },
+  {
+    "id": "pull-uk-graduates",
+    "task": "pull",
+    "query": "英国的毕业生项目",
+    "needs": "A structured graduate or trainee program available in the United Kingdom.",
+    "profile": {"topic_scores": {"data_engineering": 3}}
+  },
+  {
+    "id": "pull-data-us",
+    "task": "pull",
+    "query": "data engineering internship in United States",
+    "needs": "A US internship involving design, maintenance, or testing of data pipelines, platforms, or infrastructure.",
+    "profile": {"topic_scores": {"information_retrieval": 3, "data_engineering": 2}}
+  },
+  {
+    "id": "push-data-us",
+    "task": "push",
+    "needs": "For this US internship seeker, data engineering is the primary interest and information retrieval is also welcome.",
+    "profile": {
+      "topic_scores": {"data_engineering": 3, "information_retrieval": 2},
+      "preferences": {"locations": ["United States"], "opportunity_types": ["internship"]}
+    }
+  },
+  {
+    "id": "push-networks-us",
+    "task": "push",
+    "needs": "For this US internship seeker, computer networks are the primary interest and embedded systems are also welcome.",
+    "profile": {
+      "topic_scores": {"networking": 3, "embedded_systems": 2},
+      "preferences": {"locations": ["United States"], "opportunity_types": ["internship"]}
+    }
+  }
+]

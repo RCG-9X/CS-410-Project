@@ -1,0 +1,271 @@
+{
+  "corpus_sha256": {
+    "opportunities.jsonl": "a066f620ee7c5e849a95990d0dc40b175146256c6e8f9a67f36279b2e5e904a9",
+    "opportunity_topics.jsonl": "fdbbe1f6a85cdbb3f11b6ab7891798035bf3f42383b4ae1b5fe0460cf7f90d6a",
+    "topic_catalog.json": "237395a36727bb90355754e45261c9fd775d7f054fafada5903e7bc8625313d9",
+    "country_regions.json": "2ee68a244b1c1c9460780e06963ba1fc181d89863d0705c10137162b9ad6d2c9"
+  },
+  "ranker_sha256": "fdaa8ab814f5b68c9db1ef212b9972e5f4359830738b7952f7897ea6a2e3a138",
+  "judgment_provenance": {
+    "method": "ai_assisted",
+    "annotator": "Codex",
+    "human_reviewed": false,
+    "evidence": "Frozen corpus excerpts, job titles, companies, and location text in the annotation pool. Live postings were not used.",
+    "blinding": "Judgments use no system ranks, model-generated job topic scores, or generated summaries.",
+    "rubric": "0 irrelevant or insufficient evidence, 1 partial or adjacent, 2 substantially aligned, 3 clearly satisfies the core need."
+  },
+  "macro_average": {
+    "pull": {
+      "bm25": {
+        "@3": {
+          "precision": 0.75,
+          "ndcg": 0.8562773288422342
+        },
+        "@5": {
+          "precision": 0.65,
+          "ndcg": 0.8242316594655132
+        }
+      },
+      "hybrid": {
+        "@3": {
+          "precision": 0.9166666666666666,
+          "ndcg": 0.8724398938352297
+        },
+        "@5": {
+          "precision": 0.8,
+          "ndcg": 0.8591862695039637
+        }
+      },
+      "personalized": {
+        "@3": {
+          "precision": 0.9166666666666666,
+          "ndcg": 0.8724398938352297
+        },
+        "@5": {
+          "precision": 0.8,
+          "ndcg": 0.8591862695039637
+        }
+      }
+    },
+    "push": {
+      "generic": {
+        "@3": {
+          "precision": 0.16666666666666666,
+          "ndcg": 0.1390745982721099
+        },
+        "@5": {
+          "precision": 0.1,
+          "ndcg": 0.12878928516766375
+        }
+      },
+      "personalized": {
+        "@3": {
+          "precision": 0.6666666666666666,
+          "ndcg": 0.6496853836454253
+        },
+        "@5": {
+          "precision": 0.7,
+          "ndcg": 0.8395862848288911
+        }
+      }
+    }
+  },
+  "per_case": {
+    "pull-network-us": {
+      "task": "pull",
+      "judged": 8,
+      "metrics": {
+        "bm25": {
+          "@3": {
+            "precision": 0.6666666666666666,
+            "ndcg": 0.95583058934618
+          },
+          "@5": {
+            "precision": 0.4,
+            "ndcg": 0.95583058934618
+          }
+        },
+        "hybrid": {
+          "@3": {
+            "precision": 0.6666666666666666,
+            "ndcg": 1.0
+          },
+          "@5": {
+            "precision": 0.4,
+            "ndcg": 1.0
+          }
+        },
+        "personalized": {
+          "@3": {
+            "precision": 0.6666666666666666,
+            "ndcg": 1.0
+          },
+          "@5": {
+            "precision": 0.4,
+            "ndcg": 1.0
+          }
+        }
+      }
+    },
+    "pull-marketing": {
+      "task": "pull",
+      "judged": 8,
+      "metrics": {
+        "bm25": {
+          "@3": {
+            "precision": 1.0,
+            "ndcg": 1.0
+          },
+          "@5": {
+            "precision": 1.0,
+            "ndcg": 0.9250256699929476
+          }
+        },
+        "hybrid": {
+          "@3": {
+            "precision": 1.0,
+            "ndcg": 1.0
+          },
+          "@5": {
+            "precision": 1.0,
+            "ndcg": 0.8415580415114009
+          }
+        },
+        "personalized": {
+          "@3": {
+            "precision": 1.0,
+            "ndcg": 1.0
+          },
+          "@5": {
+            "precision": 1.0,
+            "ndcg": 0.8415580415114009
+          }
+        }
+      }
+    },
+    "pull-uk-graduates": {
+      "task": "pull",
+      "judged": 5,
+      "metrics": {
+        "bm25": {
+          "@3": {
+            "precision": 1.0,
+            "ndcg": 1.0
+          },
+          "@5": {
+            "precision": 1.0,
+            "ndcg": 1.0
+          }
+        },
+        "hybrid": {
+          "@3": {
+            "precision": 1.0,
+            "ndcg": 1.0
+          },
+          "@5": {
+            "precision": 1.0,
+            "ndcg": 1.0
+          }
+        },
+        "personalized": {
+          "@3": {
+            "precision": 1.0,
+            "ndcg": 1.0
+          },
+          "@5": {
+            "precision": 1.0,
+            "ndcg": 1.0
+          }
+        }
+      }
+    },
+    "pull-data-us": {
+      "task": "pull",
+      "judged": 10,
+      "metrics": {
+        "bm25": {
+          "@3": {
+            "precision": 0.3333333333333333,
+            "ndcg": 0.4692787260227565
+          },
+          "@5": {
+            "precision": 0.2,
+            "ndcg": 0.41607037852292533
+          }
+        },
+        "hybrid": {
+          "@3": {
+            "precision": 1.0,
+            "ndcg": 0.48975957534091885
+          },
+          "@5": {
+            "precision": 0.8,
+            "ndcg": 0.5951870365044539
+          }
+        },
+        "personalized": {
+          "@3": {
+            "precision": 1.0,
+            "ndcg": 0.48975957534091885
+          },
+          "@5": {
+            "precision": 0.8,
+            "ndcg": 0.5951870365044539
+          }
+        }
+      }
+    },
+    "push-data-us": {
+      "task": "push",
+      "judged": 9,
+      "metrics": {
+        "generic": {
+          "@3": {
+            "precision": 0.3333333333333333,
+            "ndcg": 0.2781491965442198
+          },
+          "@5": {
+            "precision": 0.2,
+            "ndcg": 0.2575785703353275
+          }
+        },
+        "personalized": {
+          "@3": {
+            "precision": 0.6666666666666666,
+            "ndcg": 0.4437016069115603
+          },
+          "@5": {
+            "precision": 0.8,
+            "ndcg": 0.6991835908151116
+          }
+        }
+      }
+    },
+    "push-networks-us": {
+      "task": "push",
+      "judged": 10,
+      "metrics": {
+        "generic": {
+          "@3": {
+            "precision": 0.0,
+            "ndcg": 0.0
+          },
+          "@5": {
+            "precision": 0.0,
+            "ndcg": 0.0
+          }
+        },
+        "personalized": {
+          "@3": {
+            "precision": 0.6666666666666666,
+            "ndcg": 0.8556691603792903
+          },
+          "@5": {
+            "precision": 0.6,
+            "ndcg": 0.9799889788426707
+          }
+        }
+      }
+    }
+  }
+}

@@ -49,16 +49,16 @@ class AzureSettings:
 
     def validate(self) -> None:
         if not self.configured:
-            raise ValueError("请先配置 Azure Endpoint、API Key 和模型部署名，或使用手动填写。")
+            raise ValueError("Configure the Azure endpoint, API key, and deployment name, or use manual entry.")
         url = urlparse(self.endpoint)
         if url.scheme != "https" or not url.hostname or url.username or url.password or url.query or url.fragment:
-            raise ValueError("Azure Endpoint 必须是有效的 HTTPS 地址，且不包含密钥或查询参数。")
+            raise ValueError("The Azure endpoint must be a valid HTTPS URL without credentials or query parameters.")
         if self.output_format not in {"json_schema", "json_object"}:
-            raise ValueError("AZURE_OPENAI_OUTPUT_FORMAT 只能是 json_schema 或 json_object。")
+            raise ValueError("AZURE_OPENAI_OUTPUT_FORMAT must be json_schema or json_object.")
         if self.api_version and url.path.rstrip("/") not in {"", "/openai"}:
-            raise ValueError("使用日期版 Azure API 时，Endpoint 应填写资源根地址。")
+            raise ValueError("Use the Azure resource base URL with the dated API.")
         if not self.api_version and url.path.rstrip("/") not in {"", "/openai", "/openai/v1"}:
-            raise ValueError("Endpoint 应为 Azure 资源根地址，或以 /openai/v1/ 结尾。")
+            raise ValueError("Use the Azure resource base URL or an endpoint ending in /openai/v1/.")
 
     @property
     def v1_base_url(self) -> str:

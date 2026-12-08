@@ -39,12 +39,12 @@ class ProfileError(Exception):
 
 def source_text(value: Any) -> str:
     if not isinstance(value, str):
-        raise ProfileError("请提供简历文字或自我介绍。")
+        raise ProfileError("Enter your résumé text or a short introduction.")
     text = value.strip()
     if len(text) < 12:
-        raise ProfileError("请至少输入 12 个字符，描述技能、经历或兴趣。")
+        raise ProfileError("Enter at least 12 characters about your skills, experience, or interests.")
     if len(text) > MAX_TEXT_CHARS:
-        raise ProfileError(f"文字不能超过 {MAX_TEXT_CHARS:,} 个字符，请精简后重试。")
+        raise ProfileError(f"Text must be {MAX_TEXT_CHARS:,} characters or fewer.")
     return text
 
 
@@ -115,9 +115,9 @@ def profile_from_extraction(
     if extracted.availability and supported("preferences.availability", extracted.availability.name, extracted.availability.evidence):
         availability = extracted.availability.name
     if dropped:
-        warnings.append(f"有 {dropped} 项内容找不到对应原文依据，已移除；请检查并补充。")
+        warnings.append(f"Removed {dropped} entries that could not be verified against your input. Review the profile and add any missing details.")
     if method == "example":
-        warnings.append("这是预先整理的虚构示例，未调用 Azure，不代表本次 LLM 解析结果。")
+        warnings.append("This is a prefilled fictional example. No Azure request was made.")
     profile = UserProfile(
         education=education, skills=skills, projects=projects, experience=experience,
         interests=interests, preferences=Preferences(target_roles=target_roles, locations=locations,
@@ -127,14 +127,14 @@ def profile_from_extraction(
     )
     if not any([profile.skills, profile.education, profile.projects, profile.experience,
                 profile.interests, target_roles, locations, availability, constraints]):
-        raise ProfileError("没有提取到有原文依据的画像信息，请补充描述或改用手动填写。")
+        raise ProfileError("No profile details could be verified against your text. Add more detail or use manual entry.")
     return finish_profile(profile)
 
 
 def extract_with_azure(text: str, settings: AzureSettings, *, input_kind: str = "resume", client: Any = None) -> UserProfile:
     text = source_text(text)
     if not isinstance(input_kind, str) or input_kind not in {"resume", "introduction"}:
-        raise ProfileError("不支持的输入方式。")
+        raise ProfileError("Unsupported profile input method.")
     try:
         settings.validate()
     except ValueError as exc:
@@ -160,30 +160,30 @@ def extract_with_azure(text: str, settings: AzureSettings, *, input_kind: str = 
             response_format=response_format, max_completion_tokens=6000, store=False,
         )
         if not response.choices:
-            raise ProfileError("AI 服务未返回可用结果，请重试或手动填写。")
+            raise ProfileError("The AI service returned no usable result. Try again or use manual entry.")
         choice = response.choices[0]
         if getattr(choice.message, "refusal", None):
-            raise ProfileError("AI 服务未能处理这份内容，你可以修改输入或手动填写。")
+            raise ProfileError("The AI service could not process this text. Edit your input or use manual entry.")
         if choice.finish_reason != "stop" or not choice.message.content:
-            raise ProfileError("AI 返回的结果不完整，请精简内容后重试。")
+            raise ProfileError("The AI response was incomplete. Shorten your input and try again.")
         extracted = Extraction.model_validate_json(choice.message.content)
         return profile_from_extraction(extracted, text, input_kind=input_kind, deployment=settings.deployment)
     except APITimeoutError:
-        raise ProfileError("AI 解析超时，请重试，或先手动填写。") from None
+        raise ProfileError("The AI request timed out. Try again or use manual entry.") from None
     except APIConnectionError:
-        raise ProfileError("暂时无法连接 Azure，请检查网络和 Endpoint。") from None
+        raise ProfileError("Could not connect to Azure. Check your connection and endpoint.") from None
     except APIStatusError as exc:
         if exc.status_code in {401, 403}:
-            message = "Azure 认证失败，请检查本机 API Key 和资源权限。"
+            message = "Azure authentication failed. Check the configured API key and resource permissions."
         elif exc.status_code == 429:
-            message = "Azure 服务暂时限流或额度不足，请稍后重试。"
+            message = "Azure is rate-limiting requests or the quota has been reached. Try again later."
         elif exc.status_code == 404:
-            message = "未找到 Azure 模型部署，请检查 Endpoint 和部署名。"
+            message = "The Azure model deployment was not found. Check the endpoint and deployment name."
         else:
-            message = "Azure 请求失败，请检查部署是否支持当前输出格式；详见项目运行说明。"
+            message = "The Azure request failed. Check whether the deployment supports the configured output format."
         raise ProfileError(message) from None
     except (ValidationError, json.JSONDecodeError, ValueError, TypeError):
-        raise ProfileError("AI 结果不符合画像格式，请重试或改用手动填写。") from None
+        raise ProfileError("The AI response could not be converted to a profile. Try again or use manual entry.") from None
     finally:
         if owned_client:
             client.close()
@@ -192,14 +192,14 @@ def extract_with_azure(text: str, settings: AzureSettings, *, input_kind: str = 
 def manual_profile(data: dict) -> UserProfile:
     allowed = {"display_name", "skills", "interests", "education", "projects", "experience", "preferences"}
     if set(data) - allowed:
-        raise ProfileError("手动输入包含不支持的字段。")
+        raise ProfileError("Manual entry contains unsupported fields.")
     try:
         profile = UserProfile(**data, provenance=Provenance(method="manual", input_kind="manual", created_at=utc_now()))
     except (ValidationError, TypeError):
-        raise ProfileError("请检查手动填写的信息格式和长度。") from None
+        raise ProfileError("Check the format and length of the fields you entered.") from None
     if not any([profile.skills, profile.interests, profile.preferences.target_roles,
                 profile.education, profile.projects, profile.experience]):
-        raise ProfileError("至少填写一项技能、兴趣、目标方向或经历。")
+        raise ProfileError("Enter at least one skill, interest, target role, or experience.")
     return finish_profile(profile)
 
 
@@ -207,14 +207,14 @@ def confirm_profile(data: dict, edited_fields: list[str]) -> UserProfile:
     try:
         profile = UserProfile.model_validate(data)
     except (ValidationError, TypeError):
-        raise ProfileError("画像格式有误，请检查后重新确认。") from None
+        raise ProfileError("The profile format is invalid. Review your details and confirm again.") from None
     if not any([profile.skills, profile.interests, profile.preferences.target_roles,
                 profile.education, profile.projects, profile.experience]):
-        raise ProfileError("请至少保留一项技能、兴趣、目标方向或经历。")
+        raise ProfileError("Keep at least one skill, interest, target role, or experience.")
     allowed = {"display_name", "skills", "interests", "education", "projects", "experience",
                *("preferences." + x for x in Preferences.model_fields)}
     if not isinstance(edited_fields, list) or any(not isinstance(x, str) or x not in allowed for x in edited_fields):
-        raise ProfileError("修改字段格式有误。")
+        raise ProfileError("Invalid format for the list of edited fields.")
     edits = set(edited_fields) | set(profile.provenance.edited_fields)
     profile.evidence = [x for x in profile.evidence if x.field not in edits]
     profile.provenance.edited_fields = sorted(edits)

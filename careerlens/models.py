@@ -133,7 +133,7 @@ def clean_list(values: list[str]) -> list[str]:
     for value in values:
         term = " ".join(value.split())
         if len(term) > 300:
-            raise ValueError("单个条目不能超过 300 字符。")
+            raise ValueError("Each entry must be 300 characters or fewer.")
         if term and term.casefold() not in seen:
             result.append(term)
             seen.add(term.casefold())
