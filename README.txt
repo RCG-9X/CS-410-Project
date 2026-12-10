@@ -1,104 +1,145 @@
-CareerLens 职业机会检索、推荐与用户画像
+CareerLens
+==========
 
-快速启动（Python 3.10+）
-1. python -m pip install -r requirements.txt
-2. python -m careerlens
-3. 打开 http://127.0.0.1:8765
-   如端口被占用，可运行 python -m careerlens --port 8766。
+CareerLens helps students discover internships and other early-career opportunities.
+The app recommends roles based on a confirmed profile (Push) and lets users search
+for roles, topics, employers, locations, and opportunity types (Pull).
 
-初始化流程
-使用简历：上传文字型 PDF / DOCX / UTF-8 TXT，或直接粘贴简历。
-聊聊自己：用自然语言描述兴趣、技能、项目和希望探索的方向。
-直接填写：不调用模型，填写技能、兴趣和求职偏好。
-三种方式都进入同一份可编辑画像，用户确认后才标记为 confirmed。
-教育、项目和工作经历可以在确认页添加、修改和删除。
-用户可在当前页面使用已确认画像、导出 JSON，或清除画像重新开始。
-提供的 Alex 样例是虚构且预先整理的，页面和导出元数据均明确标记为 example。
+Quick start
+===========
 
-Azure OpenAI 配置
-把 .env.example 复制为项目根目录的 .env，填写：
-AZURE_OPENAI_ENDPOINT：Azure 资源根地址，例如 https://YOUR-RESOURCE.openai.azure.com
-AZURE_OPENAI_API_KEY：自己的 API Key
-AZURE_OPENAI_DEPLOYMENT：Azure 中创建的模型部署名，不是泛指模型名称
+From the repository root, with Python 3.10 or later:
 
-默认调用 Azure /openai/v1/chat/completions，不要求填写日期版 api-version。
-如果你已有使用日期版 API 的部署，可填写 AZURE_OPENAI_API_VERSION；
-此时使用 AzureOpenAI 客户端，并将 Endpoint 填为资源根地址。
-更改 .env 后重启本地服务。已有进程环境变量优先于 .env。
+    python -m pip install -r requirements.txt
+    python -m careerlens
 
-默认 AZURE_OPENAI_OUTPUT_FORMAT=json_schema，要求部署支持 Structured Outputs。
-若特定部署只支持 JSON mode，可显式改为 json_object；本地仍会校验完整字段格式。
-不会静默切换格式、重试收费请求或使用离线结果冒充模型解析。
-SDK 仅在用户点击 AI 整理并同意发送文字时调用 Azure。
-本次没有真实 API Key，因此真实 Azure 解析质量、部署支持和额度尚未实测。
+Open http://127.0.0.1:8765 in your browser. Keep the terminal running.
+If that port is busy, run python -m careerlens --port 8766 and open
+http://127.0.0.1:8766 instead. Use python3 if that is your installed command.
 
-画像格式
-schema_version / status：格式版本及 draft / confirmed 状态。
-education / skills / projects / experience：已有背景和能力。
-interests：用户明确表达的兴趣，不从已用技能反推。
-preferences：目标岗位、地点、机会类型、工作模式、可参与时间和其他要求。
-evidence：AI 提取时的短原文依据；本地检查该文字是否存在于用户输入中。
-provenance：manual / llm / example、部署名、时间、人工修改字段和处理提示。
-missing_fields：未提供的重要画像字段；不会自动补造。
-search_terms：根据目标方向、兴趣、技能与项目技能生成的去重检索词。
-地点、签证、可参与时间等保持独立条件，不作为技能词拼入检索词。
-原文依据检查只证明引用存在，不证明所有模型解释必然正确，仍需用户确认。
-用户修改的字段会移除旧的 AI 依据，避免将修改后的信息误称为原文提取。
+For the full experience, configure your own Azure deployment before starting
+the app. If you do not have Azure credentials, follow the no-key walkthrough
+below. The repository includes the data and scores needed for that walkthrough.
 
-接口
-GET  /api/config                  仅公开是否已配置 AI，不返回任何密钥。
-GET  /api/example                 明确标记的虚构样例。
-POST /api/resume/text             {filename, content_base64} -> {text}
-POST /api/profiles/extract        {text, input_kind, consent:true, preferences?} -> {profile}
-POST /api/profiles/manual         {display_name?, skills?, interests?, preferences?, education?, projects?, experience?}
-POST /api/profiles/confirm        {profile, edited_fields:[]} -> {profile, retrieval_profile}
-POST /api/opportunities/search    {query, profile?, top_k?, mode?} -> {results, total, filters, ...}
-POST /api/opportunities/recommend {profile, top_k?, mode?} -> {results, total, filters, ...}
+Run without Azure (no API key required)
+=====================================
 
-工程边界
-这是绑定到 127.0.0.1 的课程项目原型，未部署到公网，也未实现账号体系。
-服务端不保存原始文件、完整简历、用户画像或请求正文；文件提取在内存完成。
-已确认画像含提取依据，只在当前页面内存中使用，导出文件由用户自行保存。
-页面提供清除按钮。真实 .env 已加入 .gitignore。
-PDF 不支持 OCR；支持最多 20 页，文件最多 5 MB，文字最多 40,000 字符。
-确认画像后自动显示推荐，也可按岗位、公司、方向、地点或类型搜索。
-不配置 Azure 时，可点击 **Try a sample profile** 走完整检索流程。
-排序策略、画像交接字段及人工标注评价命令见 docs/RETRIEVAL_AND_EVALUATION.md。
+1. Start the app using Quick start. You can leave .env absent.
+2. Click "Try a sample profile" to load Alex's fictional profile. Or select
+   "Enter details manually" to create your own profile. Example interests are
+   "data engineering" and "information retrieval".
+3. Review the fields and click "Confirm and see recommendations".
+4. Search for "US network internships" or "UK graduate programme". Try
+   "View original posting" to visit the source, or "Back to recommendations"
+   to return to the recommendations.
 
-验证
-python -m unittest discover -s tests -v
-覆盖真实 PDF / DOCX / TXT 文本提取、空白/加密/错误文件、原文引用检查、
-缺失偏好、人工修改、HTTP 初始化流程和真实 SDK + MockTransport 的 Azure 请求格式。
-测试不访问真实 Azure，不消耗 API 额度。
-浏览器实测通过示例画像确认、推荐、搜索、打开原帖链接、空结果和返回推荐。刷新后重新进入画像入口。
-文件选择器的浏览器自动化未完成；文件提取与上传接口已通过测试。
+The sample profile is prepared in advance. You can edit it and run the same
+recommendation, search, and filter functions as with a live AI-generated
+profile. After installation, these functions work locally. Visiting external
+job postings requires an internet connection. The app can extract text from
+uploaded documents locally, but automatic profile drafting from a resume or
+self-introduction requires Azure.
 
-官方接口依据
-https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/structured-outputs
+Run with Azure (recommended for live profile drafting)
+======================================================
 
-已收集的职业机会数据仍位于 data/career_opportunities_2026-11-20/。
+Use an Azure OpenAI or Microsoft Foundry deployment that supports Chat
+Completions and Structured Outputs. Live profile drafting has been tested with
+gpt-5.4-mini on the included fictional resume.
 
-TR 概念与实现依据
-docs/PROFILE_AND_TOPIC_DESIGN.md 对应说明画像初始化、信息需求表示和 retrieval topic 设计。
-文档包含代码位置、与 CS410 课件的对应、可核对的画像样例，以及已实现/尚待实现的边界。
+If you do not already have a .env file, copy .env.example to .env in the
+repository root. For example, use Copy-Item .env.example .env in PowerShell
+or cp .env.example .env on macOS and Linux. Edit the copy using your own values:
 
-Topic 词库与词概率先验
-已创建 16 个领域、100 个细分 topic，包含关键词档位与共享词表上的 P(word|topic)。
-词概率是人工初始化先验。检索使用目录标签和别名映射查询及画像，并使用预计算岗位 topic 分数召回。
-可编辑输入：data/topics/topic_seeds.json；参考目录快照：data/topics/reference_taxonomy.json。
-完整概率：data/topics/topic_catalog.json；分组摘要：outputs/topics/topic_summary.json。
-重建：python scripts/build_topic_catalog.py
-查看：python -m careerlens.topics show information_retrieval --top 12
-查词概率：python -m careerlens.topics probability information_retrieval bm25
-算法、概率含义与代码用法：docs/TOPIC_WORD_MODELS.md。
+    AZURE_OPENAI_ENDPOINT=https://YOUR-RESOURCE.openai.azure.com
+    AZURE_OPENAI_API_KEY=YOUR-OWN-API-KEY
+    AZURE_OPENAI_DEPLOYMENT=YOUR-DEPLOYMENT-NAME
+    AZURE_OPENAI_API_VERSION=
+    AZURE_OPENAI_OUTPUT_FORMAT=json_schema
 
-Azure 批量分析岗位
-配置项目根目录 .env 的 Endpoint、API Key 和部署名；Foundry 使用 /openai/v1/ 模型接口。
-预览（无 API 调用）：python scripts/analyze_opportunities.py --dry-run
-分析首批 10 条：python scripts/analyze_opportunities.py --limit 10 --workers 1
-继续处理剩余语料：python scripts/analyze_opportunities.py --all --workers 2
-默认输出 data/social_opportunities_2026-12-05/opportunity_topics.jsonl，通过 doc_id 和原岗位关联。
-每条包含 topic_scores、opportunity_type、country_codes、locations（country 和 region）和必填 summary。
-类型和已有国家代码保留。地区由 data/geography/country_regions.json 查表，未知地点留空。
-summary 根据来源生成；只有标题等元数据时，卡片提示到原帖查看职责。完整原帖链接仍读原语料的 source_url。
-可用 --input/--output 指定语料和输出，--doc-id 选择指定岗位。脚本按输入指纹跳过已有结果，可中断后续跑。
+- ENDPOINT: Use the Azure resource base URL or the model inference URL ending
+  in /openai/v1/. For a Foundry endpoint, copy the model inference URL from the
+  code example, such as https://YOUR-RESOURCE.services.ai.azure.com/openai/v1/.
+  The project URL ending in /api/projects/... is for a different API.
+- API_KEY: Use a key for the same Azure resource as the endpoint and deployment.
+- DEPLOYMENT: Use the exact name of your deployed model in Azure. It may differ
+  from the model name.
+- API_VERSION: Leave blank for the default v1 API. For a deployment using a
+  dated Azure API, specify its supported API version and use the resource URL.
+- OUTPUT_FORMAT: Keep json_schema for Structured Outputs. If your deployment
+  supports JSON mode only, explicitly switch to json_object. The app validates
+  the returned fields locally in both modes.
+
+Keep .env and your key on your own machine. Git ignores .env, and the public
+repository ships only .env.example. Restart the server after editing .env.
+Existing shell environment variables take precedence over the file.
+
+In the browser, select "Use a résumé" and upload a text-based PDF, DOCX, or
+UTF-8 TXT, or paste the resume text. The included examples/student_resume.txt
+is available for a test. You can also choose "Introduce yourself". Review the
+text, give consent, and click "Draft my profile with AI". Edit or confirm
+the resulting profile, then use recommendations and search as described above.
+File extraction runs locally and supports files up to 5 MB, PDFs up to 20
+pages, and text up to 40,000 characters. Run OCR on scanned PDFs before
+uploading them.
+
+How CareerLens works
+====================
+
+- Profile. The Python backend extracts document text in memory. With consent,
+  Azure receives the text and returns a structured draft with fields such as
+  experience, skills, interests, and job preferences. The user reviews the
+  draft. On confirmation, local code matches interests and target roles to
+  labels and aliases in the 100-topic catalog. Interests get weight 3 and
+  target roles get weight 2. A topic matched by both uses the higher weight.
+  Skills are recorded separately from interests.
+- Corpus. The running app reads 1,126 opportunities from
+  data/social_opportunities_2026-12-05/. It joins opportunities.jsonl (posting
+  text and source links) with opportunity_topics.jsonl (precomputed topic scores,
+  summaries, and structured attributes) by doc_id. The topic catalog and
+  geography mapping are also included. The app uses this local snapshot and
+  builds an in-memory index. There is no database setup.
+- Push recommendations. The app applies the confirmed location and opportunity
+  type preferences, then ranks jobs by cosine similarity between the profile
+  and job topic vectors. It recommends jobs with positive topic overlap.
+- Pull search. The app identifies explicit country, region, and opportunity type
+  filters. BM25 (k1=1.2, b=0.75) retrieves text matches. A separate channel uses
+  cosine similarity to retrieve topic matches. Weighted reciprocal rank fusion
+  combines their rankings.
+  The confirmed profile can give already retrieved candidates a small boost.
+  The query can also consist entirely of attributes, such as a country and type.
+  Search and ranking are computed locally. Postings with empty topic vectors
+  remain available via text and attribute search.
+- Data handling. The browser uses the confirmed profile in memory and clears
+  it on page refresh. The server does not save uploaded resumes or profiles.
+  Only text approved by the user is sent to Azure for profile drafting. The
+  user can explicitly download their confirmed profile as JSON.
+
+Useful code entry points:
+    careerlens/documents.py    Local text extraction
+    careerlens/profiling.py    Azure profile drafting, validation, and review
+    careerlens/retrieval.py    Profile mapping, BM25, topic recall, and ranking
+    careerlens/server.py       Local web server and JSON endpoints
+    careerlens/static/         Onboarding, recommendations, and search interface
+
+Verification and evaluation
+===========================
+
+Run the local test suite without Azure credentials:
+
+    python -m unittest discover -s tests -v
+
+To reproduce the recorded Precision@K and nDCG@K scores using included labels:
+
+    python -m scripts.evaluate_retrieval score --judgments outputs/retrieval/ai_judgments.json --k 3 5
+
+The included evaluation uses 50 AI-assisted relevance judgments across six
+cases. The labels have not been reviewed by people. See
+docs/RETRIEVAL_AND_EVALUATION.md for the evaluation procedure and
+docs/EXPERIMENT_LOG.md for results and limitations.
+
+The precomputed post scores are already included. For development, use
+python scripts/analyze_opportunities.py --dry-run to inspect the job analysis
+batch without sending requests. Run it with --limit 10 --workers 1 for a small
+live trial, or --all --workers 2 for a full batch. Live batch analysis uses the
+same optional Azure settings.
