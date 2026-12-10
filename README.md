@@ -24,7 +24,7 @@ No API key is required. Leave `.env` absent and start the app using the quick st
 
 1. Click **Try a sample profile** to load Alex's fictional profile. To create your own, select **Enter details manually** and try interests such as `data engineering` and `information retrieval`.
 2. Review the profile and click **Confirm and see recommendations**.
-3. Search for `US network internships` or `UK graduate programme`.
+3. Try one of the [example searches](#example-searches).
 4. Click **View original posting** to visit a source. Use **Back to recommendations** to return to the recommendations.
 
 The sample profile is prewritten and editable. After installation, recommendations, search, and filters run locally using the bundled data. Opening an external job posting requires an internet connection. The app can extract text from uploaded files locally. Automatic drafting from that text requires Azure.
@@ -55,14 +55,33 @@ Keep your real `.env` file and key on your machine. Git ignores `.env`, and the 
 
 1. Select **Use a résumé** and upload a text-based PDF, DOCX, or UTF-8 TXT file, or paste resume text. Use the [fictional resume](examples/student_resume.txt) for a test. You can also choose **Introduce yourself**.
 2. Review the text, give consent, and click **Draft my profile with AI**.
-3. Edit the draft as needed, then click **Confirm and see recommendations**. Search and recommendations work the same way as in the no-key walkthrough.
+3. Edit the draft as needed, then click **Confirm and see recommendations**. Try one of the [example searches](#example-searches).
 
 File extraction runs locally. It supports files up to 5 MB, PDFs up to 20 pages, and text up to 40,000 characters. Run OCR on scanned PDFs before uploading them.
+
+## Example searches
+
+After confirming your profile, try one of these queries in the search box.
+
+- `digital marketing internship`
+- `investment banking internship in US`
+- `UK graduate programme`
+- `US network internships`
+
+## Dataset and collection
+
+The app ships with a frozen LinkedIn snapshot dated December 5, 2026. It contains **1,126 opportunities from 699 employers**, grouped by normalized employer name. The records include 1,080 internships, 4 research internships, and 42 graduate development programs. We checked X and Instagram during collection. Both contributed zero records to this snapshot. [Dataset manifest](data/social_opportunities_2026-12-05/manifest.json)
+
+- **Collection.** We gathered records from public LinkedIn job listings and detail pages discoverable through search engines. We used listing age labels and search index refresh dates to screen for a three-month window from September 5 through December 5, 2026. The age labels can reflect reposts, so exact publication dates are left blank. Application status was unverified at the time of collection.
+- **Processing.** We retained the original posting links and removed duplicates by LinkedIn posting ID, then by normalized employer, title, and location. For 628 postings, we matched terms from the project vocabulary against readable detail text. The other 498 postings contain listing metadata such as title, employer, and location.
+- **Offline topic analysis.** We used Azure OpenAI to assign catalog topic scores and generate short summaries from the available posting evidence. Of the 1,126 records, 901 received at least one positive topic score. The remaining 225 are still searchable by text and attributes. The app uses the bundled analysis when running locally.
+
+The repository includes the [curated input records](data/curation/social_linkedin_2026-12-05.jsonl) and [dataset notes and rebuild instructions](data/social_opportunities_2026-12-05/README.md).
 
 ## How CareerLens works
 
 - **Profile.** The Python backend extracts document text in memory. With consent, Azure receives the text and returns a structured draft with experience, skills, interests, and job preferences. After review and confirmation, local code matches interests and target roles to labels and aliases in the [100-topic catalog](data/topics/topic_catalog.json). Interests have weight 3 and target roles have weight 2. If both match the same topic, the higher weight applies. Skills are recorded separately from interests.
-- **Corpus.** The app reads 1,126 opportunities from the [bundled snapshot](data/social_opportunities_2026-12-05/). It joins `opportunities.jsonl` (posting text and source links) with `opportunity_topics.jsonl` (precomputed topic scores, summaries, and structured attributes) by `doc_id`. It loads the [geography mapping](data/geography/country_regions.json) and builds an in-memory index from local files.
+- **Indexing.** At startup, the app joins `opportunities.jsonl` (posting text and source links) with `opportunity_topics.jsonl` (precomputed topic scores, summaries, and structured attributes) by `doc_id`. It loads the [geography mapping](data/geography/country_regions.json) and builds an in-memory index from local files.
 - **Push recommendations.** The app applies the confirmed location and opportunity type preferences, then ranks jobs with positive topic overlap by cosine similarity between the profile and job vectors.
 - **Pull search.** The app identifies explicit country, region, and opportunity type filters. BM25 (`k1 = 1.2`, `b = 0.75`) retrieves text matches. A separate channel retrieves topic matches using cosine similarity. Weighted reciprocal rank fusion combines their rankings, and the confirmed profile can give already retrieved candidates a small boost. Attribute-only queries also work. Postings without topic scores remain searchable through text and attributes.
 - **Data handling.** The browser holds the confirmed profile in memory, and refreshing the page clears it. The server does not save uploads or profiles. It sends the approved text to Azure when the user requests AI drafting. Users can download their confirmed profile as JSON.
